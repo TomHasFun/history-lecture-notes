@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Psychology | Induction</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+</head>
+
+<body>
+  <article>
+
+    <h1>The Process of Induction</h1>
+    <p class="subtitle">Experience, Reason, Knowledge, Grasping Universals</p>
+
+    <section>
+
+      <p>
+        <label for="82-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="82-1" class="margin-toggle" />
+        <span class="marginnote">
+          "All animals have an inborn discriminatory power, called perception. If
+          perception is present, in some retention of the perception comes about, but in
+          others not. ... When many such things [retentions of perceptions] come about, a difference comes about, so
+          that some come to have reason (λόγον) from the retention of such things, and others
+          not. From perception comes memory, and from memory (when it occurs often in
+          connection with the same thing), experience (ἐμπειρία); for memories many in number from
+          a single experience. From experience, from the whole universal that has come
+          to rest in the soul (the one apart from the many, whatever is one and the same
+          in all those things), there comes a starting-point of art and of knowledge, of
+          art if it deals with coming to be and of knowledge if it deals with being. Thus
+          the states [that grasp starting-points] neither belong in us in a determinate
+          form, nor come about from other states that are more cognitive; but they come
+          about in us from perception—as in a battle when a rout occurs, if one man makes a
+          stand another does and then another, until a starting-point is reached. The
+          soul is such as to be capable of undergoing this. ... So it is clear that it
+          is necessary to cognize the firsts by induction (ἐπαγωγῇ); for
+          perception instills the universal in this way"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-posterior_analytics/1960/pb_LCL391.257.xml"><em>Posterior Analytics</em> II.19.99b</a>).
+
+          <br><br>
+
+          "By nature all men reach for knowledge. ... Animals are by nature born with
+          the power of sensation, and from this some acquire the faculty of memory,
+          whereas others do not. ... The other animals live by impressions and memories,
+          and have but a small share of experience (ἐμπειρίας); but the human race lives
+          also by art and reasoning. It is from memory that men acquire experience,
+          because the numerous memories of the same thing eventually produce the effect
+          of a single experience. Experience seems very similar to science and art, but
+          actually it is through experience that men acquire knowledge and art. ... Art
+          is produced when from many notions (ἐννοημάτων) of experience a single
+          universal (καθόλου) judgment is formed with regard to like objects. To have a
+          judgement that when Callias was suffering from this or that disease this or
+          that benefited him, and similarly with Socrates and various other individuals,
+          is a matter of experience; but to judge that it benefits all persons of a
+          certain form, considered as a class, who suffer from this or that disease
+          (e.g. the phlegmatic or bilious when suffering from burning fever) is a matter
+          of art"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em> I.980a</a>).
+
+          <br><br>
+
+          "It would seem that for practical purposes experience is in no way inferior to
+          art; indeed we see men of experience succeeding more than those who have
+          theory without experience. The reason is a that experience is knowledge of
+          particulars, but art of universals; and actions and the effects produced are
+          all concerned with the particular. For it is not man that the physician cures,
+          except incidentally, but Callias or Socrates or some other person similarly
+          named, who is incidentally a man as well. So if a man has theory without
+          experience, and knows the universal, but does not know the particular
+          contained in it, he will often fail in his treatment; for it is the particular
+          that must be treated. Nevertheless we consider that knowledge and proficiency
+          belong to art rather than to experience, and we assume that artists are wiser
+          than men of mere experience (which implies that in all cases wisdom depends
+          rather upon knowledge); and this is because the former know the cause, whereas
+          the latter do not. For the experienced know (ἴσασι) the fact, but not the
+          wherefore; but the artists know the wherefore and the cause. For the same
+          reason we consider that the master craftsmen in every profession are more
+          estimable and know more and are wiser than the artisans, because they know the
+          reasons of the things which are done; but we think that the artisans, like
+          certain inanimate objects, do things, but without knowing what they are doing
+          (as, for instance, fire burns); only whereas inanimate objects perform all
+          their actions in virtue of a certain natural quality, artisans perform theirs
+          through habit (ἔθος). Thus the master craftsmen are superior in wisdom, not
+          because they can do things, but because they possess a theory and know the
+          causes
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D1%3Asection%3D981a"><em>Metaphysics</em> I.1.981a</a>).
+
+          <br><br><br>
+
+          "There are men that are doctors, we say, and others that are doctors'
+          assistants; but we call the latter also, to be sure, by the name of doctors.
+          These, whether they be free-born or slaves, acquire their art under the
+          direction of their masters, by observation and practice (ἐμπειρίαν) and not by
+          the study of nature—which is the way in which the free-born doctors have
+          learnt the art themselves and in which they instruct their own disciples"
+          (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D4%3Apage%3D720"><em>Laws</em> IV.720a</a>).
+        </span>
+        Aristotle thinks that as human beings become adults, they naturally acquire the thinking he
+        calls reason. This happens in a causal process he calls "induction" (ἐπαγωγή). 
+      </p>
+
+      <p>
+        The explanation for why this happens in human beings is teleological. It is
+        change for the sake of an end. The end is the existence the first unmovable 
+        mover enjoys. In acquiring reason, human existence becomes like the divine
+        existence of the first unmovable mover.
+      </p>
+
+      <p>
+        To understand what Aristotle thinks happens in the process of induction, the
+        first step is to understand the cognition he calls reason and the cognition
+        he calls experience. 
+      </p>
+
+      <h2>Human Beings Acquire Reason</h2>
+
+      <p>
+        Aristotle works out his understanding of reason in human beings against the
+        background of the Theory of Recollection in Plato's <em>Meno</em> and <em>Phaedo</em>. As both Platonist and Platonic
+        critic, Aristotle thinks that Plato was right in one way about reason but wrong in
+        another. 
+        </p>
+        
+        <p>
+        Plato, according to Aristotle, was wrong to think that 
+        the soul and reason can exist separately from the body, but he was right
+        to conceive of reason in terms of the possession of certain concepts and the
+        knowledge that constitutes the possession of these concepts. In this way,
+        Aristotle rejects the ontological thesis but accepts the epistemological
+        thesis.
+      </p>
+
+      <p>
+        The acquisition of reason in the process of induction begins with perception. Memory comes next. After
+        memory, comes "experience" (ἐμπειρία). After experience, comes "reason" and the knowledge
+        that belongs to it.
+        This can making it tempting to think that experience  is evidence for this knowledge, but
+        this is not
+        the role of experience plays in the acquisition of reason.
+        </p>
+        
+        <p>
+        To understand this,
+        consider the knowledge many students acquire in a geometry class: that the
+        interior angles of a triangle sum to two right angles. Because the premises in
+        the proof of this theorem are not about the experiences of looking at or
+        touching triangles that the students had as children, these experiences do not
+        function as evidence for the knowledge they acquire when they grasp the proof.
+        It might be, though, that such experiences are necessary for the knowledge
+        because they enable the students to have the concept of a triangle and thus to
+        grasp the proof.
+      </p>
+
+      <p>
+        For Aristotle, the relation of the experience to the knowledge that belongs to
+        reason is the same as it is in the example about triangles. It is enabling.
+        The experience is not evidence for the knowledge that belongs to reason.
+        Aristotle does not think human beings infer the knowledge by drawing
+        conclusions from their experience. He thinks that the ability to draw
+        conclusions is an ability human beings possess only once they have the reason
+        and its knowledge.
+      </p>
+      
+      <p>
+      This leaves the question of the cognitive ability someone possesses when he 
+      has "experience." 
+      </p>
+
+      <h2>Experience and Reason</h2>
+
+      <p>
+        In the <em>Metaphysics</em>, Aristotle uses an example from the practice of 
+        medicine to distinguish the ability in experience from the ones in "art" (τέχνη)
+        and "knowledge" (ἐπιστήμη).
+      </p>
+
+      <p>
+        The translations of τέχνη and ἐπιστήμη can be confusing, but the crucial point
+        is that these kinds of thinking both involve a grasp of universals and that
+        an ability acquired in experience does not. An "artist" (someone with an
+        "art") grasps universals in connection with "coming-to-be," and someone with
+        "knowledge" grasps universals in connection with "being."
+      </p>
+
+      <p>
+        The example Aristotle uses to distinguish these kinds of thinking involves
+        the two types of medical doctors in ancient medicine, the practitioner and the
+        theorist.
+      </p>
+
+      <p>
+        The practitioner has a cognitive ability he acquired in experience. He can
+        make the "judgement that when Callias was suffering from this or that disease
+        this or that benefited him, and similarly with Socrates and various other
+        individuals" on the basis of his experience.
+      </p>
+
+      <p>
+        The theorist has a more advanced cognitive ability. Unlike the practitioner, he can make the judgment that
+        "it benefits all persons of a certain type, considered as a class, who suffer
+        from this or that disease (e.g. the phlegmatic or bilious when suffering from
+        burning fever)." 
+        </p>
+        
+        <p>
+        This judgment
+        involves a grasp of a universal. Although the practitioner can make a diagnosis in
+        circumstances in which the layman is more likely to make a mistake, he
+        does not grasp the universal the theorist knows is common to the patients who
+        have a certain disease and benefit from a certain treatment. The practitioner
+        does not conceive of the disease in terms of a universal, such as being
+        phlegmatic. He notices the disease in terms of how his patients look, and he
+        acquired this ability on the basis of what Aristotle understands as experience. This
+        ability is a matter of perception and memory, not the cognition he understands as
+        reason.
+      </p>
+
+      <p>
+        <label for="82-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="82-2" class="margin-toggle" />
+        <span class="marginnote">
+          Aristotle does say that practitioners "know (ἴσασι) that the thing is so," but he
+          is talking about the judgment the practitioner makes in the ordinary language
+          used to talk about it. Strictly,  because the cognition that
+          characterizes the judgment the practitioner makes is a matter of experience as
+          opposed to reason, it follows that this judgment is not a matter of "art"
+          (τέχνη) or "knowledge" (ἐπιστήμη).
+
+          <br><br>
+
+          &nbsp;&nbsp;"Knowledge (ἐπιστήμη) is not in the sensations, but in the process of reasoning
+          about them; for it is possible, apparently, to apprehend being and truth by
+          reasoning, but not by sensation.<br>
+          &nbsp;&nbsp;So it seems, Socrates.<br>
+          &nbsp;&nbsp;Then will you call the two by the same name, when there are so great differences
+          between them?<br>
+          &nbsp;&nbsp;No, that would certainly not be right.<br>
+          &nbsp;&nbsp;What name will you give, then, to the one which includes seeing, hearing,
+          smelling, being cold, and being hot? <br>
+          &nbsp;&nbsp;Perceiving. What other name can I give it?<br>
+          &nbsp;&nbsp;Collectively you call it, then, perception?<br>
+          &nbsp;&nbsp;Of course.<br>
+          &nbsp;&nbsp;By which, we say, we are quite unable to apprehend truth, since we cannot
+          apprehend being, either.<br>
+          &nbsp;&nbsp;No; certainly not.<br>
+          &nbsp;&nbsp;Nor knowledge either, then.<br>
+          &nbsp;&nbsp;No.<br>
+          &nbsp;&nbsp;Then, Theaetetus, perception and knowledge could never be the same.<br>
+          &nbsp;&nbsp;Evidently not, Socrates; and indeed now at last it has been made perfectly clear
+          that knowledge is something different from perception. <br>
+          &nbsp;&nbsp;But surely we did not begin our conversation in order to find out what knowledge
+          is not, but what it is. However, we have progressed so far, at least, as not to
+          seek for knowledge in perception at all, but in some function of the soul,
+          whatever name is given to it when it alone and by itself is engaged directly
+          with realities.<br>
+          &nbsp;&nbsp;That, Socrates, is, I suppose, called having opinion.<br>
+          &nbsp;&nbsp;You suppose rightly, my friend"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D186d"><em>Theaetetus</em> 186d</a>).
+        </span>
+        Aristotle's point is not that the practitioner has less clinical success than the
+        theorist. The practitioner can have  experience sufficient for him to
+        discriminate all and only the patients who have a certain disease and who will
+        benefit from a certain treatment. What distinguishes him from the theorist is
+        a grasp of universals. The practitioner does not grasp "the why and the cause"
+        that Aristotle thinks is necessary for the "knowledge" (ἐπιστήμη) in a
+        demonstration.
+      </p>
+
+      <p>
+        This conception of knowledge can seem surprising to us.
+        </p>
+        
+        <p>
+         Knowledge requires the knower be in a special
+        position with respect to the proposition he knows. Contemporary philosophers sometimes
+        make this point 
+       
+        by saying that knowledge requires justification. The practitioner has what we might
+        think is justification. If someone challenges his diagnosis, he can
+        point to past success in treating patients whose disease he identifies in
+        terms of the way it looks. This can provide confidence that the practitioner is correct,
+         but  Aristotle thinks that we should not conclude that the practitioner has "knowledge" (ἐπιστήμη).
+      </p>
+      
+      <p>
+        We will consider Aristotle's notion of "knowledge" in more detail in a subsequent lecture. 
+      </p>
+
+      <h2>Behavior Learned in Experience</h2>
+
+      <p>
+        Aristotle draws a parallel distinction between a kind of purposeful behavior
+        learned in experience and the kind of cognition that belongs to reason that he calls
+        "choice" (προαίρεσις).
+      </p>
+
+      <p>
+        In the <em>Metaphysics</em>, he says that animals are "sensible"
+        (φρόνιμα). They control their behavior by
+        discriminating among things in their environment in ways that benefit
+        them. This behavior, however, according to Aristotle, is not an exercise of reason, 
+        just as a dog that has been trained to recognize the presence of a disease in humans does not
+        have "knowledge" (ἐπιστήμη).
+      
+        
+        <p>
+         Human adults have
+        experience and reason, but children and animals are limited to
+        experience.
+      </p>
+
+      <p>
+        "Now animals are by nature born with the power of sensation, and from this
+        some acquire the faculty of memory, whereas others do not. Accordingly the
+        former are more sensible and capable of learning than those which cannot
+        remember. Such as cannot hear sounds (as the bee, and any other similar type
+        of creature) are sensible (φρόνιμα), but cannot learn; those only are capable
+        of learning which possess this sense in addition to the faculty of memory.
+        Thus the other animals live by impressions and memories, and have but a
+        [comparatively] small share of experience; but the human race lives also by
+        art and reasoning"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D1%3Asection%3D980a"><em>Metaphysics</em> I.1.980a</a>).
+      </p>
+
+      <p>
+        <label for="82-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="82-3" class="margin-toggle" />
+        <span class="marginnote">
+          "In the other animals choice does not exist, nor in man at every age or
+          condition; for neither does deliberating and judgment about the why. It is
+          possible that many have an opinion whether a thing is to be done, but not
+          through reasoning"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0050%3Abook%3D2%3Asection%3D1226b"><em>Eudemian Ethics</em> II.10.1226b21</a>).
+        </span>
+        So, according to Aristotle, there are two ways to engage in purposeful behavior.
+        Some purposeful behavior is a matter of "experience." In human beings, however,
+        because they have reason, some purposeful behavior is a matter of what he calls
+        "choice" (προαἱρεσις).
+      </p>
+
+      <p>
+        We will consider Aristotle's understanding of "choice" in more detail in a subsequent lecture.
+      </p>
+
+      <p>
+        <label for="82-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="82-4" class="margin-toggle" />
+        <span class="marginnote">
+
+          <!--
+      "If, as appears to some, true opinion differs in naught from reason, then, on the contrary,
+      all the things which we perceive by our bodily senses must be judged to be most stable.
+      Now these two kinds must be declared to be two, because they have come into existence
+      separately and are unlike in condition. For the one of them arises in us by teaching,
+      the other by persuasion; and the one is always in company with true reasoning, whereas
+      the other is irrational; and the one is immovable by persuasion, whereas the other is
+      alterable by persuasion; and of the one we must assert that every man partakes, but
+      of reason only the gods and but a small class of men"
+      (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D51d"><em>Timaeus</em> 51d</a>).
+      -->
+        </span>
+      </p>
+
+      <h2>The Perfection of Reason</h2>
+
+      <p>
+        The battle metaphor (in the passage in II.19 of the <em>Posterior Analytics</em> in the side note
+        above) Aristotle uses to explain what happens in the transition from "experience" to
+        "reason" is  difficult to interpret, but it suggests that the
+        acquisition of reason is not a
+        matter of grasping universals one by one in isolation. If this is what Aristotle means, then
+        the grasping of universals does not take place without the advent of knowledge
+        of the necessary connections of consequence and incompatibility between the
+        universals that are grasped. This, in turn, suggests that what it is to
+        acquire reason and its knowledge is to grasp some basic set of universals.
+      </p>
+
+      <p>
+        On this interpretation, Aristotle also thinks that the reason we first acquire
+        as we become adults can be improved and perfected. A human being first grasps
+        some basic set of universals  and subsequently deduces that certain further
+        relations hold and thus in this way extends his knowledge of the domain.
+        Further, as he becomes familiar with other parts of reality, he can grasp
+        universals in other domains and in this way further perfect his reason.
+      </p>
+
+      <p>
+        In this way, "experience" can occur at different times in life.
+         As a human being becomes an adult, experience is part of the process of
+        induction that results in the possession of reason and its knowledge.
+        Experience can also occurs later in the life when someone tries to perfect his reason
+        by extending his grasp of universals to other domains and parts of reality.
+        This is what the medical practitioner is doing. By engaging in   careful
+        observation of patients and outcomes, he is trying to get experience so that he can 
+        identify diseases and their treatments.
+      </p>
+
+      <h2>More of the Solution</h2>
+
+      <p>
+        Given this understanding of Aristotle's theory of induction and the acquisition 
+        of reason in human beings, it is possible
+        to understand his teleology a little more clearly.
+        The problem is to construct an explanation of why natural bodies of a given kind
+        behave as they do, but since these ways of behaving are beneficial for
+        them, the explanation cannot make the regularity of the connection between the behavior and its
+        being better for them be a coincidence. 
+      </p>
+
+      <p>
+        Aristotle thinks that explanations in the Anaxagorean style are unacceptable
+        because they make the regularity of the connection between the behavior and
+        its value a coincidence. So since Aristotle thinks that what happens
+        regularly is not coincidental, he concludes that the "for something and
+        because it is better"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.169.xml"><em>Physics</em> II.8.198b</a>)
+        is somehow present in nature.
+      </p>
+
+      <p>
+        Aristotle explains how a natural body has its behavior in terms of its form.
+        The form is the organization of the material so that there is a natural body
+        of the kind. The body has the potentials to behave in the ways that
+        characterize the species because the material of the body organized in this
+        way has these potentials. So, for example, if the oganization is as a rational
+        animal, then the body has the potential to acquire reason. This happens in
+        induction.
+      </p>
+
+      <p>
+        Aristotle thinks that the acquisition of reason is a natural behavior human
+        beings undergo, that this makes them better, and that this is not a
+        coincidence. It is not that human beings undergo this behavior because of
+        their form and the behavior happens to be good for them.
+      </p>
+
+      <p>
+        Somehow, then, it must be that the form is "for" this behavior and "because it
+        is better."
+      </p>
+
+      <p>
+        The question is how, and Aristotle's answer is not easy to understand. We can,
+        though, begin to understand what he has in mind if we consider what he
+        calls the first unmovable  mover and the causal role he thinks this first mover
+        plays in the explanation of change in the cosmos.
+      </p>
+      
+      <p>
+       Aristotle's first unmovable mover is the subject of the next lecture.
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+      <p class="small">Perseus Digital Library
+       <br><br>
+        Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D57a"><em>Phaedo</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D142a"><em>Theaetetus</em></a>
+
+        <br>
+
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0050%3Abook%3D1%3Asection%3D1214a"><em>Eudemian Ethics</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>.
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+        
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=gnwri/zw">γνωρίζω</a>, gnōrizō, verb, "gain knowledge of, become acquainted with, discover,"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)mpeiri/a">ἐμπειρία</a>, empeiria, noun, "experience"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)nnoe%2Fw">ἐννοέω</a>, verb, "reflect upon, consider"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De%29nnohmatiko%2Fs">ἐννοηματικός</a>, ennoēmatikos, adjective, "notional"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)/nnoia">ἔννοια</a>, noun, "notion, conception"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/morph?l=e%29pagwg-h%2F&la=greek&can=e%29pagwg-h%2F0#lexicon">ἐπαγωγή</a>,
+        (from
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)pa/gw">ἐπᾰ́γω</a> = ἐπι +‎ ἄγω),
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkaqo%2Flou">καθόλου</a>, (= καθ᾽ ὅλου), katholou, adverb, "on the whole, in general"    <br>
+        <a href="">λογισμός</a>, logismos , noun, "counting, calculation"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsullogismo%2Fs">συλλογισμός</a>, syllogismos, noun, "computation, calculation"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=te/xnh">τέχνη</a>, technē, noun, "art"
+
+
+        <br><br>
+        Charlton T. Lewis, Charles Short,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DA%3Aentry+group%3D1%3Aentry%3DA1"><em>A Latin Dictionary</em></a>:
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dinductio">inductio</a>, noun, "a leading or bringing into, introducing"
+
+        <br><br>
+
+        Arizona State University Library.  Loeb Classical Library:
+
+        <br>
+
+        Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL391/1960/volume.xml"><em>Posterior Analytics</em></a>
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small">
+        "To say that it [induction] is somehow a natural process by means of which we
+        arrive at first principles is to exploit Aristotle's generous conception of
+        what is natural and to focus on just one aspect of it. This becomes
+        particularly clear if we keep in mind that on Aristotle's view it also is the
+        case that by nature we are meant to be virtuous and are thus constructed as to
+        naturally be virtuous. Nevertheless, Aristotle also assumes that it takes a
+        great deal of effort on our part to come to know the first principles in
+        general (and thus to become wise), or even just the first principles in some
+        domain. What is needed for this is a great deal of often highly specialized
+        observation and of often highly technical reflections. But this should not
+        obscure the fact that the insight, if it is an insight, does not derive its
+        epistemic status from these observations and reflections which lead up to it.
+        What makes it an insight is not the support it gets from observations or
+        considerations, but that one finally sees in a way which fits how the features
+        in question are related to each other and to other relevant features"
+        (Michael Frede, "Aristotle's Rationalism," 172. <em>Rationality in Greek Thought</em>, 157-173).
+
+        <br><br>
+
+        "[Aristotle thinks] that organisms have to be understood teleologically, as
+        naturally tending to achieve full development and perfection in their kind,
+        unless handicapped or their development is thwarted. Since we [human beings]
+        naturally do have reason and since reason functions best, and serves its
+        function best, if we do have the requisite knowledge, he assumes that we must be
+        constructed in such a way as to be able to acquire the knowledge reason needs to
+        function well. And he, too, thinks that he can explain this by assuming that
+        there is a process which leads, on the basis of perception and memory, not only
+        to our having concepts, but to our having concepts which are adequate to the way
+        things essentially are, and which thus provide us with basic knowledge about
+        things, but also with the ability to think and reason about things, properly
+        speaking, instead of, for instance, just having impressions or even generalized
+        impressions of things"
+        (Michael Frede, "Introduction, 14.  <em>Rationality in Greek Thought</em>, 1-28).
+
+        <br><br>
+
+        "On Aristotle's view it does not seem to suffice for
+        thinking [as opposed to experience] that we have a notion of, say, a human being which
+        allows us, by and large, to distinguish successfully between
+        human beings and other things; the notion rather has to be
+        based on a sufficient grasp of what it is to be a human
+        being, of the crucial feature or features of human beings,
+        and of how these features are related to each other and to a
+        whole network of features. ... To grasp what it is to be a
+        human being, on Aristotle's view, is more than just to grasp
+        what human beings have in common; it is to grasp something
+        which figures prominently in the explanation of human beings
+        and their behavior"
+        (Michael Frede, "Aristotle's  Rationalism," 164. <em>Rationality in Greek Thought</em>, 157-173).
+
+        <br><br>
+
+        "However obscure, and in their interpretation controversial, the details of
+        his account of how we acquire concepts may be, it is abundantly clear from
+        [<em>Posterior Analytics</em>] 100a12-13 that Aristotle does not envisage that
+        the concepts are acquired one by one in isolation. However we interpret the
+        battle metaphor, it seems clear that he assumes that we begin with a tentative
+        and unstable grasp of the different features, which constantly threatens to
+        collapse until we get a firm grasp on some feature such that, given the way
+        the features are interrelated, our grasp of the whole group solidifies and
+        stabilizes. ... <!--This is also why Aristotle can assume that having the
+        right concepts is to know first principles.--> We do not come to acquire these
+        concepts piecemeal, but by a process of mutual adjustment with other related
+        concepts, as a result of which certain elementary relations between features
+        in the end seem evident. ... <!--Again it is clear that Aristotle, to explain
+        how we first come to grasp universals,--> [Aristotle] does not appeal to some
+        mysterious power of the mind to see directly or intuit features or forms, but
+        to some complex process in the course of which our notions again and again are
+        readjusted until they finally fit into a coherent and appropriately structured
+        system of notions and corresponding beliefs in terms of which we finally can
+        make sense of what know from experience"
+        (Michael Frede, "Aristotle's Rationalism," 171.  <em>Rationality in Greek Thought</em>, 157-173).
+      </p>
+
+        <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter83.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter81.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the      Presocratics to the Hellenistic Philosophers</em></a>,    Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosohpy">Questions or comments</a>    are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

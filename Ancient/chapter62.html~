@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Justice in the City and in the Individual</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>What Justice Is</h1>
+    <p class="subtitle">Justice in a City and in a Human Being</p>
+
+    <section>
+
+      <p>
+        <label for="62-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-1" class="margin-toggle">
+        <span class="marginnote">
+          <em>Republic</em> II.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D368c">368c</a>-369b. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The search for justice in the city.    <br>
+          <em>Republic</em> II.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D369b">369b</a>-372e. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The birth of a city.      <br>
+          <em>Republic</em> II.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D372e">372e</a>-374d. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The birth of a luxurious city.    <br>
+          <em>Republic</em> II.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D374d">374d</a>-III.412c. The education of the guardians.      <br>
+          <em>Republic</em> III.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D412c">412c</a>-414b. &nbsp;&nbsp;&nbsp;&nbsp;The rulers.    <br>
+          <em>Republic</em> III.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D414b">414b</a>-417b. &nbsp;&nbsp;&nbsp;&nbsp;The auxiliaries.      <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D419a">419a</a>-427d. &nbsp;&nbsp;&nbsp;&nbsp;Happiness in a city.        <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D427d">427d</a>-434d. &nbsp;&nbsp;&nbsp;&nbsp;Justice in a city.        <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D434d">434d</a>-435c. &nbsp;&nbsp;&nbsp;&nbsp;Justice is in a human being.        <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D435c">435c</a>-444e. &nbsp;&nbsp;&nbsp;&nbsp;The Tripartite Theory of the Soul.      <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D444e">444e</a>-445c. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now the conclusion is obvious.          <br>
+          <em>Republic</em> IV.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D445c">445c</a>-V.449b. &nbsp;The forms of vice.
+
+          <br><br>  <br><br>  <br><br>
+
+          <img class="myImg" src="manuscript_3679.jpg" alt=" ">
+
+          <br>
+
+          <a href="http://163.1.169.40/cgi-bin/library?e=q-000-00---0POxy--00-0-0--0prompt-10---4------0-1l--1-en-50---20-about-3679--00031-001-0-0utfZz-8-00&a=d&c=POxy&cl=search&d=HASHb3e062c80b93087b6bbc2c">P.Oxy.LII 3679</a>,
+          manuscript from the 3rd century CE,
+
+          <br>
+
+          Plato's
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D5%3Asection%3D472c"><em>Republic</em> V.472e-473d</a>.
+
+          <br><br>
+
+          P.Oxy is the
+          <a href="http://www.papyrology.ox.ac.uk/POxy/papyri/the_papyri.html">Oxyrhynchus Papyri</a>.
+
+          <br><br>
+
+          Oxyrhynchus is a city in Egypt on a branch of the Nile, about 185 miles south
+          of Alexandria. The papyri were in trash heaps (or "middens"), which
+          provided ideal conditions (dry and anaerobic) for preservation.
+
+          <br><br>
+
+          Most of the Oxyrhynchus Papyri are from excavations (that took place from 1896 to 1907) that
+          Bernard Grenfell and Authur Hunt undertook on behalf of the
+          <a href="https://www.ees.ac.uk/">Egypt Exploration Society</a>.
+        </span>
+        Glaucon and Adeimantus had been silent in Book I of the <em>Republic</em>, but now that the discussion
+        with Thrasymachus has ended unsatisfactorily, they are disappointed with the
+        outcome. So they challenge Socrates not just to
+        drive his interlocutors into contradiction, as he has done in the discussion
+        thus far with Cephalus, Polemarchus, and Thrasymachus, but to demonstrate once and for
+        all that the just life really is better than the unjust life.
+      </p>
+
+      <p>
+        Socrates accepts the challenge and tries to meet it. He first step is to
+        understand what justice is in 
+         a city and in an individual human being. He completes this step of his argument by the end of Book IV.
+      </p>
+
+      <h2>The Search for Justice</h2>
+
+      <p>
+        To show that the just life is better, Socrates begins with the question of what
+        justice is
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D368c"><em>Republic</em> II.368c</a>).
+        </p>
+		
+		<p>
+		This is what we expect Socrates to do, given how he searched for definitions in
+        the early dialogues, but now, in the <em>Republic</em>, the character proceeds in his search in a
+        importantly different way.
+      </p>
+
+      <p>
+        Socrates searches for what justice is in two instances of justice. He searches for what
+        it is in a city and what it is in an individual human being. He says that
+        he will first search for what justice is in a city because a city is "bigger" and so
+        presumably more straightforward to think about than justice in a human being.
+      </p>
+
+      <p>
+        This strategy can be a little perplexing, but the <em>Gorgias</em> gives some
+        context that makes it intelligible.
+       </p>
+	   
+        <p>
+		Socrates says that when someone "does what is fitting  as
+        regards men, his actions will be just"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D507a"><em>Gorgias</em> 507a</a>).
+        This suggests
+        that justice is what is fitting 
+        for human beings and that the search Socrates undertakes in the <em>Republic</em>  is for 
+         what is fitting for human beings in a city and for what is fitting for a human being as an individual.
+      </p>
+
+      <p>
+        Remember too that Thrasymachus has told  Socrates not simply to give his usual answers.
+      </p>
+
+      <p>
+        "If you really wish to know what the just is, do not merely ask
+         questions or plume yourself upon controverting any answer that anyone
+         gives—since your acumen has perceived that it is easier to ask questions than
+         to answer them, but do you yourself answer the question, and tell us what you say the just
+         is. And do not be telling me that it is that which ought to be, or the
+         beneficial or the profitable or the gainful or the advantageous, but express
+         clearly and precisely whatever you say. For I will not take from you any such
+         drivel as that"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D336c"><em>Republic</em> I.336c</a>).
+      </p>
+      
+      <p>
+      Thrasymachus exaggerates when he claims that what Socrates usually says is "drivel," but he is right 
+      to insist that it is not enough to know that justice is what is fitting and that what is fitting is 
+      "that which ought to be, or the
+         beneficial or the profitable or the gainful or the advantageous." We need to know what is beneficial.
+      </p>
+
+      <h2>What Justice is in the City</h2>
+      
+      <p>
+       We can understand Socrates, in the <em>Republic</em>, as thinking through the sort of answer Thrasymachus demands.
+      </p>
+
+      <p>
+        If justice is what is fitting
+         "as regards men," as Socrates says, then justice in the "city" (πόλις) is what is fitting
+        for human beings in a city. A city is an organization of human
+        beings for a certain purpose. A just city, then, is a city in which human beings  are organized 
+		for this purpose in a fitting or appropriate way.
+      </p>
+
+      <p>
+        Socrates searches for  what this  organization is by thinking about its
+         purpose.
+        He thinks that human beings organize themselves in cities to make
+        their lives better.
+        <label for="62-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-2" class="margin-toggle">
+        <span class="marginnote">
+          &nbsp;&nbsp;"The origin of the city (πόλις), then, in my opinion, is to be found in the fact that we do
+          not severally suffice for our own needs, but each of us lacks many things.
+          Do you think a city is founded on any other principle?<br>
+          &nbsp;&nbsp;No other, Socrates.<br>
+          &nbsp;&nbsp;As a result of this,
+          then, one man calling in another for one service and another for another, we, being in
+          need of many things, gather many into one place of abode as associates and helpers,
+          and to this dwelling together we give the name city. And between one man and another there
+          is an interchange of giving, if it so happens, and taking, because each supposes this to
+          be better for himself"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D369b"><em>Republic</em> II.369b</a>).
+
+          <br><br>
+
+          "I think our city, if it has been rightly founded, is completely good. Clearly, then,
+          it will be wise, brave, temperate, and just. So if we find any of them in it,
+          the remainder will be that which we have not found"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D427e"><em>Republic</em> IV.427e</a>).
+
+          <br><br>
+          <!--
+
+          Cf. <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D506e"><em>Gorgias</em> 506e</a>:
+          "When a certain order, the proper (οἰκεῖος) one for each thing, is present, a
+          thing is good."
+           -->
+           
+           Before Socrates reaches this conclusion, he  first described what Glaucon
+          dismisses as a "city of pigs."
+
+          <br><br>
+
+          &nbsp;&nbsp;"If you were founding a city of pigs,
+          Socrates, what other fodder than this would you provide? <br>
+          &nbsp;&nbsp;Why, what would you have, Glaucon? <br>
+          &nbsp;&nbsp;What is customary. They must recline on couches, I presume, if they are not to be uncomfortable,
+          and dine from tables and have made dishes and sweetmeats such as are now in use.<br>
+          &nbsp;&nbsp;Good, I understand. It is not merely the origin of a city,
+          it seems, that we are considering but the origin of a luxurious city (τρυφῶσαν πόλιν)"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D372d"><em>Republic</em> II.372d</a>).
+
+          <br><br>
+
+          The point of this exchange is not obvious.
+          
+          <br><br>
+          
+          One possibility is that Glaucon introduces the assumption that human beings 
+          naturally are tempted to lead
+          profligate lives and thus that constraints  are essential if
+          an organization of human beings into a city is to achieve its purpose.
+        </span>
+        Cities provide the benefits of group living, but there are different ways
+        human beings can organize themselves to provide these
+        benefits. A fitting organization does it well. 
+      </p>
+
+      <p>
+        In Books II-IV, Socrates describes a city he takes to be
+        "rightly founded" and thus whose organization is fitting. This organization  is fitting
+        because it best
+        achieves the purpose for which human beings live  in cities. </p>
+      
+      <p>
+      We can, then, understand the initial part of Socrates' line of thinking as consisting in the following
+      </p>
+      
+      <p class="subcontent">
+        &bull; a city is an organization of human beings<br>
+        &bull; in a just city, the organization is fitting<br>
+        &bull; it is fitting because it achieves the purpose for which human beings live in cities<br>
+        &bull; human beings live in cities to make their lives better<br>
+        &bull; the better life human beings seek in a city is the good life
+      </p>
+      
+      <p>
+        To understand why Socrates thinks the city he describes is "rightly founded," we need to know
+      </p>
+      
+      <p class="subcontent">
+        &bull; what life his "rightly founded" city provides <br>
+		&bull; what the parts are in the organization in this city<br>
+        &bull; how these parts in this city provide the life they provide
+      </p>
+      
+      <p>
+       We need to look for answers to these questions as we work through Socrates' argument in the <em>Republic</em>.
+       
+      </p>
+      
+
+      <h2>Education in a Rightly Founded City</h2>
+
+      <p>
+        We can begin to see what Socrates thinks are the parts of a rightly founded city
+        in his discussion of the "guardians"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfu%2Flac">φύλακες</a>)
+        necessary to protect 
+        the  life this city provides to its citizens.
+          </p>
+
+      <p>
+	    <label for="62-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-3" class="margin-toggle">
+        <span class="marginnote">
+          &nbsp;&nbsp;"Where the gods are concerned, then, it seems that those are
+         the sorts of stories the future guardians should and should not hear from
+          childhood on, if they are to honor the gods and their parents, and not treat
+          lightly their friendship with one another.<br>
+         &nbsp;&nbsp;I am sure we are right about that, Socrates<br>
+         &nbsp;&nbsp;What about if they are to be courageous? Shouldn’t they be
+         told stories that will make them least likely to fear death? Or do you think
+         that anyone ever becomes courageous if he has that fear in his heart?<br>
+         &nbsp;&nbsp;No, by Zeus, I do not.<br>
+         &nbsp;&nbsp;What about if someone believes that Hades exists and is full of
+         terrible things? Can anyone with that fear be unafraid of death and prefer it
+          to defeat in battle and slavery?<br>
+          &nbsp;&nbsp;Not at all.<br>
+          Then we must also supervise those who try to tell such stories,
+          it seems, and ask them not to disparage the life in Hades in this undiscriminating
+           way, but to speak well of it, since what they now tell us is neither
+           true nor beneficial to future warriors.<br>
+           &nbsp;&nbsp;Yes, we must.<br>
+         &nbsp;&nbsp;We will start with the following lines 
+         [from Homer's 
+         <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D11%3Acard%3D486"><em>Odyssey</em></a>
+          where Achilles is replying to Odysseus], then, and expunge
+         everything like them: 'I would rather labor on earth in another man’s service,
+        a man who is landless, with little to live on, than be king over all the
+        dead'..."
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D386a"><em>Republic</em> III.386a</a>). 
+        
+        <br><br>
+        
+        
+        &nbsp;&nbsp;"Or have you not observed that imitations, if continued from youth far into life, settle down
+        into habits and nature in the body, speech, and thought?<br>
+        &nbsp;&nbsp;Yes, indeed, Socrates"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D395d"><em>Republic</em> III.395d</a>).
+        
+        <br><br>
+        
+        
+      
+        &nbsp;&nbsp;"[Since the one properly educated in music] feels distaste rightly,
+        he will praise fine things, take delight in them, and receive them into his soul and, through
+        being nourished by them, become himself fine and good. The ugly he will rightly disapprove
+        and hate while still young and yet unable to apprehend the reason.
+        And, because he has been so trained, he will welcome the reason when it comes and recognize it 
+        easily because of its kinship with himself.<br>
+        &nbsp;&nbsp;Yes, Socrates, it seems to me that these are the goals of musical training."
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D401e"><em>Republic</em> III.401e</a>).
+      
+	  <br><br><br><br>
+	  
+	   Socrates thinks that  the education system will most efficiently 
+       create a just city if the old ways are taken out of the equation. 
+       
+	   <br><br>
+	  
+	   &nbsp;&nbsp;"All inhabitants above the age of ten
+       they will send out into the fields, and they will take over the children, remove 
+       them from the manners and habits of their parents, and bring them up in their own 
+       customs and laws which will be such as we have described. This is the speediest and 
+       easiest way in which such a city and constitution as we have portrayed could be 
+       established and prosper and bring most benefit to the people  among whom it arises.<br>
+       &nbsp;&nbsp;Much the easiest, Socrates, and I think you have well explained the manner of its 
+       realization if it should ever be realized"
+       (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D540e"><em>Republic</em> VII.540e</a>).
+   
+	  
+	  
+	  
+	  </span>
+        Because  the guardians require the greatest "knowledge and training"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D374d"><em>Republic</em> II.374</a>),
+        as their work is the most important, Socrates sets out in considerable detail the education necessary to produce 
+        them. It begins with training in "music" (μουσική) for the soul and
+        in "gymnastics" (γυμναστική) for the body 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D376e"><em>Republic</em> II.376e</a>).
+       </p>
+       
+    
+      <p>
+      This is the traditional form of education in 5th century BCE Athens, 
+      but Socrates opens it to girls and removes other 
+      problems he takes to have plagued  its traditional implementation.  
+      </p>
+      
+      <p>
+      Education in   "music" (μουσική) is not what we may initially think. It is education in the arts over which the "Muses" 
+      (<a href="http://www.perseus.tufts.edu/hopper/morph?l=*mou%3Dsa&la=greek&can=*mou%3Dsa0&d=Perseus:text:1999.04.0057:entry=*mou=sa&i=1#lexicon">Μοῦσαι</a>)
+      preside.
+     
+      To be "musical" is to be skilled
+          in these arts. 
+         It is to be cultured.
+          The Muses preside primarily over poetry sung to music,
+           but μουσική also covers the fine arts more generally.
+      </p>
+      
+      <h2>Impressing Character on Children</h2>
+      
+      <p>
+     
+       
+        Because the aim of education is to impress a certain
+        character on the children, it is necessary to control the stories the children hear so
+        that this μουσική instills the right convictions in them
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D377b"><em>Republic</em> II.377b</a>).
+       </p> 
+		
+		<p>
+		The tales they hear must be of "virtue"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D378e"><em>Republic</em> II.378e</a>).
+      </p>
+      
+      
+       
+      <p>
+        Soon after the children begin training in music, gymnastics too becomes a part of their education
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D403c"><em>Republic</em> III.403c</a>).
+        It trains the body so that it can carry out the demands of virtue.
+      </p>
+
+      <p>
+        &nbsp;&nbsp;"For these two, then, it seems there are two arts which I would say some god gave to mankind,
+        music and gymnastics for the service of the high-spirited principle and the love of
+        wisdom  in them—not for the soul and the body except incidentally, but for the harmonious
+        adjustment of these two principles by the proper degree of tension and relaxation of each.<br>
+        &nbsp;&nbsp;Yes, so it appears. <br>
+        &nbsp;&nbsp;Then he who best blends gymnastics with music and applies them most suitably to the soul
+        is the man whom we should most rightly pronounce to be the most perfectly musical  and harmonious,
+        far rather than the one who brings the strings into unison with one another.<br>
+        &nbsp;&nbsp;That seems likely, Socrates.<br>
+        &nbsp;&nbsp;Then won’t we also need this sort of person in our city, Glaucon, as a permanent overseer, 
+		if indeed its constitution (πολιτεία) is to be preserved?<br>
+        &nbsp;&nbsp;We most certainly shall.<br>
+        &nbsp;&nbsp;These, then, are the impressions (τύποι) for education and upbringing"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D411e"><em>Republic</em> III.411e</a>).
+      </p>
+      
+         <p>
+      <label for="62-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-4" class="margin-toggle">
+        <span class="marginnote">
+       </span>
+      Notice that we do not yet know how the education system gets its knowledge of these "impressions." 
+	  This means we do not yet know how these impressions instill the right convictions about of what is virtuous.
+      
+      </p>
+      
+     
+      <h2>The Rulers are the Best of the Guardians</h2>
+
+      <p>
+       
+        Given the initial education necessary to produce the guardians, Socrates turns to the
+        question of who among these guardians in training should be the rulers in a just city
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D412b"><em>Republic</em> III.412b</a>).
+      </p>
+
+      <p>
+        In answer, he explains that there are 
+        tests to see who acts contrary to their education
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D413c"><em>Republic</em> III.413c</a>).
+        These tests divide the guardians into firsts and seconds. The firsts are
+        the "perfect" or "complete guardians" (φύλακες παντελεῖς), "watchers against
+        foemen without and friends within, so that the latter shall not wish and the
+        former shall not be able to work harm"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D414b"><em>Republic</em> III.414b</a>).
+        These guardians are the "rulers"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)%2Frxwn">ἄρχοντες</a>) in a rightly founded city.
+        The seconds are their "helpers" (ἐπίκουροι). They function as police and military.
+      </p>
+
+      <p>
+       <label for="62-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-5" class="margin-toggle">
+        <span class="marginnote">
+        <!--
+          "Then must we not institute a third kind of competitive test with regard to
+          sorcery and observe them in that? Just as men conduct colts to noises and
+          uproar to see if they are liable to take fright, so we must bring these lads
+          while young into fears and again pass them into pleasures, testing them much
+          more carefully than men do gold in the fire, to see if the man remains immune
+          to such witchcraft and preserves his composure throughout, a good guardian of
+          himself and the culture which he has received, maintaining the true rhythm and
+          harmony of his being in all those conditions, and the character that would
+          make him most useful to himself and to the city. And he who as boy, lad, and
+          man endures the test and issues from it unspoiled we must establish as ruler
+          over our city and its guardian, and bestow rewards upon him in life, and in
+          death the allotment of the supreme honors of burial-rites and other memorials.
+          But the man of the other type we must reject"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D413d"><em>Republic</em> III.413d</a>).
+        -->
+       
+        
+         &nbsp;&nbsp;"You remember, I presume, that after distinguishing three kinds
+          in the soul, we tried to bring out what justice, temperance, courage, and wisdom
+          each is.<br>
+          &nbsp;&nbsp;If I did not remember that, Socrates, I should not deserve  to hear the rest.<br>
+         &nbsp;&nbsp;So do you also remember what we said before that?<br>
+          &nbsp;&nbsp;What was that?<br>
+          &nbsp;&nbsp;We were saying, I believe, that for the finest discernment of 
+          these things another longer way was required that would make them plain to one who took it..."
+          (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D6%3Asection%3D504a"><em>Republic</em> VI.504a</a>).
+    
+        <br><br>
+        
+         "[T]he idea of the good (ἡ τοῦ ἀγαθοῦ ἰδέα) is the
+        most important thing to learn about, and that it is by their relation to it that
+        just things and the others become useful and beneficial"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D6%3Asection%3D505a"><em>Republic</em> VI.505a</a>).
+       
+        <br><br>
+        
+          "[T]hose [selected to be guardians and] who have survived the tests and approved
+        themselves altogether the best in every task and form of knowledge must be
+        brought at last to the goal. We shall require them turn upwards the vision of
+        their souls and fix their gaze on that which sheds light on all, and when they
+        have thus beheld the good itself (τὸ ἀγαθὸν αὐτό) they shall use it as a pattern
+        to order the city and the citizens and themselves throughout the remainder of
+        their lives, each in his turn, devoting the greater part of their time in the
+        love of wisdom (φιλοσοφίᾳ), but when the turn comes for each, toiling in the
+        service of the city and holding office for the city's sake, regarding the task
+        not as something fine but as a necessity; and so, when each generation has
+        educated others like themselves to take their place as guardians of the city,
+        they shall depart to the Islands of the Blest and there dwell. And the city
+        shall establish public memorials and sacrifices for them as to divinities if the
+        Pythian oracle approves or, if not, as to happy and godlike men (εὐδαίμοσί τε
+        καὶ θείοις)"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D540a"><em>Republic</em> VII.540a</a>).
+        
+		<!--
+		 Xenophon (a younger contemporary of Socrates) 
+    says that "Socrates turned away from thinking about the way in which god
+          contrives  each of the celestial phenomena"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0208%3Abook%3D4%3Achapter%3D7%3Asection%3D6"><em>Memorabilia</em> IV.7</a>).
+      
+   -->
+            </span>
+        This makes it sound as if the education of the guardians is now complete, but this is not true. In 
+		Book VII, Socrates sets out a futher, higher education for the guardians who are to rule in a just city
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D519c"><em>Republic</em> VII.519c</a>).
+        </p>
+		
+		<p>
+		The higher education consists in training in arithmetic, geometry, astronomy, and harmonics
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D522c"><em>Republic</em> VII.522c</a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D526c">VII.526c</a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D527d">VII.527d</a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D530d">VII.530d</a>).
+        When these guardians are thirty, there is a second selection of the best. They 
+        receive  education
+       in dialectic
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D532b"><em>Republic</em> VII.532b</a>, 
+         <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D537d">VII.537d</a>).
+        After five years of training, they "hold commands in war and the
+        other offices" to gain experience
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D539e"><em>Republic</em> VII.539e</a>).
+        This continues until they are fifty. At this point, those who have excelled 
+        are 
+        ready 
+        behold the  "the good itself"  and to rule themselves and the city.
+      </p>
+      
+      
+      
+      <p>
+      This, finally, tells us how the education system  gets its knowledge of
+      the "impressions" that instill the right convictions in the children. The  guardians 
+      have somehow gotten this knowledge by grasping  "the good itself." The details here are very hard to see. The point, though, 
+	  is that given their grasp of the "good itself," the rulers 
+       lay out the education system in the city as part of their ruling over  the citizens in a rightly founded city.
+       </p>
+      
+      
+      
+     <p>
+       With this answer, Plato departs from what the historical Socrates seemed to think. 
+	   </p>
+	   
+	   <p>
+       As Plato portrays him in the early dialogues, Socrates gives no indication that 
+	   any such sciences  are necessary to know 
+       what is good and what is bad. Nor does he talk about grasping the good itself.
+	   He seemed to think that to become wise, we must make our beliefs consistent by living ascetically and engaging
+	   in dialectic.
+     </p>
+     
+	 <p>
+	 Now, in the <em>Republic</em>, the path to wisdom is much more involved and hard to understand.
+	 </p>
+     
+   
+      
+
+      <h2>The Fitting Organization in a Just City</h2>
+
+     
+
+      <p>
+       Education is an essential part of the fitting organization that constitutes justice in the city. 
+       </p>
+
+       <p>
+	   It  gives some citizens the ability to be rulers in the city, others the ability to be helpers or auxiliaries to the rulers, and yet 
+        others  the ability to be workers in the city. 
+		</p>
+		
+		<p>
+		Further, it is essential to this organization that those 
+        who are best able to rule in the city are the rulers, those who are best able to assist the rulers by 
+        enforcing the rules are the auxiliaries, and those who are best able to produce the services 
+        and material  goods are the workers who produce them.
+      </p>
+	  
+	  <p>
+	  This gives us Socrates' answer to the question of what justice is in a city.
+	  </p>
+
+      <p>
+        <label for="62-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-6" class="margin-toggle">
+        <span class="marginnote">
+          "At last, then,  [Glaucon,] son of Ariston, your city [the rightly founded city whose 
+		  organization I have been describing] may be considered as
+          established. The next thing is to procure a sufficient light somewhere and to
+          look yourself, and call in the aid of your brother [Adeimantus] and of
+          Polemarchus and the rest, if we may in any wise discover where justice and
+          injustice should be in it"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D427d"><em>Republic</em> IV.427d</a>).
+    
+        </span>
+        "The doing of one's own job by the workers, the auxiliaries, and the rulers,
+        each doing its own work in the city, is justice (δικαιοσύνη) and renders the
+        city just"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D434c"><em>Republic</em> IV.434c</a>).
+      </p>
+      
+      <p>
+      A city organized in this way, Socrates thinks, best achieves the purpose for which human beings
+      organize themselves into cities. To the extent possible, it results in the good life for the citizens of the city.
+      </p>
+      
+      
+
+      <h2>What Justice is in the Individual</h2>
+
+      <p>
+        <label for="62-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-7" class="margin-toggle">
+        <span class="marginnote">
+          "If you call a thing by the same name whether it is big or little, it is like in
+          the way in which it is called the same or like. Then a just man too will not
+          differ at all from a just city in respect of the very form of justice, but will
+          be like it. But now the city was thought to be just
+          because three natural kinds existing in it performed each its own function, and
+          again it was temperate, brave, and wise because of certain other affections and
+          habits of these three kinds. Then, my friend, we shall thus expect the
+          individual also to have these same forms in his soul, and by reason of identical
+          affections of these with those in the city to receive properly the same
+          appellations"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D435a"><em>Republic</em> IV.435a</a>).
+
+          <br><br><br>
+
+          "The matter begins to be difficult when you ask whether we do all these things
+          with the same thing or whether there are three things and we do one thing with
+          one and one with another--learn with one part, feel anger with
+          another, and with a third desire the pleasures of nutrition and generation
+          and their kind, or whether it is with the entire soul   we
+          function in each case when we set out for something"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D436a"><em>Republic</em> IV.436a</a>).
+        </span>
+        Once Socrates and his interlocutors have found what they take to be justice in a city, they apply their results to find
+        justice in an individual human being. They appeal to a principle about the use
+        of words: that when someone uses the same predicate to say that different
+        things are just (for example, that "this city is just" and that "this human being is just"), he is
+        saying the same thing of each of the things to which he applies the predicate.
+      </p>
+
+      <p>
+        Given this principle about the use of words and  that
+        justice in a city is an organization of the parts of a city, it seems to
+        follow that the soul has parts and that justice in the individual is an organization of these parts.
+      </p>
+
+      <p>
+        To settle the question of whether the soul has parts and what they are if it does, Socrates appeals to a principle about opposites. As we saw in the prior
+        lecture, he takes this argument
+        to show that  the soul is tripartite.
+      </p>
+
+      <p>
+         Socrates thinks that  one 
+        organization of the parts of the soul  is fitting because it is the most beneficial. 
+       
+        In this organization, which is justice in the individual, reason is wise and rules.
+         
+        </p>
+        
+	  
+	  
+
+      <p>
+	   <label for="62-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-8" class="margin-toggle">
+        <span class="marginnote">
+		
+		<br>
+       
+	    "[Reason and spirit] will exercise authority over the
+        appetite, the largest part of the soul and is insatiable for
+        possessions. They will watch over it to see that it is not filled with what we
+        call pleasures of the body, and by becoming enlarged and strong thereby no
+        longer does its own job but attempts to enslave and rule over those over whom
+        it is not fitted  to rule, and so upsets everyone's whole life"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D442a"><em>Republic</em> IV.442a</a>).
+     
+	    <br><br>
+		
+		 "[Justice] does not lie in a man's external actions, but in the way he acts
+        within himself.... He does not allow each part of himself to perform the work
+        of another, or the parts of his soul to meddle with one another. He regulates
+        well what is really his own and rules himself. He puts himself in order, ...
+        and harmonizes  the three parts of himself... He binds them together, and
+        himself from a plurality becomes a unity. ... He thinks that the just and
+        beautiful action, which he names as such, to be that which preserves this
+        state and indeed helps achieve it, wisdom to be the knowledge which oversees
+        this action; and believing and naming the unjust action to be that which
+        destroys it, and ignorance the belief which oversees that"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D443d"><em>Republic</em> IV.443d</a>).
+     
+		
+		
+		</span>
+        &nbsp;&nbsp;"And so it is fitting for the reasoning part to rule, being wise and exercising
+        foresight on behalf of the whole soul, and for the spirited part to obey it and be its ally?<br>
+        &nbsp;&nbsp;Assuredly, Socrates"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D441e"><em>Republic</em> IV.441e</a>).
+      </p>
+
+     <p>
+	 The just, because in them reason is wise and rules, 
+	 know what is good and what is bad and act on this basis. 
+	 </p>
+	 
+	 <p>
+	 This conception of justice in the individual makes the just much rarer than we might initially expect. Socrates, in the early dialogues, shows that none of
+	 his interlocutors are wise. It follows that none of them are just.
+	 </p>
+	 
+	 <p>
+	 It follows too, it seems, that in the rightly founded city Socrates describes, only the guardians are just because
+	 only they are wise. The others take their direction from the guardians and act on the habits education ingrains.
+	 </p>
+      
+       <h2>Wisdom and the Virtues of Character</h2>
+      
+      
+
+      <p>
+        Socrates' view in earlier dialogues, as we have seen, is that the good life is a matter of 
+        knowing what is good and what is bad. This knowledge is wisdom. 
+        It is sufficient for the virtues of character and thus for the  good life.
+      </p>
+
+      <p>
+        Plato does not have this view in the <em>Republic</em>. He still  accepts
+        that the good life is a matter of knowing what is good and what is bad, 
+        but now he seems to accept this view in a highly qualified form.
+      </p>
+      
+      
+        
+        <p>
+        Justice, not wisdom, is the state of the soul sufficient for possessing the virtues of character. 
+        </p>
+		
+		<p>
+		In a just soul, each of the three parts 
+        of the soul does its own
+        job. When reason is doing its own job, it 
+        knows what is good and is in control and directs action.
+        The just soul, then,
+        is wise. Spirit upholds the declarations of reason
+        against the temptation to seek pleasures of the body. 
+        The just soul is thus courageous.
+        Appetite is under control of reason with the spirit
+        as its ally. So the just soul is not only wise and courageous. It is temperate too.
+      </p>
+
+      <p>
+        &nbsp;&nbsp;"Then, wouldn't these two parts also do the finest job of guarding the whole soul
+        and the body against external enemies--reason by planning, spirit by fighting,
+        following its leader, and carrying out the leader's decision through its
+        courage?<br>
+        &nbsp;&nbsp;Yes, Socrates, that is true.<br>
+        &nbsp;&nbsp;And it is because of the spirited part, I suppose, that we call a single individual
+        courageous, namely,
+        when it preserves through pains and pleasures the declarations of reason about what is to be feared
+        and what isn't.<br>
+        &nbsp;&nbsp;That is right.<br>
+        &nbsp;&nbsp;And we'll call him wise because of that small part of himself that rules in him and makes those declarations
+        and has within it the knowledge of what is advantageous for each part and for the whole soul, which is the
+        community of all three parts.<br>
+        &nbsp;&nbsp;Absolutely.<br>
+        &nbsp;&nbsp;And isn't he temperate because of the friendly and 
+        harmonious relations between the same parts, namely when
+         the ruler and the ruled believe in common (ὁμοδοξῶσι) 
+        <label for="62-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-9" class="margin-toggle">
+        <span class="marginnote">
+       
+        </span>
+           that reason should rule and don't engage in civil war
+    
+        against it?<br>
+        &nbsp;&nbsp;Temperance is nothing other than that, in the city and in the individual"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D442b"><em>Republic</em> IV.442b</a>).
+      </p>
+      
+     
+      
+
+      <br><br>
+
+      <hr style="width:10%">
+      <p class="small"><a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>
+
+        <br><br>
+
+        Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D2a"><em>Euthyphro</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D178a"><em>Laches</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D447a"><em>Gorgias</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Asection%3D309a"><em>Protagoras</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DMeno%3Asection%3D70a"><em>Meno</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D57a"><em>Phaedo</em></a>,
+        <a class="two" href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D327a"><em>Republic</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D142a"><em>Theaetetus</em></a>
+
+        <br>
+
+        Aristotle, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0058%3Abook%3D1%3Asection%3D1252a"><em>Politics</em></a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott,
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)ndrei%2Fa">ἀνδρεία</a>, andreia, noun, "manliness, brave" (one of the cardinal virtues)
+
+        <label for="62-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-10" class="margin-toggle">
+        <span class="marginnote">
+          Wisdom, bravery, temperance, and justice are the "cardinal" virtues, the virtues on which human perfection hinges.
+          <br><br>
+          <!-- 
+          For lists of the virtues, see
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plat.%20Lach.%20199D&lang=original"><em>Laches</em> 199d</a>,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plat.%20Prot.%20329C&lang=original"><em>Protagoras</em> 329c</a>,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plat.%20Meno%2078D&lang=original"><em>Meno</em> 78d</a>, 
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D69b"><em>Phaedo</em> 69b</a>.
+           -->
+           
+          (The place of piety is a little unclear. 
+          
+           Socrates seems to give different explanations
+           (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D12d"><em>Euthyphro</em> 12d</a>,
+         
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plat.%20Gorg.%20507B&lang=original"><em>Gorgias</em> 507b</a>).)
+          
+           
+          
+          <br><br>
+
+          The Latin noun <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=cardo"><em>cardo</em></a> means "the hinge of a door or gate."
+
+          <br><br>
+
+          "Virtue may be defined as a habit of mind in harmony with reason and the order
+          of nature. ... It has four parts: wisdom, justice, courage, temperance"
+         (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_inventione/1949/pb_LCL386.327.xml"><em>On Invention</em> II.159</a>).
+        </span>
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da(rmoni%2Fa">ἁρμονία</a>, harmonia, noun, "means of joining, fastening"        <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Ddikaiosu%2Fnh">δικαιοσύνη</a>, dikaiosynē, noun, "justice" (one of the cardinal virtues)    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)leuqeri%2Fa1">ἐλευθερία</a>, eleutheria, noun, "freedom"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)leuqe%2Frios">ἐλευθέριος</a>, eleutherios, adjective, "acting and thinking like the free"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*e%3Aentry+group%3D76%3Aentry%3De%29leuqerio%2Fths">ἐλευθεριότης</a>, eleutheriotēs, noun, "the mode of thinking and acting which suits  the free,"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)leu%2Fqeros">ἐλεύθερος</a>, eleutheros, adjective, "free"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)piqumhtiko%2Fs">ἐπιθυμητικός</a>, epithymētikos, adjective, "desiring," (τὸ ἐπιθυμητικός = "the appetitive part [of the soul]")      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dqumoeidh%2Fs">θυμοειδής,</a>, thymoeid&#275;s, adjective, "high-spirited" (τὸ θυμοειδές = "the spirited part [of the soul]")      <br>
+        <a href="">καθαίρω</a>, kathairō, verb, "cleanse, purify" <br>
+
+        <label for="62-11" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-11" class="margin-toggle">
+        <span class="marginnote">
+          κεκαθαρμένη πόλις, "purified city"
+          <br><br>
+          &nbsp;&nbsp;"And by the dog, without being aware of it, we have been purifying  the city which a
+          little while ago we said was luxurious.<br>
+          &nbsp;&nbsp;That is because we are showing good sense (σωφρονοῦντές).<br>
+          &nbsp;&nbsp;Then let us complete the purification"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D399e"><em>Republic</em> III.399e</a>).
+        </span>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=ka/qarsis">κάθαρσις</a>, katharsis, noun, "cleansing, purification"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=logistiko/s">λογιστικός</a>, logistikos, adjective, "skilled in calculating," (τὸ λογιστικόν = "the reasoning part [of the soul]")    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=oi)kei=os">οἰκεῖος</a>, oikeios, adjective, "proper, fitting, suitable"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Doi)keiopragi%2Fa">οἰκειοπραγία</a>, oikeiopragia, noun, "minding one's own affairs"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Do(sio%2Fths">ὁσιότης</a>, hosiotēs, noun, "piety," (a subdivision of justice in the cardinal virtues),    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dprosh%2Fkw">προσήκοντα</a>, pros&#275;konta, participle as adjective, "befitting, proper    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/morph?l=sofi%2Fa&la=greek&can=sofi%2Fa0&prior=fro/nhsis&d=Perseus:text:1999.04.0094:book=4:section=427e&i=1#lexicon">σοφία</a>, sophia, noun, "wisdom" (one of the cardinal virtues)
+
+        <br>
+        <label for="62-12" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="62-12" class="margin-toggle">
+        <span class="marginnote">
+          φλεγμαίνουσα πόλις, "fevered city"
+          <br><br>
+          "It is not the origin of a city, then, that we are considering but that of
+          a luxurious city. Perhaps that isn't such a bad suggestion. For by observing such a city we might discern the origin of 
+          justice and injustice in cities. The true city I believe to be the one we have 
+          described—the healthy city, as it were. But if it is your pleasure that we 
+          contemplate also a fevered city, there is nothing to hinder"
+         (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D372e"><em>Republic</em> II.372e</a>).
+        </span>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dfle%2Fgma">φλέγμα</a>, phlegma, noun, "inflammation," (from <a
+          href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dfle%2Fgw">φλέγω</a>, phlegō, verb, "burn")
+
+        <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dflegmai%2Fnw">φλεγμαίνω</a>, phlegmainō, verb, "to be heated, inflamed, fester"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dflegmatiko%2Fs">φλεγματικός</a>, phlegmatikos, adjective, "abounding in phlegm"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfro%2Fnhsis">φρόνησις</a>, phronēsis, noun, "purpose, intention," alternative for σοφία in the cardinal virtues      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dswfrosu%2Fnh">σωφροσύνη</a>, sōphrosynē, noun, "soundness of mind, self-control, temperance" (one of the cardinal virtues)
+
+        <br><br>
+
+        Charlton T. Lewis, Charles Short, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DA%3Aentry+group%3D1%3Aentry%3DA1"><em>A Latin Dictionary</em></a>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=cardo">cardo</a>, noun, "the hinge of a door or gate"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dliber1">liber</a>, adjective, "free"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dliberalis1"> liberalis</a>, adjective, "of or belonging to freedom, relating to the freeborn condition of a man"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=libertas">libertas</a>, noun, "freedom"
+
+        <br><br>
+
+        Arizona State University Library. Loeb Classical Library:
+
+        <br>
+
+        Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL386/1949/volume.xml"><em>On Invention</em></a>
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter63.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter61.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br> <br> <br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics through the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

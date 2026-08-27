@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers.</title>
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosopohers">
+  <meta name="author" content="tom" >
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <article>
+
+    <h1>PHI 328: History of Ancient Philosophy</h1>
+    <p class="subtitle">The Book and the Lecture Notes</p>
+
+    <section>
+
+      <p>
+        <label for="book-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="book-1" class="margin-toggle" />
+        <span class="marginnote">
+          Thomas A. Blackson<br>
+          Philosophy Faculty<br>
+          School of Historical, Philosophical, and Religious
+          Studies<br>
+          Arizona State University<br>
+          Tempe, AZ. 85287-4302<br>
+          <a href="mailto:blackson@asu.edu">blackson@asu.edu</a><br>
+          <a href="../index.html">tomblackson.com</a>, <a href="http://www.public.asu.edu/~blackson/">www.public.asu.edu/~blackson</a>
+
+          <br><br><br><br>
+
+          <img src="cover.jpg" alt="Book Cover">
+        </span>
+        When I first started teaching this class, I got the strong impression that 
+        the students wanted to do something they were not equipped to do. They 
+        did not want to spend their time taking notes. They wanted to listen
+        and think about the material, and they wanted to ask questions and take part
+        in a discussion. The problem was that prior to the lecture, they did not have enough of an
+        understanding of the material for this to be possible.
+      </p>	
+      
+      
+
+      <p>
+        The standard scholarly works do not solve the problem. These
+        works are very narrowly focused on a period within the history or on a specific
+        text or texts. Beginning students find such detailed analysis and argument
+        difficult to comprehend because so much of it presupposes a general
+        understanding of the lines of thought that run through and define the Ancient philosophical
+        tradition that these students themselves lack.
+      </p>
+
+      <p>
+        The standard anthologies are the traditional alternative, but they do not
+        provide enough explanation for beginning students. They provide brief
+        introductory remarks, and these remarks are almost always too brief to provide
+        the context beginning students need to understand what the Ancient philosophers are thinking.
+      </p>
+
+      <p>
+        I wrote <em>Ancient Greek Philosophy</em> in an effort to solve this problem.
+      </p>
+
+      <p>
+        I still think the book is a step in the right direction, but I knew when I published 
+        it that I could improve on its explanations if I were given more time. 
+        So almost immediately after the book went into print, I began to construct a set of 
+        online lecture notes (linked from the
+        syllabus for the course) to  supplement and sometimes correct the book. I intend
+        these lectures notes to supersede the book. The book 
+        is frozen in time. The lecture notes are not. The cloud interface  
+        makes it possible for me to continue to revise the lectures notes 
+        to improve them, and  it allows me to integrate
+        links to the Greek and Latin texts and their translations that are freely available online.
+        
+        
+        <p>
+         The cloud interface also 
+        allows me to help make the history of Ancient philosophy more accessible. I learned
+        how to buy a domain name and put these lecture notes on a server I rent from DigitalOcean.
+       
+        
+      </p>
+
+      <h2>Errata in the Book</h2>
+
+      <p>
+        Here are the typos I know in the book. Please report others, and I will add them to the list.
+      </p>
+
+      <p>5: "In spite the" should be "In spite of the"</p>
+      <p>17, note h: "Anaxamander, for example" should be "Anaximander, for example"</p>
+      <p>22: "verymany" should be "very many"</p>
+      <p>23: "must either be competely or not all" should be "must either be completely or not at all"</p>
+      <p>23: "how could what is be in the future?" should be "how could what is not be in the future?"</p>
+      <p>25: "indivisible and indestuctible" should be "indivisible and indestructible"</p>
+      <p>27: "DK 78 B 11" should be "DK 68 B 11"</p>
+      <p>27: "in Pamenides" should be "in Parmenides"</p>
+      <p>40, note a: "the Athenians in the battle" should be "the Athenians in battle"</p>
+      <p>50: "what it not is impious" should be "what is not is impious"</p>
+      <p>55, note u: "has in him in" should be "has in mind in"</p>
+      <p>60: "fail do it" should be "fail to do it"</p>
+      <p>64: "as at least as" should be "at least as"</p>
+      <p>71, note a: "amazed if knew how much" should be "amazed if he knew how much"</p>
+      <p>74, note e: "rather than true statesman" should be "rather than true statesmen"</p>
+      <p>74, note e: "so-called 'statesman'" should be "so-called 'statesmen'"</p>
+      <p>111: "goes on to to tell" should be "goes on to tell"</p>
+      <p>207: "in its natural and incarnate state" should be "in its natural and disincarnate state"</p>
+      <p>229, note a: "In 322, Alexander" should be "In 332, Alexander"</p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="syllabus.html"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="syllabus.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br>
+        </h5>
+      </div>
+
+      <br><br><br>
+
+      <p class="hr"></p>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../lastLine.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

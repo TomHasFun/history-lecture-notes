@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.11" >
+  <title>Supplementary Texts</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <article>
+
+    <h1>History of Ancient Philosophy</h1>
+    <p class="subtitle">PHI: 328. Supplementary Texts</p>
+
+    <section>
+
+      <br><br>
+
+      <p>
+        &bull;
+        <em>Readings in Ancient Greek Philosophy: From Thales to Aristotle</em>, <br>
+        S. Marc. Cohen, Patricia Curd, and C. D. C. Reeve.
+      </p>
+
+      <p>
+        This is the now standard anthology from Thales to Aristotle. It is organized
+        chronologically. The Presocratics are first, followed by the Sophists, Plato,
+        and concluding with Aristotle. (It does not contain texts for the Hellenistic
+        philosophers.) The translations are modern, and the selections are reasonable.
+        This anthology is a good choice for a student who wants more modern translations
+        than those in the Perseus Digital Library but does not want complete works.
+      </p>
+
+      <br>
+
+      <p>
+        &bull;
+        <a href="https://www.hrstud.unizg.hr/_download/repository/Curd,_A_Presocratics_Reader.pdf"><em>A Presocratics Reader</em>. <em>Selected Fragments and Testimonia</em></a>,  <br>
+        Edited, with Introduction, by Patricia Curd. <br>Translations by  Richard D. McKirahan and Patricia Curd.</p>
+
+      <p>
+        This is a set of translations and short introductions. The Presocratics are
+        not on the internet as far as I know, so this is a useful and relatively
+        inexpensive sourcebook.
+      </p>
+
+      <br>
+
+      <p>
+        &bull;
+        <a href="https://www.hrstud.unizg.hr/_download/repository/McKirahan,_Philosophy_Before_Socrates,_2nd_ed.pdf"><em>Philosophy Before Socrates</em></a>, <br>
+        Richard D.  McKirahan, Jr.
+      </p>
+
+      <p>
+        This is a set of translations and detailed commentary on the Presocratics. It
+        does not contain the Greek texts. The commentary is sensible, so this has
+        become a standard reference work.
+      </p>
+
+      <br>
+      <!--
+          <p>&bull;<em>The Presocratic Philosophers. A Critical History
+          with a Selection of Texts</em>, <br>
+          G. S. Kirk, J. E. Raven,
+          and M. Schofield.</p>
+         <br>
+         -->
+
+      <p>&bull; <em>Early Greek Philosophy</em>, <br>
+        Edited and translated by André Laks and Glenn W. Most.
+      </p>
+
+      <p>
+        This work is in nine volumes. It contains translations and the Greek texts for
+        the Presocratics and the Sophists. These volumes are reference works.
+      <p>
+
+      </p>
+
+      <br>
+
+      <p>
+        &bull; <em>Plato. Complete Works</em>, <br> edited by John Cooper and D. S. Hutchinson
+      </p>
+
+      <p>
+        This is the now standard collection of translations of Plato's works. There
+        is no superior complete set of translations in English, but the translations
+        of Plato freely available in the Perseus Digital Library and elsewhere are
+        more than good enough for most purposes. Further, there are better
+        translations of some of Plato's more popular works.</p>
+      <br>
+
+      <p>
+        &bull; <em>Complete Works of Aristotle</em>, <br> edited by Jonathan  Barnes.
+      </p>
+
+      <p>
+        This is the now standard collection of translations of Aristotle's works.
+        There is no superior complete set of translations in English. Translations
+        of Aristotle are more difficult to find on the internet. The Perseus Digital
+        Library has only a couple of translations.
+      </p>
+
+      <br>
+
+      <p>&bull; <em>Hellenistic Philosophy</em>. <em>Introductory Readings</em>, <br>
+        Brad Inwood and L. P. Gerson.
+      </p>
+
+      <p>
+        This is a standard anthology of texts for the Hellenistic philosophers. It is
+        has selections from the three main Hellenistic schools. The first part of the
+        book is devoted to Epicureanism, the second part to Stoicism, and the third
+        part to Skepticism. The selections are reasonable, and the translations are
+        modern. Because the sources for the Hellenistic philosophers are scattered in
+        many different authors, this anthology is a useful and relatively inexpensive
+        sourcebook.
+      </p>
+
+      <br>
+
+      <p>&bull; <em>The Hellenistic Philosophers</em>. <br>
+        Volume I. <em>Translations of the Principal Sources, with Philosophical Commentary</em>. <br>
+          Volume II. <em>Greek and Latin Texts, with Notes and Bibliography</em>, <br>
+          A. A. Long and D. N. Sedley.
+      </p>
+
+      <p>
+        These volumes are the now standard set of translations, collection of Greek
+        texts, and commentary on the Hellenistic philosophers. The texts are
+        organized in rough chronological order. Early Pyrrhonism is first, followed
+        by Epicureanism, Stoicism, the Academics, and finishing with the Pyrrhonist
+        revival. This is an essential reference work. The selections and commentary
+        are reasonable, and the Greek texts are difficult to find elsewhere.
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="syllabus.html"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="syllabus.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5><a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2010.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../lastLine.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

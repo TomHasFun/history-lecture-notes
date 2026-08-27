@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <title>Socrates | Selected Texts</title>
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<article>
+
+  <div id="myModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="img01" src="?" alt="?">
+    <div id="caption"></div>
+  </div>
+
+  <h1>SOCRATES</h1>
+  <p class="subtitle">The Historical Figure and the Character</p>
+
+  <section>
+
+    <p>
+      <label for="soc_readings-0" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-0" class="margin-toggle">
+      <span class="marginnote">
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0104%3Aentry%3Dsocrates-bio-7">Socrates</a>, 470-399 BCE.
+      
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0104%3Aentry%3Dplato-bio-2">Plato</a>, 429 -347 BCE.
+
+        <br><br><br><br><br>
+
+        Plato's dialogues belong to a genera Aristotle calls  "accounts of Socrates" (Σωκρᾰτικοί λόγοι)
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0056%3Asection%3D1447b"><em>Poetics</em> 1447b</a>).
+      </span>
+      Socrates falls between the Presocratic Period and the Period of Schools. 
+      </p>
+      
+      <p>
+      The Presocratic Period ends
+      when Socrates gets a reputation for wisdom. This must have been before the caricature of
+      Socrates in Aristophanes's <em>Clouds</em> in 423 BCE. 
+      </p>
+      
+      <p>
+      The Period of schools begins when Plato founds the Academy in about 387 BCE.
+      
+      
+      <p>
+      Socrates left no written accounts of what he thought.
+    </p>
+
+    <p>
+      What we know about what Socrates thought, we know primarily on the basis of
+      what the character Socrates says in some of Plato's dialogues. 
+      </p>
+      
+      <p>
+      Plato was a younger contemporary of Socrates' and was 
+	  in the circle around him. 
+      
+    </p>
+
+    <h2>Plato is the Primary Witness</h2>
+
+    <p>
+      <label for="soc_readings-1" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-1" class="margin-toggle">
+      <span class="marginnote">
+
+        We have all of Plato's dialogues. They were transmitted from antiquity in their entirety. This
+        is true of the work of no other philosopher in the Period of Schools.
+
+        <br><br>
+
+        Plato uses his name in the dialogues only three times.
+
+        <br><br>
+
+        "Adimantus, son of Aristo, whose brother is Plato
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3D*pla%2Ftwn">Πλάτων</a>)
+        here"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D34a"><em>Apology</em> 34a</a>).
+
+        "Plato here, men of Athens, and Crito and Critobulus, and Aristobulus tell me
+        to propose a fine of thirty minas, saying that they are sureties for it"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D38b"><em>Apology</em> 38b</a>).
+
+        "Plato, I think, was ill"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D59b"><em>Phaedo</em> 59b</a>).
+
+        <br><br>
+
+        Plato dialogues traditionally divide into early, middle, and late dialogues.
+        This chronology is based largely on references in the dialogues and on the
+        particular issues discussed in the dialogues. 
+        There is controversy over the details, but I accept this general interpretation in these
+        lectures notes.
+
+        <br><br>
+
+        The <em>Apology</em>, <em>Euthyphro</em>, <em>Laches</em>, <em>Hippias
+        Major</em>, <em>Protagoras</em>, <em>Gorgias</em> are traditionally early Platonic
+        dialogues. 
+        <br><br>
+
+        The <a href="http://stephanus.tlg.uci.edu.ezproxy1.lib.asu.edu/">Thesaurus Linguae Graecae</a>
+        word counts:
+
+        <br> <br>
+
+       <em>Apology</em> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8,854<br>
+       <em>Euthyphro</em> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5,464<br>
+        <em>Laches</em> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8,021<br>
+       <em>Hippias Major</em> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8,911<br>
+        <em>Protagoras</em>  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18,077<br>
+          <em>Gorgias</em>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27,824  <br>
+      
+        <em>Meno</em>  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10,396<br>
+         <em>Phaedo</em>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22,633<br>
+       
+        <em>Republic</em>  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;89,359    <br>
+        <em>Timaeus</em>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24,104    <br>
+        
+        <br><br>
+		
+		The <em>Gorgias</em> seems to be a late early dialogue.
+		<br><br>
+
+      
+        The <em>Meno</em>  has
+        features of both the early and middle dialogues, but traditionally it is a middle dialogue.
+        
+        <br><br>
+        
+          The <em>Phaedo</em> and  <em>Republic</em> are traditionally middle
+        dialogues. 
+        
+       <br><br>
+        
+        
+        The <em>Timaeus</em> is a traditionally late dialogue.
+      </span>
+      Plato, in this way, is the primary witness for Socrates and what he thought.
+    </p>
+
+    <p>
+     To move from what the character Socrates says to what the historical figure thought, 
+     we need an 
+     assumption about the connection between the character Socrates and the historical figure.
+	  </p>
+	  
+	 
+    
+    <a id="assessment"></a>
+    
+    <h3>The Historical Model</h3>
+    
+    <p>
+      The <em>historical model</em> provides one way Plato might have understood this connection.
+     </p>
+	 
+	  <p>
+	  Plato's dialogues
+       purport to be conversations that took place in Athens at various points in
+      Socrates' life. The dramatic dates make it impossible 
+      that Plato is always preserving a record of conversations he witnessed, but
+      it might be that in dialogues that contain conversations he did not witness, he
+      is taking things he has heard Socrates say and placing them in a fictional
+      context. On this model,  Plato's dialogues are 
+      primarily historical.
+    </p>
+    
+     <h3>The Philosophical Model</h3>
+    
+    <p>
+      The <em>philosophical model</em> provides another way Plato might have understood the connection.
+	  </p>
+	  
+	  <p>
+      On this model, Plato's intent is  primarily  philosophical. He uses 
+	  the character to help him understand the philosophical points he takes the historical Socrates to be trying to make.
+
+      <label for="soc_readings-2" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-2" class="margin-toggle">
+      <span class="marginnote">
+
+      </span>
+      Plato makes the character  say the sorts of things he  heard the historical Socrates
+      say, but he makes him say them in a way that highlights what Plato himself thinks is right
+	  and wrong about them. This means the connection between the character 
+	  and the man is not primarily historical. The character sometimes says things the historical Socrates did not.
+    </p>
+    
+    
+    
+     <h2>The Model in these Lectures</h2>
+    
+     <p>
+      I assume in these lectures notes that the philosophical model is the right way to think about the character Socrates in Plato's dialogues.
+      I think we can know that the historical Socrates was perplexing and that
+      Plato  
+      mixes fact and fiction to bring out what he
+      understands as the significance of what the historical Socrates said and how he lived.
+      
+      <label for="soc_readings-3" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-3" class="margin-toggle">
+      <span class="marginnote">
+      
+      </span>
+      
+    </p>
+
+    
+
+    <p>
+      The philosophical model is compatible with skepticism about what Socrates thought.
+    </p>
+	
+	<p>
+	   We might think that 
+       now
+      we  are in no position to know where in the dialogues
+      Plato is stating what  the historical Socrates believed and where he is giving
+      his interpretation.
+    </p>
+
+    <p>
+      I myself reject this skepticism. I think we can know that the historical Socrates believed that
+    </p>
+    
+    <p class="subcontent">
+      &bull; Living the good life requires  a certain competency<br>
+      &bull; this competency is the ability to control oneself so that one lives the good life<br>
+      &bull; someone controls himself in this way just in case his soul  has virtue <br>
+      &bull; the soul has virtue just in case it has wisdom<br>
+	  &bull; no one is born with wisdom and hence with  virtue<br>
+      &bull; the "love of wisdom"  (φιλοσοφία) is the  way to acquire wisdom 
+      
+    </p>
+    
+    <p>
+    I think that in the <em>Apology</em> and in other  dialogues, 
+    Plato makes the character Socrates say
+    the things the historical Socrates said to express these beliefs and that Plato does this  to think 
+    about and
+    understand these beliefs
+    in enough detail to know whether they are  true. 
+    </p>
+	
+	
+
+    <h2>The Sources for the Platonic Dialogues</h2>
+
+    <p>
+      <label for="soc_readings-4" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-4" class="margin-toggle">
+      <span class="marginnote">
+        Sheets of papyrus were made from the pith of the papyrus plant. (The English
+        'papyrus' transliterates the Greek
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=pa/puros">πάπυρος</a>.)
+        Books first took the form of papyrus sheets glued together in a scroll or roll
+        of papyrus. In the late Roman Empire, in the 2nd to the 4th century CE,
+         books were produced in the form of a codex. A codex
+        consists of squires of sheets of papyrus or parchment put together to form a
+        group of leaves or pages. (Parchment is writing material made from the skin of
+        animals.)
+
+        <br>
+
+        <img src="reg_roll.gif" alt="">
+        <img src="codex.gif" alt="">
+      </span>
+      The oldest sources for Plato's dialogues are the papyri from the 2nd and
+      3rd century CE, but they contain only fragments of the text. The Platonic
+      dialogues as they exist today are based on Byzantine manuscripts from the
+      9th and 10th century CE that were produced in Greek-speaking areas ruled from Constantinople.
+      <label for="soc_readings-5" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-5" class="margin-toggle">
+      <span class="marginnote">
+
+        <br><br>
+
+        In 324 CE,  the Roman Emperor Constantine made the
+        city of Byzantium the capital of the Empire. Later it become known as Constantinople, the "City of
+        Constantine."
+
+        <br><br>
+
+        In the 9th and 10th century CE, manuscripts in majuscule were
+        rewritten (μεταχαρακτηρισμός, "change of the mark impressed") in the new
+        minuscule. Because the older manuscripts in majuscule were mostly discarded once they
+        were rewritten, the Byzantine manuscripts are the primary link to the dialogues
+        Plato wrote twelve centuries earlier.
+
+        <br><br>
+
+        In Greek palaeography, "majuscules" are large letters and "minuscules" are small
+        letters. Capitals are majuscules made with strokes meeting at angles. They are
+        common on stone or metal because curves are not easily cut into hard surfaces.
+        Uncials are a modification of capitals to include curves. They are common on
+        soft material such as papyrus in which letters are drawn with a pen. (Here is
+        the fifth letter in the Greek alphabet, epsilon, as a capital, Ε, and as
+        a unical, ∈.)
+      </span>
+      Knowledge of Plato spread from the Byzantine Empire to Florence in
+      Italy and to the rest of western Europe in the 14th and 15th
+      centuries.
+    </p>
+
+    <p>
+      The language of Plato's dialogues is Attic Greek. It is one of the four
+      dialects in the surviving Greek texts: Ionic, Aeolic, Arcadian, and Doric.
+      Attic Greek (a subdivision of Ionic) was spoken in Athens in the 5th century BCE, the
+      home of Socrates and Plato. 
+    </p>
+
+    <p>
+      The Attic dialect became the basis for a form of the language, called koine
+      (κοινή, from κοινός "common"), which came to be spoken in
+      much the Mediterranean world. 
+      </p>
+      
+      <p>
+      Koine Greek is the language of the Christian New Testament, and
+      through its use in Constantinople it formed the basis of the language of
+      Byzantine literature. Over time Koine was replaced by other languages, primarily Latin in the west and Arabic in the east.
+   </p>
+
+    <p>
+      Today the Greek spoken in Athens is the sole surviving form of the
+      ancient language.
+    </p>
+
+    <h2>Translations of the Dialogues into English</h2>
+
+    <p>
+      <label for="soc_readings-6" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-6" class="margin-toggle">
+      <span class="marginnote">
+
+        <br><br>
+
+        <em>Platonis opera quae extant omnia</em>, III. <em>Timaeus</em> 32-33.
+
+        <br>
+
+        <img class="myImg" src="Timaeus_stephanus.jpg" alt="<em>Platonis opera quae extant omnia</em>, Henricus Stephanus, Genevae, 1578. <em>Timaeus</em> 32-33">
+
+        <br><br>
+
+        <em>Platonis opera quae extant omnia</em>
+        <a href="https://archive.org/details/platonisoperaqua01plat/page/n5">I</a>
+        (owned and signed by John Adams, 6th president of the United States),
+        <a href="https://archive.org/details/platonisoperaqua02plat/page/n5">II</a>,
+        <a href="https://archive.org/details/platonisoperaqua03plat/page/n6">III</a>.
+      </span>
+      It is conventional in modern translations of Plato to include in the margins what are called <em>Stephanus numbers</em>.
+      These numbers derive from an edition (in three volumes) published in 1578 by Henri
+      Estienne, who also was known as Henricus Stephanus. Each page of Plato's text in this edition is split into two
+      columns. The inner one is the Greek text. The outer one is a Latin
+      translation. The letters between the columns divide the text into sections.
+      </p>
+      
+      <p>
+      The image in the sidenotes (on the right) makes this arrangement a little clearer. It shows pages 32 and 33 of Plato's
+      <em>Timaeus</em>, which is one of his most historically influential dialogues. If you click on the image to enlarge it, it is possible to 
+      see the page numbers and the letters.
+     
+      Stephanus numbers are the traditional way to indicate the correspondence between the words
+      in a translation and the words in 
+      the Greek text that reconstructs what Plato wrote.
+    </p>
+
+    <!--
+      <img style="float:right;padding: 20px 0px 20px 20px;" src=
+      "burnet.jpg" width="300" height="300" alt=
+      ""> </a>
+      -->
+
+    <p>
+      The modern edition of the Platonic corpus is
+      <a href="https://www.oxfordscholarlyeditions.com/view/10.1093/actrade/9780198145691.book.1/actrade-9780198145691-book-1"><em>Platonis Opera</em></a>,
+      which is part of  the
+      <a href="https://www.oxfordscholarlyeditions.com/view/10.1093/oseo/person.00013240?rskey=F0NA3y&result=281">Oxford Classical Texts</a>.
+      John Burnet was the editor of the first editions (1900-1907). 
+      </p>
+      
+      <p>
+      These texts are in the
+	  <a href="http://www.perseus.tufts.edu/hopper/"><em>Perseus Digital Library</em></a>.
+    </p>
+
+    <p>
+      The modern collection of English translations is <em>Plato, Complete
+      Works</em> edited by John M. Cooper and D. S. Hutchinson (Hackett Publishing
+      Company, 1997), but it should not be thought automatically that these translations are the
+      best  available.
+      
+       Translation is not easy, especially for
+      philosophical texts. Translators almost inevitably write some of their
+      interpretation into their translations. For this reason, it is often
+      helpful to look at more than one translation and also to look at older
+      translations. The older translations sometimes sound dated, but they can be
+      revealing because the translators have a different perspective.
+    </p>
+
+
+    <p>
+      <label for="soc_readings-7" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-7" class="margin-toggle">
+      <span class="marginnote">
+
+        <br><br>
+
+        The first editor of the LSJ, Henry George Liddell (1811-1898), was Dean of
+        Christ Church (a college of the University of Oxford), and the father of Alice
+        Liddell, the eponymous Alice of the writings of Lewis Carroll.
+      </span>
+      In the lecture notes, I link to the (freely available) English translations in the
+      <em>Perseus Digital Library</em>.
+      These translations are old enough to be out of copyright. They have some problems, but they are more than good enough for
+      our purposes. They also have several nice features that (as far as I know) are not available
+      elsewhere. The translations are linked to the Greek texts, and the  words in these
+      Greek texts are
+      linked to the LSJ Greek-English Lexicon. This allows us to check the
+      translations against the words that Plato himself is thought to have written.
+    </p>
+
+    <h2>Thinking about Socrates</h2>
+
+    <p>
+      <label for="soc_readings-8" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-8" class="margin-toggle">
+      <span class="marginnote">
+        <!--
+
+        It is common to talk about the character Socrates as one person who appears who retains 
+        his identify in multiple dialogues, but it should be kept in mind that (on the philosophical
+        model for understanding the dialogues) what the character says in a dialogue is a reflection of Plato's
+        attempt to understand the significance of  what the historical Socrates thought 
+        and the unusual life he lived.
+
+        -->
+
+      </span>
+      </p>
+
+    <p>
+      It is not feasible to read all of Plato's dialogues in their entirety in a
+      semester course, but it is good to at least look at some of them. They are 
+      important in the history of
+      philosophy, and many of the dialogues also are wonderful pieces of literature in
+      their own right. They are smart and exhibit a sophisticated and sometimes razor sharp sense of humor.
+    </p>
+    
+    <p>
+     In the next several lectures, we concentrate on the following traditionally early dialogues:
+    </p>
+
+    <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0170%3atext%3dApol."><em>Apology</em></a>  <br>
+
+      This dialogue is set in 399 BCE. It consists in Socrates' defense speech to
+      the jury in what purports to be a record of his trial (at which he was found
+      guilty and sentenced to death).
+      
+      <br><br>
+      
+        The title <em>Apology</em> indicates  that the dialogue is a "defense speech"
+        (an ἀπολογία). Socrates defends himself against the charge of impiety and 
+        corrupting the youth. In the course of doing this, he explains and defends his life in the practice he calls φιλοσοφία.
+    </p>
+
+    <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0170%3atext%3dEuthyph."><em>Euthyphro</em></a><br>
+
+      This dialogue is set  not long before the trial in 399 BCE.
+      <br><br>
+      The
+      <em>Euthyphro</em>, <em>Apology</em>, <em>Crito</em>, and <em>Phaedo</em>
+      constitute the first tetralogy in the ancient arrangement of Plato's dialogues into nine
+      tetralogies. 
+      </p>
+      
+      <p>
+      Diogenes Laertius
+      <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_iii_plato/1925/pb_LCL184.327.xml?result=30&rskey=iUQpqS">says</a>
+      that the grammarian Thrasyllus of Mendes (in the reign of 
+      the Roman Emperor Tiberius (14 CE to 37 CE)) gives the dialogues this arrangement.
+      <br><br>
+      In the <em>Euthyphro</em>, Socrates discusses piety with Euthyphro.
+    </p>
+
+   
+       
+     
+
+    <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0176%3atext%3dLach."><em>Laches</em></a>    <br>
+
+      <label for="soc_readings-9" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-9" class="margin-toggle">
+      <span class="marginnote">
+      
+      </span>
+      
+          <label for="soc_readings-10" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-10" class="margin-toggle">
+      <span class="marginnote">
+      
+        The Peloponnesian War was declared formally during the Battle of Potidaea (432-429 BCE). 
+        
+        <br><br> 
+        The <em>Charmides</em>
+        shows Socrates' return with the army from the Battle of Potidaea
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DCharm.%3Asection%3D153a">153a</a>).
+
+        
+        He was
+        in his late-thirties when he took part in the campaign. The Athenians  prevailed in the Battle, but this would be the beginning of the end of
+        Athenian dominance in the ancient Greek world.
+        <br><br>
+
+      In 424 BCE, Socrates left Athens again with the army to Delium. 
+      Laches and Alcibiades
+      praise Socrates' heroism
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D181b"><em>Laches</em> 181b</a>,
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DSym.%3Asection%3D221a"><em>Symposium</em> 221a</a>).
+    
+ <br><br>
+
+        The Athenians were routed at Battle of Delium.
+       
+  
+      </span>
+      In the <em>Laches</em>, Socrates discusses courage with the Athenian generals Nicias and
+      Laches.  The dialogue is set in about 420 BCE in a lull in the Peloponnesian War
+      (431-404 BCE). 
+    </p>
+
+    
+    <p>
+    
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0178%3atext%3dProt."><em>Protagoras</em></a><br>
+     
+      In the <em>Protagoras</em>, Socrates spends the night discussing virtue with Protagoras. 
+      </p>
+      
+      <p>
+      Protagoras is the greatest of the 5th century
+      BCE Sophists. 
+      </p>
+      
+      <p>
+      The dialogue is set in about 430 BCE, on the eve of the Peloponnesian War.
+      
+    </p>
+    
+       <p>
+        Plato, in the <em>Protagoras</em>, is portraying the intellectual climate of the second half of the 5th
+        century BCE from his point of view in hindsight in the first half of the 4th century BCE. His
+        aim, in part, seems to be to show how the Sophists, not Socrates, contributed to the Athenian
+        downfall that culminated in Athen's defeat in the Peloponnesian War.
+       
+    </p>
+
+    <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0178%3atext%3dGorg."><em>Gorgias</em></a><br>
+     
+
+      In the <em>Gorgias</em>, Socrates discusses the power of rhetoric with 
+      Gorgias, Polus, and Callicles.
+      
+      <br><br>
+       Gorgias (483–375 BCE) was the most famous rhetor and teacher of rhetoric in his day. Socrates shows him 
+       that he does not understand the power rhetoric is.
+      Polus and Callicles jump in to take their turn with Socrates. 
+      They try to defend the claim that rhetoric is the power to live the good life (the life it benefits us most to live).
+      Socrates refutes them in turn.
+      
+      <br><br>
+      
+      The dramatic date of the dialogue is uncertain. 
+      
+      
+      Gorgias seems to have first come to Athens in 427 BCE as part of an embassy to seek protection 
+      for Leontini (the city of his birth in what is now Sicily in Italy) from Syracuse (a city allied 
+      with Sparta in the Peloponnesian War). 
+      In the <em>Gorgias</em>, Plato seems to show Gorgias on a 
+      subsequent visit to the city.
+      <br><br>
+      
+     The <em>Gorgias</em> appears to be  late among the early
+      dialogues. It is long, Socrates faces a series of interlocutors, and he sometimes takes the role of respondent
+      in the dialectic.
+    </p>
+    
+    <!--
+
+    <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0168"><em>Republic</em> I</a>  <br>
+
+      The dramatic date of the <em>Republic</em> is uncertain, but it is likely to
+      be close to the end of the Peloponnesian War. It consists in ten books and is
+      traditionally a middle dialogue, but Book I is in the style of an early
+      dialogue. The subject of the discussion is justice, what it is and whether the
+      just or unjust life is better. In Books II-X, Socrates argues that the just
+      life is better.
+    </p>
+    
+     <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DCharm.%3Asection%3D153a"><em>Charmides</em></a><br>
+
+      This dialogue is set in 429 BCE, early in the Peloponnesian War
+       <label for="soc_readings-11" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings1" class="margin-toggle">
+      <span class="marginnote">
+      
+       
+      </span>
+       (431-404 BCE). It shows Socrates' return with the army from Potidaea. He says that the next
+      day he went to a wrestling-school in search of conversation.
+    
+       He discusses "temperance" (σωφροσύνη) with Charmides.
+       </p>
+       
+      
+       
+       <p>
+      <label for="soc_readings-12" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="soc_readings-12" class="margin-toggle">
+      <span class="marginnote">
+       
+        <br><br>
+
+        The Greek "the beautiful" (τὸ καλόν) is a nominalized adjective. It is formed
+        from the adjective
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=kalo/s2">καλός</a> 
+        and
+        the definite (neuter) article τό, In English, the corresponding adjective and
+        noun are 'beautiful' and 'beauty.'
+        
+    <br><br>
+     Hippias is Socrates' interlocutor in
+      the <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0180%3atext%3dHipp.+Min."><em>Hippias Minor</em></a>.
+      The discussion is about the power to speak falsely.
+      
+      </span>
+
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0180%3atext%3dHipp.+Maj."><em>Hippias Major</em></a>  <br>
+
+      The dramatic date is uncertain, but it is likely to be not long after
+      Gorgias came to Athens in 427 BCE as part of an embassy to seek protection
+      for Leontini (the city of his birth) from Syracuse. Socrates discusses the
+      "fine" (καλός) with the Sophist, Hippias of Elis.
+    </p>
+    
+    -->
+
+
+    <h2>Sets of Selected Texts</h2>
+
+    <a id="selected_passages"></a>
+
+    <p>
+      The following sets of selected texts are grouped by topics. 
+      This makes the reading more manageable, but the
+      absence of context can make the import of the texts difficult to appreciate.
+      It helps to read the lectures  notes first.
+    </p>
+
+
+    <p>
+      &bull; <a href="soc_readings_1.html"><em>The Love of Wisdom</em></a>  <br>
+
+      Socrates faces a death sentence rather than abandon the "love of wisdom"
+      (φιλοσοφία). 
+    </p>
+
+    <p>
+      &bull; <a href="soc_readings_2.html"><em>The Search for Definitions</em></a>  <br>
+
+      Socrates says that because he will not abandon the love of wisdom, he will not
+      stop questioning. This questioning is about the virtues of character and related matters.
+    </p>
+
+    <p>
+      &bull; <a href="soc_readings_3.html"><em>Belief and Desire in the Soul</em></a><br>
+
+      Socrates says that his questioning is good for the "soul" (ψυχή). To
+      understand why, it is necessary to know how he conceives of the soul and its
+      relation to action.
+    </p>
+
+    <p>
+      &bull; <a href="soc_readings_4.html"><em>The Sophistic Movement</em></a>  <br>
+
+      The Sophists take their name from the Greek noun
+      σοφιστής. 
+      It transliterates as
+      <em>sophistēs</em> and means "one who is wise."
+      Plato contrasts Socrates with the Sophists and what they teach.
+    </p>
+    
+    
+    
+     <br><br>
+    
+      <hr style="width:10%">
+
+      <p class="small">
+        <a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a> <br><br>
+
+        Plato's
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0170%3atext%3dApol."><em>Apology</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0170%3atext%3dEuthyph."><em>Euthyphro</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0176%3atext%3dLach."><em>Laches</em></a>,
+       
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0178%3atext%3dProt."><em>Protagoras</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0178%3atext%3dGorg."><em>Gorgias</em></a>
+
+        
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>
+        <br><br>
+        
+         <label for="soc_readings-13" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings-13" class="margin-toggle">
+        <span class="marginnote">
+        </span>
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)ndrei/a">ἀνδρεία</a>, andreia, noun, "manliness"
+		  
+		  <br> <br>
+     
+	 
+		 
+		  "Worthy of love is this pair, worthy of reverence from all. 
+        At festivals, and wherever the citizenry is assembled, let these two 
+        be honored by all men for their manly courage (ἀνδρείας)"
+        (Sophocles, 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0188%3Acard%3D947"><em>Electra</em> 982</a>).
+       
+		 <br><br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)pologi/a">ἀπολογία</a>, apologia,  noun, "speech in defense" <br>
+        <!--
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=kalo/s2">καλός</a>, kalos, adjective, "beautiful" <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=ko/smos">κόσμος</a>, kosmos, noun, "order"<br>
+        -->
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=pa/puros">πάπυρος</a>, papyros, noun, "papyrus"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dmetaxarakthrismo%2Fs">μεταχαρακτηρισμός</a>. metacharaktērismos, noun, "change of form"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=filosofi/a">φιλοσοφία</a>, philosophia, noun, "love of wisdom" <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsofisth%2Fs">σοφιστής</a>, sophistēs, noun, "one who is wise" <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0058:entry=yuxh/">ψυχή</a>, psychē, noun, "soul"
+       </p>
+
+    <br><br>
+
+    <p class="hr">
+      <br>
+      <a href="chapter23.html"><img class="left" src="goback.gif" alt="go back"></a>
+      <a href="chapter31.html"><img class="right" src="moveon.gif" alt="move on"></a>
+    </p>
+
+    <div id="copyright">
+      <h5>
+        <a href="toc.html">Table of Contents</a><br>
+        <a href="syllabus.html">Home</a><br>
+        <br><br><br>
+        These lecture notes took their start from
+        <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+        <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!</h5>
+    </div>
+    <br>
+
+    <p class="hr"></p>
+    <h4 id="last_line">&nbsp;</h4>
+    <script src="../lastLine.js"></script>
+    <script src="../zoomMultipleImages.js"></script>
+
+  </section>
+</article>
+</body>
+</html>

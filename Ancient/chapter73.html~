@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Second Philosophy | Teleology in Nature</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+  
+  <div id="myModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="img01" src="?" alt="?">
+    <div id="caption"></div>
+  </div>
+
+    <h1>Regularity in the Natural World</h1>
+    <p class="subtitle">A Teleological Understanding of Nature</p>
+
+    <section>
+
+      <p>
+        <label for="73-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-0" class="margin-toggle">
+        <span class="marginnote">
+          <!--
+       As we saw in a prior lecture, Aristotle refers to Thales and the Milesians
+       as φυσιολόγοι and to the theologists as θεολόγοι
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D1%3Asection%3D986b"><em>Metaphysics</em> I.5.986b</a>;
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D3%3Asection%3D1000a"><em>Metaphysics</em> III.4.1000a</a>),
+      as "those who talk about nature" and
+      "those who talk  about the gods." Aristotle, then,
+      with his "teleological" conception of natural bodies,
+      is someone who "talks about the end."
+
+      -->
+        </span>
+        Aristotle's conception of the existence of natural bodies is "teleological." 
+        He thinks that natural bodies
+        possess their specific behaviors (the behaviors that characterize the kind)
+        because this behavior makes them better.
+        
+      </p>
+
+      <p>
+        <label for="73-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-1" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+       
+        This raises an interesting question. 
+		
+		There is a connection between the behavior of natural bodies and the
+        fact that it is better for them to behave this way.  
+        The connection is not a coincidence. It happens regularly. 
+		</p>
+		
+		<p>
+		What explains the regularity of this connection?
+        </p>
+        
+        <p>
+        In his answer, Aristotle pushes back
+        against the the idea in the inquirers into nature that regularity in nature is
+        not to be understood in terms of the activities of the traditional gods.
+        He does not return to the picture in Hesiod and the theologists, but
+        neither does he accept the kind of explanation the inquirers into nature
+        give.
+      </p>
+      
+      <p>
+      Aristotle in this way follows Plato, but Aristotle also pushes back against the understanding of the teleology
+      that Plato
+      gives in the <em>Timaeus</em> in terms of the "divine maker" or δημιουργός.
+      </p>
+
+      <p>
+        How Aristotle finds room  for his teleology between  these two historical
+        positions takes several lectures to understand, but we can take a first step by considering a complaint Socrates
+        presses in the <em>Phaedo</em>.
+      </p>
+
+      <h2>Socrates and Anaxagoras</h2>
+
+      <p>
+        <label for="73-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-2" class="margin-toggle">
+        <span class="marginnote">
+        "One day I heard a man reading from a book, as he said, by Anaxagoras, 
+        that it is intelligence (νοῦς) that arranges and is the cause (αἴτιος) all things. 
+        I was pleased with this 
+        cause, and it seemed to me to be somehow right that intelligence should 
+        be the cause of all things, and I thought that 
+        intelligence in ordering all things must order 
+        them and place  each thing as it is best for it to be" 
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D97b"><em>Phaedo</em> 97b</a>).
+        
+        <br><br>
+          "My glorious hope, my friend, was quickly snatched away from me. As I went on
+          with my reading I saw that the man made no use of intelligence (νῷ), and did not
+          assign any real causes (αἰτίας) for the ordering of things, but mentioned as
+          causes air and ether and water and many other absurdities. And it seemed to me
+          it was very much as if one should say that Socrates does with intelligence (νῷ)
+          whatever he does, and then in trying to tell the causes of everything I do, to
+          say that the reason that I am sitting here is because my body consists of
+          bones and sinews, because the bones are hard and are separated by joints, that
+          the sinews are such as to contract and relax, that they surround the bones
+          along with flesh and skin which hold them together, .... He would mention
+          other such causes for my talking to you: sounds and air and hearing, and a
+          thousand other such things, but he would neglect to mention the true causes,
+          that, after the Athenians decided it was better to condemn me, for this reason
+          it seemed best to me to sit here and more right to remain and endure whatever
+          penalty they ordered"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D98b"><em>Phaedo</em> 98b</a>).
+          
+          <!--
+          <br><br>
+
+          &nbsp;&nbsp;"Because, Callicles, you know, Polus and I, if you recollect, decided that
+          everything we do should be for the sake of (ἕνεκα) what is good. Do you agree
+          with us in this view—that the good is the end (τέλος) of all our actions, and it
+          is for its sake that all other things should be done, and not it for theirs? Do
+          you add your vote to ours, and make a third?<br>
+          &nbsp;&nbsp;I do, Socrates"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D499e"><em>Gorigas</em> 449e</a>).
+          -->
+        </span>
+        In  the <em>Phaedo</em>, in remarks in which he sets out his intellectual autobiography, Socrates 
+		says that when he was young he hoped to
+        learn from Anaxagoras but was disappointed. Anaxagoras promised
+        to explain things in terms of νοῦς ("intellect" or "mind") and thus to explain
+        that things are as they are because being this way is best, but Socrates complains that 
+        when Anaxagoras gives his explanation, he
+        he does not make use of νοῦς at all.
+      </p>
+	  
+	  <p>
+	  (This double use of νοῦς is a joke at Anaxagoras's expense.)
+	  </p>
+
+      <p>
+        To explain his disappointment, Socrates gives an example. He explains that Anaxagoras
+         would agree that Socrates 
+        acts for reasons
+        and thus "does with intelligence whatever he does." Yet, to 
+        explain 
+        why  Socrates is
+        sitting in jail, Anaxagoras would say that Socrates' bones
+        and sinews are arranged in a certain way. In this explanation,
+        Socrates thinks Anaxagoras
+         "neglects to mention the true causes." Socrates thinks that it is obvious  
+        that  he is sitting
+        in jail awaiting execution (as opposed to
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DCrito%3Asection%3D44b">making his escape</a> with Crito)
+         because this "seemed best" to him.
+      </p>
+
+      <p>
+        Socrates does not provide much detail about the problem with the Anaxagorean explanation
+        for why he is sitting in jail, but it
+        seems to be that the explanation reduces a 
+        regularity to a coincidence. The connection between Socrates' sitting in jail,
+        on the one hand, and what he thinks it is best to do, on the other, is not
+        coincidental. In general, what Socrates does
+        is what he thinks it is best to do because he "does with intelligence whatever he does." So the arrangement of bones and sinews cannot
+        be the "true cause" of his sitting in jail because this cause does not
+		explain the regularity of the connection between what Socrates thinks is best  
+		and what he does. 
+      </p>
+
+      <h2>The "For Something" is in Nature</h2>
+
+      <p>
+        Aristotle tries to provide the sort of explanation Socrates wanted to learn
+        from Anaxagoras.
+      </p>
+
+      <p>
+        Aristotle thinks the "for something" is present in natural bodies. He thinks
+        that otherwise it would be a coincidence that they function in the ways they
+        do and that this behavior benefits them.
+      </p>
+
+      <p>
+        <label for="73-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-3" class="margin-toggle">
+        <span class="marginnote">
+          Aristotle thinks that an "accidental" (αὐτόματος) outcome as coincidental to the
+          cause and that "luck" (τύχη) as accidental outcome that happens in
+          connection with a choice someone makes. So,  to use one Aristotle's
+          examples, if a man goes to market and happens to see someone who owes him money,
+          collecting the debt is a coincidence due to luck.
+
+          <br><br>
+          
+          "Among the products of thought, such as a house or a statue, some never are due
+          to accident or necessity but always the for
+          something; others, like health and security, may also be due to
+          luck"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-posterior_analytics/1960/pb_LCL391.217.xml"><em>Posterior Analytics</em> II.95a</a>).
+
+          <br><br>
+
+          "It is clear, then, that when any causal agency coincidentally produces a
+          significant result outside its aim, we attribute it to an accidental outcome;
+          and in the special cases where such a result springs from deliberate action
+          (though not aimed at it) on the part of someone capable of choice, we may say
+          that it comes about by luck"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.159.xml"><em>Physics</em> II.VI.197b</a>).
+        </span>
+        In the following passage from the <em>Physics</em>, Aristotle raises this issue about the Presocratic solution:
+      </p>
+
+      <p>
+        "The question arises why we should suppose nature acts for something and because
+        it is better. Zeus does not drop the rain [a figure of speech that means
+         "it does not rain"] to make the corn grow but of necessity the rising vapor
+        is condensed into water by the cold, and then must descend, and coincidentally,
+        when this happens, the corn grows. If corn on the threshing floor is ruined, it
+        does not rain for this, so that the corn is ruined. This is coincidental to the
+        raining. What, then, is to stop the parts of nature from being like this--the
+        front teeth of necessity growing sharp and suitable for biting, the back teeth
+        broad and serviceable for chewing, not coming to be for this, but by
+        coincidence? And similarly for the other parts in which the for something seems
+        to be present. So that when things turned out just as they would have had they
+        come to be for something, but instead were suitably set together as an
+        accidental outcome, they survived. Otherwise,
+        <label for="73-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-4" class="margin-toggle">
+        <span class="marginnote">
+
+          <br>
+
+          "Thus Empedocles says that at the beginning of Love [one the two forces
+          Empedocles thinks moves things in nature] there were born first, as it
+          happened by chance, the parts of animals, like heads, hands, and feet,
+          and that later these came together, that is, composites of cattle and human
+          beings. And all the parts that were assembled with one another in such as way
+          as to be capable of surviving became animals and continued to exist because
+          they satisfied each other’s needs, the teeth cutting and chewing the food, the
+          stomach digesting it, the liver turning it into blood. And a human head,
+          coming together with a human body, ensures the survival of the whole, but with
+          a cow’s body it is not adapted and is destroyed. For whatever did not come
+          together according to an appropriate relation perished. It is in the same way
+          that everything happens now too"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/empedocles-doctrine/2016/pb_LCL528.497.xml">Simplicius, <em>Commentary on Aristotle’s</em> Physics</a> (DK B 31 61).
+
+          <br><br>
+           "These are Empedocles's words: Many grew double of face and double of chest, races of man-prowed cattle,
+            while others sprang up inversely, creatures of cattle-headed men,
+            mixed here from men"
+            (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aelian-characteristics_animals/1958/pb_LCL449.305.xml">Aelian, <em>On the Characteristics of Animals</em> XVI.29</a>,
+            <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/empedocles-doctrine/2016/pb_LCL528.501.xml">DK 31 B 61</a>).
+           
+
+          <br><br>
+
+          Empedocles is not giving an evolutionary-style explanation, according to which the ways
+          living natural bodies function were initially accidental outcomes that
+          subsequently became behavior that happens regularly over and over again because these
+          ways conferred survival value. He thought that there are
+          two forces (Love and Strife), that Love brings things together, and that Strife
+          pulls them apart.
+
+          <br><br>
+
+          "[I]t may be asked, how is it that varieties, which I have called incipient
+          species, become ultimately converted into good and distinct species, which in
+          most cases obviously differ from each other far more than do the varieties of
+          the same species? ... [The answer is that this occurrence follows] inevitably from the
+          struggle for life. Owing to this struggle for life, any variation, however
+          slight and from whatever cause proceeding, if it be in any degree profitable to
+          an individual of any species, in its infinitely complex relations to other
+          organic beings and to external nature, will tend to the preservation of that
+          individual, and will generally be inherited by its offspring. The offspring,
+          also, will thus have a better chance of surviving, for, of the many individuals
+          of any species which are periodically born, but a small number can survive. I
+          have called this principle, by which each slight variation, if useful, is
+          preserved, by the term of Natural Selection, in order to mark its relation to
+          man's power of selection"
+          (Charles Darwin, 
+          <a href="http://darwin-online.org.uk/content/frameset?pageseq=76&itemID=F373&viewtype=image"><em>On the Origin of the Species</em>. III. Struggle for Existence, 61</a>; 
+          published in 1859).
+          
+          
+        </span>
+        they perished and still perish, as Empedocles says of the man-headed calves
+        [that Love happened to bring into existence during its reign]"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.169.xml"><em>Physics</em> II.8.198b</a>).
+      </p>
+
+      <p>
+        Aristotle admits that this Presocratic solution
+         "might give us pause," but he insists that it is mistaken:
+      </p>
+
+      <p>
+        "This account, or something like it, might give us
+        pause, but it is impossible for things to be this way. The things mentioned,
+        and all things due to nature, come to be as they do always or for the most
+        part, and none of these things is the outcome of luck or an accidental
+        outcome. We do not think it is luck or chance that there is a lot of rain in
+        winter, but only if there is a lot in August; nor that there are heatwaves in
+        August, but only if there is a heatwave in winter. If, then, things seem to be
+        coincidental outcomes or for something, and the things we are discussing do
+        not coincide as accidental outcomes [since they happen regularly over and over
+        again], they must be for something. But all such things are due to nature, as
+        the authors of the views under discussion themselves admit. The for something,
+        then, is present in things which are and come to be due to nature"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.171.xml"><em>Physics</em> II.8.198b</a>).
+      </p>
+
+      <p>
+        Because  the
+        characteristic ways natural bodies behave are better for them time and time again, Aristotle thinks this
+        is not coincidental. He thinks that something is coincidental
+        only if it is infrequent, like a heatwave in winter.
+      </p>
+
+      <h2>The Beginning of a Solution</h2>
+
+      <p>
+        Aristotle thinks he can provide the sort of explanation Socrates had hoped
+        to learn  if he can show that
+        natural bodies function in the kinds of ways they do because "nature acts for
+        something and because it is better."
+      </p>
+
+      <p>
+        As part of his explanation to show that "nature acts for something and because it is better," Aristotle
+        argues for the existence of what he calls the "first mover, which is unmovable" (πρῶτον κινοῦν ἀκίνητον).
+      </p>
+
+      <p>
+        How Aristotle thinks the first unmovable mover causes natural bodies to change
+        is not easy to understand. The idea is perhaps most
+        straightforward in the case of the development of reason in human beings, so
+        it is helpful at this point to turn to Aristotle's discussion of the soul
+         and the role it plays as the form of human beings.
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+      <p class="small">
+        Perseus Digital Library
+        <br><br>
+
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>.
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+         <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=au)to/matos">αὐτόματος</a>, automatos, adjective, "just happens, without cause"
+
+        <label for="73-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="73-5" class="margin-toggle">
+        <span class="marginnote">
+          <!--
+          "[N]one of these things is the outcome of luck or an accidental outcome (τῶν ἀπὸ
+          τύχης καὶ τοῦ αὐτομάτου οὐδέν). We do not think it is luck or chance that (οὐ
+          γὰρ ἀπὸ τύχης οὐδ᾿ ἀπὸ συμπτώματος δοκεῖ).... If, then, things seem to be
+          coincidental outcomes or for something (ἀπὸ συμπτώματος δοκεῖ ἢ ἕνεκά του
+          εἶναι), and the things we are discussing do not coincide as accidental outcomes
+          (ἀπὸ συμπτώματος μήτ᾿ ἀπὸ ταὐτομάτου,) [since they happen regularly over and
+          over again], they must be for something (ἕνεκά του)"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.171.xml"><em>Physics</em> II.8.198b</a>).
+         -->
+        </span>
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e(/neka">ἕνεκα</a>, heneka, preposition followed by the genitive case, "on account of, for the sake of, because of, for"
+
+        <br>
+        <!--
+     <label for="73-4" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="73-4" class="margin-toggle"/>
+      <span class="marginnote">
+
+       Aristotle's Four Causes:
+       <br>
+       1. the "material cause, τὸ ἐξ οὗ, "the out of which"
+       <br>
+        2. the "formal cause," τὸ τί ἦν εἶναι, "the what it is to be"
+        <br>
+        3. the "efficient cause," τὸ ὅθεν, "the from which"
+        <br>
+       4.  the "final cause,"  τὸ οὗ ἕνεκα, "the for sake of which"
+       </span>
+       -->
+        ἕνεκά του, heneka tou, "for something" (του is an indefinite singular pronoun in the genitive case) 
+        
+        <br>
+        <!--οὗ ἕνεκα,  hou heneka, "that which for the sake of"
+     <br>
+     -->
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=sumbai/nw">συμβαίνω</a>, symbainō, verb, "to come together, coincide"
+
+        <br>
+
+        συμβεβηκός, noun, nominalization of a perfect passive participle from of σῠμβαίνω, "accident, coincidence"
+
+        <br>
+        κατὰ συμβεβηκός, "by accident, coincidentally"
+        <!--συμβέβηκεν, perfect form of συμβαίνω-->
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=su/mptwma">σύμπτωμα</a>, symptōma, noun, "thing that has befallen"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/morph?l=te%2Fllw&la=greek&can=te%2Fllw0&d=Perseus:text:1999.04.0057:alphabetic%20letter=*t:entry%20group=18:entry=te/llw&i=1#Perseus:text:1999.04.0058:entry=te/llw-contents">τέλλω</a>, verb,  "to make arise, accomplish"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dte%2Flos">τέλος</a>, noun, "fulfilment or completion"  <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=tu/xh">τύχη</a>, tychē, noun, "luck, fortune"
+
+        <br><br>
+
+        Charlton T. Lewis, Charles Short,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DA%3Aentry+group%3D1%3Aentry%3DA1"><em>A Latin Dictionary</em></a>:
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dforma">forma</a>, noun, "form, contour, figure, shape"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dspecies">species</a>, noun, "the outward appearance, outside, exterior; shape, form, figure"
+
+        <br><br>
+
+        "This thing they call the ἰδέαν, a name
+        already given it by Plato; we can correctly term it form (<em>speciem</em>)"
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.441.xml?result=1&rskey=YVXTmh"><em>Academica</em> I.30</a>).
+
+       
+
+        <!--
+        In the <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-topica/1960/pb_LCL391.279.xml"><em>Topics</em> I.101b</a>,
+         
+         Aristotle recognizes four "predicables" (κατηγορίαι):
+        "genus" (γένος, <em>genus</em>) and "difference" (διαϕορά, <em>differentia</em>),
+
+        "definition" (ὅρος, <em>definitio</em>),
+
+        "property" (ἴδιον, <em>proprietas</em>),
+
+        "accident" (συμβεβηκός, <em>accidens</em>).
+
+        <br><br>
+
+        In  his <em>Isagoge</em> (an introduction to Aristotle's <em>Categories</em>),
+        Porphyry (a neoplatonist who lived in  3rd to 4th century CE) 
+        puts "species" in the place of "definition" in Aristotle's list in the <em>Topics</em>.
+        
+        "Since it is necessary, Chrysaorius, both to the doctrine of Aristotle's
+        categories, to know what genus (<em>genus</em>), difference
+        (<em>differentia</em>), species (<em>species</em>), property
+        (<em>proprium</em>), and accident (<em>accidens</em>) are..."
+        (<a href="http://www.tertullian.org/fathers/porphyry_isagogue_02_translation.htm#c"><em>Isagoge</em> I</a>,
+        <a href="http://www.forumromanum.org/literature/boethius/isag.html">Corpus Scriptorum Latinorum</a>).
+        
+        
+        Boethius (a Roman senator who lived 5th to 6th century CE) translated  Porphyry's <em>Isagoge</em> into Latin.
+        This translation became the standard logic textbook in the early middle ages
+        (from 5th or 6th century to the 10th century CE).
+        -->
+
+        <br><br>
+
+        Arizona State University Library.  Loeb Classical Library:
+
+        <br>
+
+        Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL228/1957/volume.xml"><em>Physics</em></a>
+
+        <br>
+
+        Empedocles, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL528/2016/volume.xml"><em>Early Greek Philosophy</em>, Volume V: <em>Western Greek Thinkers</em>, Part 2</a>
+
+        <br><br>
+      </p>
+
+      <!--
+        <hr style="width:10%">
+        <p class="small">
+      "There is nothing in Aristotle to prevent us from saying
+      that this process [that occurs in digestion] can be understood and explained in terms of
+      the appropriate kind of chemistry. And yet to understand the
+      process this way is not to understand it as the natural
+      process it is. Presumably the same process, as described in
+      material terms, could be reproduced artificially. But if it
+      were, it would not be a case of digestion. And this not
+      because it lacked some details or some mysterious quality the
+      natural process has, but because it, as a whole and its
+      details, would have to be explained differently. What makes
+      the digestion of food the process it is, and hence is
+      essential to our understanding of it, is that it is the
+      exercise of the capacity or ability of this kind of organism
+      to digest food. And similarly for the other life functions.
+      In each case there is a material description in terms of
+      material parts of the organism and of what happens to them in
+      terms of their properties. But in each case the process is
+      the natural or physical process it is, rather than a
+      materially equivalent but formally different process only,
+      because it is the exercise of an ability the organism has in
+      virtue of its form or soul" (Michael Frede, "On Aristotle's
+      Conception of the Soul," 150. <em>Modern Thinker and Ancient Thinkers</em>: <em>The
+      Stanley Victor Keeling Memorial Lectures at University College London, 1981-1991</em>, 138-156).
+      -->
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter81.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter72.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%30Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+
+      <br><br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

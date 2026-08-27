@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Aristotle's Analysis | The Theory of Forms</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+</head>
+
+<body>
+  <article>
+
+    <h1>The Theory of Forms</h1>
+    <p class="subtitle">Aristotle's Analysis of the Argument</p>
+
+    <section>
+
+      <p>
+        "Socrates, busying himself with ethical questions and disregarding the whole
+        of nature, sought the universal and was the first to set thought on
+        definitions. Plato followed him and assumed that the problem of definition is
+        concerned not with any sensible thing but with things of another kind. For
+        there can be no common definition among the sensible things, as they are
+        always changing. These other things he called ideas"
+        (Aristotle, 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D1%3Asection%3D987b"><em>Metaphysics</em> I.6.987b</a>).
+      </p>
+
+      <p>
+        Socrates regarded neither universals nor definitions as existing in
+        separation, but they separated them and called them ideas. So that it followed
+        by nearly the same argument that there are ideas of all things said according
+        to the whole"
+        (Aristotle, 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D13%3Asection%3D1078b"><em>Metaphysics</em> XIII.4.1078b</a>).
+      </p>
+
+      <br>
+      
+      <p>
+      Here is the argument for the example of justice that Socrates gets Simmias to agree is a form.
+      
+      </p>
+      
+     
+
+      <h2>Argument</h2>
+
+      <p>
+        1. &nbsp;The sensible things are "always flowing."<br>
+        2. &nbsp;Justice is something common  and  not subject to change.<br>
+        3. &nbsp;If (1) and (2) are true, then justice is general and exists separately from the sensible things.<br>
+        4. &nbsp;If justice is general and exists separately from the sensible things, then justice is a form.<br>
+        ----<br>
+        5. &nbsp;Justice is a form.
+      </p>
+
+      <br>
+
+      <p><b> Explanation</b></p>
+
+      <p>
+        <label for="theory_of_forms-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="theory_of_forms-0" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        1. "Heracleitus says, you know, that all things flow (χωρεῖ) and nothing
+        remains still, and he likens what there is (τὰ ὄντα) to the current of a
+        river, saying that you cannot step twice into the same stream"
+        (Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DCrat.%3Asection%3D402a"><em>Cratylus</em> 402a</a>).
+      </p>
+
+      <p>
+        "Now first of all we must, in my judgement, make this distinction. What is
+        being always and has no becoming, and what is becoming always and never is
+        being. The one is graspable by thought with reason, since it is always the
+        same. The other conjectured by belief with sensation and without reason,
+        since it becomes and perishes and is never is being"
+        (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D27d"><em>Timaeus</em> 27d</a>).
+      </p>
+
+      <p>
+        "The theory of forms (εἰδῶν) occurred to those who enunciated it because
+        they were convinced by the doctrine of Heraclitus about reality, that all
+        sensible things are always in a state of flux (ἀεὶ ῥεόντων)"
+        (Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D13%3Asection%3D1078b"><em>Metaphysics</em> XIII.4.1078b</a>).
+      </p>
+
+      <p>
+        What it is for the sensibles to be "always flowing" is obscure, but maybe the
+        idea is that these objects are always becoming something or other, older,
+        heavier, lighter, and so on.
+      </p>
+
+      <p>
+        2. This, in the <em>Phaedo</em>, is in part something Socrates and his
+        interlocutors "say."
+      <p>
+
+       <p>
+        &nbsp;&nbsp;"Now how about such things as this, Simmias? Do we say justice
+        itself is something, or not (φαμέν τι εἶναι δίκαιον αὐτὸ ἢ οὐδέ)?<br>
+        &nbsp;&nbsp;We certainly do.<br>
+        &nbsp;&nbsp;And beauty and goodness.<br>
+        &nbsp;&nbsp;Of course.<br>
+        &nbsp;&nbsp;Well, did you ever see anything of that kind with your eyes?<br>
+        &nbsp;&nbsp;Certainly not"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D65d"><em>Phaedo</em> 65d</a>).
+      </p>
+
+      <p>
+        3. Since justice, beauty, and so on, is each something. Since
+        justice, for example, is common to just things, it is something general. Since
+        it is something not subject to change, and the sensibles are subject to change, it
+        exists separately from the sensible things.
+      </p>
+
+      <p>
+        4. "These other things [Plato] called ideas" (ἰδέας)."
+      </p>
+      
+     
+
+      <br>
+
+      <p><b>Evaluation</b></p>
+
+      <p>
+        1. This argument is valid, but it is very unclear that it is sound.
+      </p>
+
+      <p>
+       <label for="theory_of_forms-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="theory_of_forms-1" class="margin-toggle" />
+        <span class="marginnote">
+         &nbsp;&nbsp;"Come now, Protagoras, let us consider together what sort of thing is 
+       each of these parts. 
+       First let us ask, is justice something, or not a thing at all
+       (δικαιοσύνη πρᾶγμά τί ἐστιν ἢ οὐδὲν πρᾶγμα)? 
+       I think it is; 
+       what do you say?<br>
+       &nbsp;&nbsp;So do I, Socrates"
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Asection%3D330b"><em>Protagoras</em> 330b</a>).
+      
+        </span>
+        2. Maybe to say "justice itself is something, beauty itself is something," and
+        so on, is to say that whether a given in thing is just, or is beautiful, is a
+        factual matter. We would need an explanation of the fact, but it is not
+        obvious that the only way to give this explanation is in terms of the
+        existence of the general objects Plato calls "forms."
+      </p>
+      
+      <p>
+        3. Aristotle himself seems to deny (3).
+      </p>
+      
+     
+
+      <br><br><br>
+
+
+      <p class="hr">
+        <br>
+        <a href="chapter52.html"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="chapter52.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

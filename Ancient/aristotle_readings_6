@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Aristotle | </title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+   <style>
+   h3 { font-style: normal;
+     font-weight: 400;
+     font-size: 1.7rem;
+     margin-top: 2rem;
+     margin-bottom: 1.4rem;
+     line-height: 1; }
+   </style>
+</head>
+
+<body>
+  <article>
+
+    <h1>ARISTOTLE</h1>
+    <p class="subtitle">Selected Passages from the Aristotelian Corpus</p>
+
+    <section>
+
+      <br>
+
+      <h2>??</h2>
+
+      <br>
+      
+       <p>
+        </p>
+
+      <br>
+
+      <p>
+        &bull;
+       
+        <label for="aristotle_readings_1-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-1" class="margin-toggle" />
+        <span class="marginnote">
+         
+        </span>
+
+        <br><br>
+
+        <label for="aristotle_readings_1-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-2" class="margin-toggle" />
+        <span class="marginnote">
+      
+         </span>
+       
+       </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       </p>
+        <hr style="width:10%">
+      
+
+      <br>
+
+      <p>
+        <label for="aristotle_readings_1-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-3" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        &bull;
+       
+        <br><br>
+
+        <label for="aristotle_readings_1-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-4" class="margin-toggle" />
+        <span class="marginnote">
+          
+        </span>
+       </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       </p>
+        <hr style="width:10%">
+
+      <br>
+
+      <p>
+        <label for="aristotle_readings_1-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-5" class="margin-toggle" />
+        <span class="marginnote">
+         
+        </span>
+        &bull;
+      
+        <br><br>
+
+        <label for="aristotle_readings_1-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-6" class="margin-toggle" />
+        <span class="marginnote">
+         
+        <br><br>
+        
+       
+       
+        <br><br>
+
+        
+       
+        </span>
+       </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+        </p>
+       
+       <p> 
+         </p>
+       
+       <p>
+       </p>
+       
+       <p>
+       </p>
+       
+       <p>
+        
+       </p>
+        
+        <hr style="width:10%">
+
+      <br>
+
+      <p>
+        &bull;
+     
+        <br><br>
+
+      <label for="aristotle_readings_1-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-6" class="margin-toggle" />
+        <span class="marginnote">
+          
+        </span>
+       </p>
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+        </p>
+        <hr style="width:10%">
+
+      <br>
+
+      <p>
+        <label for="aristotle_readings_1-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="aristotle_readings_1-7" class="margin-toggle" />
+        <span class="marginnote">
+         
+
+        </span>
+        &bull;
+       <br><br>
+        Not all knowledge is demonstrative. The knowledge of immediate premises
+        </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       </p>
+
+      <p>
+
+     </p>
+       
+       <p>
+      </p>
+       
+       <p>
+        </p>
+
+
+      <br>
+     <br>
+
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="aristotle_readings.html"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="aristotle_readings.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

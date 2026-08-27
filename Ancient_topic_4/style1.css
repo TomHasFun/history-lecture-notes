@@ -1,0 +1,234 @@
+/*
+New CSS for PHI 301
+    
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#wrapper {
+  width: 100%;
+}
+
+#header {
+  margin: 0 3%;
+}
+
+#content {
+  margin: 0 6%;
+}
+
+#subcontent {
+  margin: 0 3%;
+}
+
+
+
+#footer {
+  margin: 0 1%;
+  clear: both;
+  padding-top: 80px;
+}	
+
+
+body {
+   font-family: Verdana, Helvetica, Arial, sans-serif;
+   background-image:url('lgrey040.jpg');  
+   line-height: 125%;
+   padding-top: 20px;
+   padding-bottom: 20px;
+}
+
+h1 {
+   font-family: "Trebuchet MS", Helvetica, Arial, sans-serif;
+   font-size: large;
+   padding-top: 35px;
+   padding-bottom: 15px;
+}
+
+h2 {
+   font-size: medium;
+   font-weight: normal;
+}
+
+h3 {
+   font-size: small;
+   font-weight: normal;
+}
+
+h4 {
+  color: gray;
+  font-size: x-small;
+  font-weight: lighter;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+h6 {
+  font-size: x-small;
+  font-weight: lighter;
+}
+
+li {
+   font-size: small;
+}
+
+p {
+   font-size: small;
+   padding-top: 10px;
+   padding-bottom: 10px;
+}
+
+ul {
+list-style-type: disc;
+}
+
+
+
+.subcontent {
+  margin: 0 3%;
+}
+
+
+.subcontent1 {
+  margin: 0 6%;
+}
+
+.small {
+  color: gray;
+  font-size: x-small;
+}
+
+.left {
+float:left;
+} 
+
+.right {
+float:right;
+} 
+
+a {
+   font-weight: normal;
+}
+
+a:link {
+   text-decoration: none;
+   color: blue;
+}
+
+a:visited {
+   color:gray;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+  color: red;
+  background-color: transparent;
+}
+
+a:active {
+  color: red;
+  background-color: transparent;
+}
+
+a.two:link {color: black; text-decoration: none;}
+a.two:visited {color: black; text-decoration: none;}
+a.two:hover {color: blue; background-color: transparent; text-decoration: none;}
+a.two:active {color: red; background-color: transparent; text-decoration: none;}
+
+
+.first {
+  font-size:200%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.second {
+  font-size:150%;
+  padding-top: 10px;
+  padding-bottom: 50px;
+}
+
+.quote {
+font-size: x-small;
+}
+
+table.schedule {
+border-collapse: collapse;
+}
+
+table.schedule th, table.schedule td {
+padding: 4px;
+border: 1px solid black;
+}
+
+table.schedule th {
+font-size: x-small;
+text-align: left;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 4px;
+padding-right: 20px;
+}
+
+table.schedule td {
+font-size: small;
+border: 1px solid black;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 4px;
+padding-right: 20px;
+}
+
+table.schedule caption {
+color: black;
+font-size: small;
+text-align: left;
+padding-bottom: 5px;
+font-weight: bold;
+}
+
+
+#nameandcourse {
+   font-size: small;
+   float: right;
+
+}
+
+#TomandPatches {
+   font-size: xx-small;
+   float: right;
+   padding: 30px 0px 20px 20px;
+}
+
+#PlatoSchool {
+   font-size: xx-small;
+   float: left;
+   padding: 20px 20px 20px 0px;
+}
+
+
+#plato_crater {
+   font-size: xx-small;
+   float: right;
+   padding: 0px 10px 20px 30px;
+}
+
+
+#socrates {
+   Position:absolute;
+   top: 10px;
+   right:10px;
+}
+
+#Greek {
+    float: right;
+   
+}
+
+#copyright {
+text-align: center;
+}

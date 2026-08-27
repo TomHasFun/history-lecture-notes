@@ -1,0 +1,2247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>The Stoics</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+  <style>
+   h3 { font-style: normal;
+     font-weight: 400;
+     font-size: 1.7rem;
+     margin-top: 2rem;
+     margin-bottom: 1.4rem;
+     line-height: 1; }
+   </style>
+</head>
+
+<body>
+  <article>
+
+    <h1>THE STOICS</h1>
+    <p class="subtitle">Selected Readings</p>
+
+    <section>
+
+      <p>
+      The writings of the early Stoics (Zeno, Cleanthes, and Chrysippus) have been
+        almost completely lost. What is known about them depends on
+        subsequent writers, especially Cicero. Toward
+        the end of his life in 46-44 BCE,
+       
+        <label for="hellen_readings_2-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-0" class="margin-toggle" />
+        <span class="marginnote">
+        
+          In
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.3.xml"><em>On Ends</em> I.1.3</a>,
+          Cicero describes this as a "labor of love."
+        </span>
+           sidelined from politics, he wrote a series
+        of works to present philosophy (which had been done in Greek) in his native
+        Latin.
+    
+      </p>
+
+      <p>
+      
+         <label for="hellen_readings_2-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-1" class="margin-toggle" />
+        <span class="marginnote">
+
+          Cicero's philosophical works:
+
+          <br><br>
+
+          The
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.399.xml"><em>Academica</em></a>
+          discusses the Stoics and the Academics on the possibility of knowledge. It is
+          reconstructed from fragments of two works. The first (<em>Lucullus</em> or
+          <em>Academica Priora</em>) consists in the now lost <em>Catulus</em> and the
+          extant <em>Lucullus</em>. The second (<em>Varro</em> or <em>Academica
+            Posteriora</em>) consists in the <em>Academic Books</em>, of which only part of
+          the first book is extant.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.411.xml"><em>Academica</em> I</a>
+          is what remains of the <em>Academic Books</em>.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.465.xml"><em>Academica</em> II</a>
+          is the <em>Lucullus</em>.
+
+          <br><br>
+
+          <em>Academica</em> I (<em>Varro</em>) consists mostly in Varro's speech on the
+          history of philosophy from the point of view of Antiochus
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.425.xml"><em>Academica</em> I.15–42</a>)
+          and Cicero's alternative from the point of view of the Academics
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.451.xml"><em>Academica</em> I.43-46</a>).
+
+          <br><br>
+
+          <em>Academica</em> II (<em>Lucullus</em>) consists mostly in Lucullus' speech
+          on the Stoics
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.477.xml"><em>Academica</em> II.10–62</a>)
+          and Cicero's defense of the Academics in reply
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.549.xml"><em>Academica</em> II.64–147</a>).
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_divinatione/1923/pb_LCL154.213.xml"><em>On Divination</em></a>
+          (in two books) contains arguments for divination and refutations of these arguments.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL040/1914/pb_LCL040.xi.xml"><em>On Ends</em></a>
+          (in five books) is a critical discussion of ethical views. There are separate
+          dialogues devoted to each of the three views. The first (in books one and two)
+          sets out Epicurean ethics and refutes it from the point the Stoics. The second
+          dialogue (in books three and four) sets out Stoic ethics and refutes it from
+          the point of view Antiochus.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL268/1933/volume.xml"><em>On the Nature of the Gods</em></a>
+          sets out (in three books) the theological views of the Epicureans, Stoics, and
+          Academics.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL349/1942/volume.xml"><em>Stoic Paradoxes</em></a>
+          (in six essays) discusses some of the more striking Stoic doctrines. The
+          essays are intended as amusing popularizations, not serious works in
+          philosophy.
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL141/1927/pb_LCL141.xi.xml"><em>Tusculan Disputations</em></a>
+          (in five books) discusses the fear of death, the endurance of pain, the
+          alleviation of distress, the remaining disorders of the soul, and the
+          sufficiency of virtue for a happy life. (The discussions in the <em>Tusculan
+          Disputations</em> take place in Cicero's villa in
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0006%3Aentry%3Dtusculum">Tusculum</a>
+          (a now ruined Roman city about 14 miles south of Rome).)
+
+          
+
+          
+          <!--
+        <br><br>
+         "The Stoics agree to put in the forefront the doctrine of impression and perception,
+        inasmuch as the criterion by which the truth of things is tested is a kind of impression"
+        (Diogenes Laertius, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.159.xml">49</a>).
+        -->
+
+        </span>
+        The thought of the late Stoics (Seneca, Musonius Rufus, Epictetus, Marcus Aurelius) is better preserved.
+        Of them, Epictetus is the most important for understanding Stoicism.
+      </p>
+
+
+      <br>
+      
+      <h2>Cicero (106-43 BCE)</h2>
+   
+      
+      <p>
+      These passages from Cicero's
+      <em>Academica</em> and other works are about Stoic epistemology
+      (impression, assent, cognitive impression, opinion, cognition,
+      knowledge, and wisdom).
+      </p>
+      
+      <p>
+      The passages are not in the order
+      they occur in Cicero's works.
+      </p>
+      
+      <br>
+
+      <p>
+        &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml?result=1&amp;rskey=PKT9ZM"><em>Academica</em> I.40</a>
+       <br> (Varro's speech I.15-42)
+       
+      <label for="hellen_readings_2-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-2" class="margin-toggle" />
+        <span class="marginnote">
+        <br><br>
+        "An impression is an imprint on the soul: the name having been appropriately
+          borrowed from the imprint made by the seal upon the wax. Of impressions, some
+          are cognitive (καταληπτικήν) and some are not. The former, which they say is the
+          criterion (κριτήριον) of reality, is defined as that which proceeds from a real
+          object, agrees with that object itself, and has been imprinted seal-fashion and
+          stamped upon the mind: the latter, or non-cognitive, that which does not proceed
+          from any real object, or, if it does, fails to agree with the reality itself,
+          not being clear or distinct"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.155.xml">1.45</a>).
+
+        <br><br><br>
+        
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=assensio">adsensio</a>, "assent" 
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=approbatio">approbatio</a>, "approval"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsugkata%2Fqesis">συγκατάθεσις</a>,  "assent"
+
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dappetitio">appetitio</a>, "a grasping at, reaching after"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=o(rmh/">ὁρμή</a>, "impulse"
+      
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=comprehensibilis">comprehensibilis</a>, "graspable" 
+      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*k%3Aentry+group%3D57%3Aentry%3Dkatalhpto%2Fs">καταληπτός</a>,  "capable of being seized"     
+     
+       <br><br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=comprehensio">comprehensio</a>, "grasp"
+       <br>
+       <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=perceptio">perceptio</a>, "a taking in, receiving"
+       <br>
+       <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkata%2Flhyis">κατάληψις</a>,  "seizing"
+    
+       <br><br>
+       
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=inscientia">inscientia</a>, "ignorance"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=ignorantia">ignorantia</a>, "want of information, ignorance"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)%2Fgnoia%5E">ἄγνοια</a>, "want of perception, ignorance"
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=opinio">opinio</a>, "opinion"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Ddo%2Fca">δόξα</a>, "belief"
+     
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=sapientia">sapientia</a>, "wisdom"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=fro/nhsis">φρόνησις</a>
+     
+       <br><br>
+       
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=scientia">scientia</a>, "knowledge"
+     <br>
+     <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)pisth/mh">ἐπιστήμη</a>, "knowledge"
+     
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=virtus">virtus</a>, "virtue"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)reth/">ἀρετή</a>, "virtue"
+      </span>
+      
+      <br><br>
+        &nbsp;&nbsp;Here first of all he [Zeno] made some new pronouncements about
+        perception itself, which he held to be a combination of a sort of impact
+        offered from outside (which he called φαντασίαν and we may call an
+        impression.... [T]o these impressions received by the senses he joins the act
+        of assent which he makes out to reside within us and to
+        be a voluntary act (<em>in nobis ... et voluntariam</em>). He did not put his
+        trust in all impressions but only those that have a manifestation, peculiar to
+        themselves, of the objects presented; and a trustworthy impression, being
+        perceived as such, he termed graspable—will you
+        endure these coinages?<br>
+        &nbsp;&nbsp;Indeed we will, for how else could you express καταληπτόν? <br>
+        &nbsp;&nbsp;But after it had been received and accepted as true, he termed it
+        a grasp, resembling objects gripped in the hand....
+        [A] thing grasped by the senses he called itself a perception, and a
+        perception so firmly grasped as to be irremovable by reasoning he termed
+        knowledge, but a perception not so grasped he termed
+        ignorance, and this was the source also of opinion,
+        an unstable impression common to falsehood and ignorance.
+        But between knowledge and ignorance he placed that "grasp" of which I have
+        spoken.... [and] he deemed the senses also trustworthy, because, as I said
+        above, he held that a grasp achieved by the senses was both true and
+        trustworthy, not because it grasped all the properties of the thing, but
+        because it let go nothing that was capable of being its object, and because
+        nature had bestowed as it were a measuring-rod of knowledge and a first
+        principle of itself from which subsequently notions of things could be
+        impressed upon the mind, out of which not first principles only but certain
+        broader roads to the discovery of reasoned truth were opened up. On the other
+        hand error, rashness, ignorance, opinion, suspicion, and in a word all the
+        things alien to firm and steady assent, Zeno set apart from virtue and wisdom.
+         And it is on these
+        points more or less that all Zeno’s departure and
+        disagreement from the doctrine of his predecessors turned.
+       </p>
+       
+       
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;       Zeno founded the Stoic school in about 300 BCE.
+      </p>
+      
+      <p>
+      &bull; Zeno's "new pronouncements" are about impressions, assent, opinion, cognition, 
+      and knowledge. Opinion consists in an assent to an impression. Some impressions
+      are "cognitive." Cognitive impressions are impressions that must have a propositional
+      content that is true. Cognition consists in assent to a cognitive impression.
+      Knowledge consists in assent to a cognitive impression
+      that no rational means can convince one to withdraw.     
+      </p>
+      
+      <p>
+      In conceiving of knowledge this way, the Stoics took themselves to follow Socrates.
+      </p>
+      
+      <p>
+       &bull; In addition to cognitive impressions, the other important form of impressions
+       for the Stoics are "impulsive" impressions. Assent to impulsive impressions result in impulses.
+      </p>
+      
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.515.xml"><em>Academica</em> II.37</a>
+      <br> (Lucullus’ Speech II.11-62) 
+      
+      <br><br>
+        [L]et us say a few words on the subject of ‘assent’ or approval (termed in
+        Greek συγκατάθεσιν)—not that it is not a wide topic, but the foundations have
+        been laid a little time back. For while we were explaining the power residing
+        in the senses, it was at the same time disclosed that many things are grasped
+        and perceived by the senses, which cannot happen without the act of assent,
+         Again, as the greatest difference between an inanimate
+        and an animate object is that an animate object performs some action (for an
+        entirely inactive animal is an utterly inconceivable thing), either it must be
+        denied the possession of sensation or it must be assigned a faculty of
+        assenting as a voluntary act. But on the other hand persons who refuse to
+        exercise either sensation or assent are in a manner robbed of the mind itself;
+        for as the scale of a balance must necessarily sink when weights are put in
+        it, so the mind must necessarily yield to clear presentations: since just as
+        no animal can refrain from seeking to get a thing that is presented to its
+        view as suited to its nature (the Greeks term it οἰκεῖον), so the mind cannot
+        refrain from giving approval to a clear object when presented to it.
+      </p>
+      
+      
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;   Lucullus' point here, it seems, is that nature in its providence
+      has arranged things that so that human beings assent
+      to cognitive impressions when they have them.
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.653.xml"><em>Academica</em> II.145</a>
+      <br> (Cicero’s Speech 64-147) 
+      
+      
+      <br><br>
+        Zeno used to demonstrate by gesture: for he would display his hand in front
+        of one with the fingers stretched out and say 'An impression is like this';
+        next he closed his fingers a little and said, 'An act of assent
+        is like this'; then he pressed his fingers closely
+        together and made a fist, and said that that was comprehension,
+         and from this illustration he gave to that process
+        the actual name of κατάληψιν, which it had not had before; but then he used to
+        apply his left hand to his right fist and squeeze it tightly and forcibly, and
+        <label for="hellen_readings_2-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-3" class="margin-toggle" />
+        <span class="marginnote">
+        "But the man in whom there shall be perfect wisdom—we have never, it is
+        true, seen a living example hitherto, but his character, if only one day he
+        can be found, is described in the words of philosophers..."
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.205.xml"><em>Tusculan Disputations</em> II.22.51</a>).
+        
+        <br><br>
+        
+        "[I]t oftener happens that a mule brings forth a colt than that nature
+        produces a wise man"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_divinatione/1923/pb_LCL154.439.xml"><em>On Divination</em> II.28.61</a>).
+     
+      </span>
+        then say that such was knowledge, which was within the
+        power of nobody save the wise man—but who is a wise man or ever has been even
+        they themselves do not usually say.
+       </p>
+
+      
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;   Only the wise have knowledge. 
+      The rest of us never give assent
+      that no rational means can convince us to withdraw. Knowledge is possible but
+      extremely uncommon.
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+        &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.495.xml"><em>Academica</em> II.21</a>
+      <br> (Lucullus’ Speech II.11-62) 
+      
+
+      <!--
+    <p>
+    "...cognition (<em>cognitio</em>) or perception (<em>perceptio</em>) or (if we wish to give a literal translation)
+    'mental grasp (<em>comprehensio</em>),'
+    the Stoic term κατάληψιν..."
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.489.xml"><em>Academica</em> II.17</a>).
+    -->
+      <!-- "[A]cts of cognition (<em>cognitiones</em>) (which we may term comprehensions or perceptions
+      (<em>comprehensiones vel perceptiones</em>), or,
+      if these words are distasteful or obscure, καταλήψεις)..."
+      (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.235.xml"><em>On Ends</em> III.17</a>).
+      </p>
+      -->
+
+      <br><br>
+        <label for="hellen_readings_2-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-4" class="margin-toggle" />
+        <span class="marginnote">
+         "By concept I mean what the Greeks call now ἔννοια, now πρόληψις. This is
+          an innate knowledge of anything, which has been previously grapsed, and
+          needs to be unfolded"
+          
+          (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-topica/1949/pb_LCL386.405.xml"><em>Topica</em> VII.1.31</a>).
+
+        </span>
+        [In the development of reason, we get] a fully completed grasp of things, for
+        instance, 'If it is a human being, it is a rational mortal animal.' From this
+        set are imprinted upon us our notions of things, without which all
+        understanding and all investigation and discussion are impossible. But if
+        false notions existed—I understood you to employ 'notions' to render
+        ἐννοίας—well, if there were these false notions or notions imprinted on the
+        mind by impressions of a kind that could not be distinguished from false ones,
+        how could we act on them? how moreover could we see what is consistent
+        with any given fact and what is inconsistent.
+       </p>
+      
+     
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  The Stoics think that human beings develop reason. Children and animals lack reason. 
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.499.xml"><em>Academica</em> II.24</a>
+    <br> (Lucullus’ Speech II.11-62) 
+      
+      <br><br>
+        <label for="hellen_readings_2-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-5" class="margin-toggle" />
+        <span class="marginnote">
+         
+         
+          "And nature, they say, made no difference originally between plants and
+          animals, for she regulates the life of plants too, in their case without
+          impulse and sensation, just as also certain processes go on of a vegetative
+          kind in us. But when in the case of animals impulse has been superadded,
+          whereby they are enabled to go in quest of their proper aliment, for them, say
+          the Stoics, Nature's rule is to follow the direction of impulse. But when
+          reason (λόγου) by way of a more perfect leadership has been bestowed on the
+          beings we call rational (λογικοῖς), for them life according to reason rightly
+          becomes the natural life. For reason artfully directs impulse. This is why
+          Zeno was the first (in his treatise <em>On the Nature of Man</em>) to
+          designate as the end 'life in agreement (ὁμολογουμένως) with nature' (or
+          living agreeably to nature), which is the same as a virtuous life, virtue
+          being the goal towards which nature guides us. ... And this is why the end may
+          be defined as life in accordance with nature, or, in other words, in
+          accordance with our own human nature as well as that of the universe, a life
+          in which we refrain from every action forbidden by the law common to all
+          things, that is to say, the right reason which pervades all things, and is
+          identical with this Zeus, lord and ruler of all that is. And this very thing
+          constitutes the virtue of the happy man and the smooth current of life, when
+          all actions promote the harmony of the spirit dwelling in the individual man
+          with the will of him who orders the universe"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.195.xml">1.86-88</a>).
+
+        </span>
+        There must be something for wisdom to follow when it begins to act, and this
+        must be suited to our nature; for otherwise appetition (our equivalent for
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=o(rmh/">ὁρμήν</a>), 
+        by which we are impelled towards the object of our impression, cannot
+        be set in motion; but we must have an impression of the thing that sets
+        impulse in motion, and we must accept the impression, and this cannot take
+        place if the object is indistinguishable from something false.
+       </p>
+      
+     
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;   This is "inactivity" (ἀπραξία) argument
+      
+      the Stoics use to counter the Academics.
+      </p>
+      
+      <p>
+      Here is one way to formulate the argument:
+      </p>
+      
+      <p>
+      1. If no impressions are cognitive, no actions are rational.<br>
+      2. Some actions are rational.<br>
+      ----<br>
+      3. Some impressions are cognitive.
+      </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.507.xml"><em>Academica</em> II.30</a>
+     <br> (Lucullus’ Speech II.11-62) 
+      
+      <br><br>
+        <label for="hellen_readings_2-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-6" class="margin-toggle" />
+        <span class="marginnote">
+
+       
+        
+        "It is the view of [the Stoics] whose system I adopt, that immediately
+        upon birth (for that is the proper point to start from) a living creature
+        feels an attachment for itself, and an impulse to preserve itself and to
+        feel affection for its own constitution and for those things which tend to
+        preserve that constitution; while on the other hand it conceives an
+        antipathy to destruction and to those things which appear to threaten
+        destruction. In proof of this opinion they urge that infants desire things
+        conducive to their health and reject things that are the opposite before
+        they have ever felt pleasure or pain; this would not be the case, unless
+        they felt an affection for their own constitution and were afraid of
+        destruction"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.233.xml"><em>On Ends</em> III.16</a>).
+        <br><br>
+       "An animal's first impulse (ὁρμήν), say the Stoics, is to self-preservation,
+        because nature from the outset endears it to itself, as Chrysippus affirms in
+        the first book of his work <em>On Ends</em>....[N]ature in constituting the
+        animal made it near and dear to itself; for so it comes to repel all that is
+        injurious and give free access to all that is serviceable or akin to it"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.193.xml">1.85</a>).
+        
+      
+        </span>
+        [T]he amount of craftsmanship that nature has employed in the construction
+        first of every animal, then most of all in man,—the power possessed by the
+        senses, the way in which we are first struck by the sense impressions, next
+        follows appetition imparted by their impact, and then we direct the senses to
+        perceive the objects. For the mind itself, which is the source of the
+        sensations and even is itself sensation, has a natural force which it directs
+        to the things by which it is moved. Accordingly some sense impressentations it
+        seizes on so as to make use of them at once, others it as it were stores away,
+        these being the source of memory, while all the rest it unites into systems by
+        their mutual resemblances, and from these are formed the concepts of objects
+        which the Greeks term sometimes ἐννοίας and sometimes προλήψεις. When thereto
+        there has been added reason and  proof and an innumerable multitude of
+        facts, then comes the clear perception of all these things, and also this same
+        reason having been by these stages made complete finally attains to wisdom.
+        Since therefore the mind of man is supremely well adapted for the knowledge of
+        things and for consistency of life, it welcomes knowledge beyond all else, and
+        your κατάληψιν, which as I said we will express by a literal translation as
+        ‘grasp,’ is loved by the mind both for itself (for nothing is dearer to the
+        mind than the light of truth) and also for the sake of its utility. Hence the
+        mind employs the senses, and also creates the sciences as a second set of
+        senses, and strengthens the structure of philosophy itself to the point where
+        it may produce virtue, the sole source of the ordering of the whole of life.
+        </p>
+      
+      
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Nature in its providence constructs human beings so that they can live good lives.
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.513.xml"><em>Academica</em> II.36</a>
+       <br> (Lucullus’ Speech II.11-62) 
+      
+      <br><br>
+        <label for="hellen_readings_2-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-7" class="margin-toggle" />
+        <span class="marginnote">
+         
+
+          "Carneades holds that there are two classifications of impressions, which
+          under one are divided into those that can be perceived and those that cannot,
+          and under the other into those that are persuasive (<em>probabilia</em>) and
+          those that are not persuasive.... [H]is view is that there is no impression of
+          such a sort as to result in perception [no cognitive impression], but many
+          that result in a judgement of persuasiveness. For it is contrary to nature for
+          nothing to be persuasive, and entails that entire subversion of life..."
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.593.xml"><em>Academica</em> II.99</a>).
+
+          <br><br>
+
+          The Greek adjective πιθανόν means "persuasive." Cicero renders it into Latin
+          as <em>probabile</em>, "credible, probable."
+        </span>
+        What then is the persuasiveness that your school [the
+         Academics] talk about?
+
+        <!--For if what a
+    particular person happens to encounter, and almost at first glance thinks probable,
+    is accepted as certain, what could be more frivolous than that? ...
+
+    While if they assert
+    that they follow a sense-presentation after some circumspection and careful consideration,
+    nevertheless they will not find a way out, first because presentations that have no difference
+    between them are all of them equally refused credence; secondly,
+  -->
+
+        ... [W]hen they say that it can happen to the wise man that after he has
+        taken every precaution and explored the position most carefully, something
+        may yet arise that while appearing to resemble truth (<em>veri
+        simile</em>) is really very remote from truth, they will be unable to
+        trust themselves, even if they advance at all events a large part of the
+        way, as they are in the habit of saying, towards the truth, or indeed come
+        as near to it as possible. For to enable them to trust their judgement, it
+        will be necessary for the characteristic mark of truth to be known to
+        them, and if this be obscured and suppressed, what truth will they suppose
+        that they attain to?
+        </p>
+
+      <!--
+      <p>
+        "[T]he mind must necessarily yield to clear impressions: since just as no animal can
+        refrain from seeking to get a thing that is presented to its view as suited to its nature
+        (the Greeks term it οἰκεῖον), so the mind cannot refrain from giving approval to a clear object
+        when presented to it"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.515.xml"><em>Academica</em> II.38</a>).
+      </p>
+      -->
+
+    
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Carneades seems to have argued that assent to "persuasive" impressions is permitted. Lucullus
+      because, as the Academics admit, a persuasive impression can be false.
+      
+      <hr style="width:10%">
+      
+      <br>
+
+     
+
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.239.xml"><em>On Ends</em> III.20</a>
+    
+      
+      <br><br>
+        <label for="hellen_readings_2-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-8" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        [T]he first appropriate act' (for so I render the Greek 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkaqh%2Fkw">καθῆκον</a>) 
+        is to
+        preserve oneself in one's natural constitution; the next is to retain those
+        things which are in accordance with nature and to repel those that are the
+        contrary; then when this principle of choice and also of rejection has been
+        discovered, there follows next in order choice conditioned by 'appropriate
+        action'; then, such choice become a fixed habit; and finally, choice fully
+        rationalized and in harmony with nature. It is at the right aim, this final
+        stage that the good properly so called first emerges and comes to be
+        understood in its true nature. For originally man comes to be attached to
+        those things which are in accordance with nature. But as soon as he has gained
+        this understanding, or rather this notion which they call 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)/nnoia">ἔννοιαν</a>,
+        and he has come to see the order and, to put it this way, concord of the
+        things to be done, he has come to value this concord so much more than all
+        those things he had originally come to hold dear. And thus by insight and
+        reasoning (<em>cognitione et ratione</em>) he has come to the conclusion that
+        this highest good of men which is worthy of praise or admiration and desirable
+        for its own sake lies precisely in this. It rests in what the Stoics call
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Do(mologi%2Fa">ὁμολογιαν</a>, 
+        but which we may call agreement.
+       </p>
+      
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  To live a good life, it is necessary to know what is good and what is bad. Cicero
+      sets out the Stoic view of how a human being comes to have this knowledge.
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.447.xml?result=1&amp;rskey=PKT9ZM"><em>Academica</em> I.39</a>
+    
+      
+      <br><br>
+        <label for="hellen_readings_2-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-9" class="margin-toggle" />
+        <span class="marginnote">
+        
+
+          "[W]e prefer to apply the term 'disorders (<em>perturbationes</em>)' rather
+          than 'diseases' to what the Greeks call πάθη"
+          (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.339.xml"><em>Tusculan Disputations</em> IV.5.10</a>).
+
+          <br><br>
+
+          "This is Zeno’s definition of disorder, which he terms πάθος, that it is an
+          agitation of the soul alien from right reason and contrary to nature"
+          (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.339.xml"><em>Tusculan Disputations</em> IV.6.11</a>).
+
+          <br><br>
+          
+           "All disorders are, they think, due to judgment and opinion"
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.343.xml"><em>Tusculan Disputations</em> IV.7.14</a>).
+     
+          <!--
+        Cf. <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.379.xml"><em>Tusculans Disputations</em> IV.21.48</a>.
+        -->
+
+          <br><br>
+          
+            "[Chrysippus contradicts himself] in his definitions of passion (πάθος), when
+        he says that passion is an irrational and unnatural movement of the soul and
+        an excessive impulse (πλεονάζουσαν ὁρμήν).... These are both in conflict with
+        his statement that passions are judgments"
+         
+        (<a href="http://cmg.bbaw.de/epubl/online/cmg_05_04_01_02.html?custom=1&amp;pn=240&amp;AnzFrames=2&amp;dw=661&amp;dh=1930"><em>On the Doctrines of Hippocrates and Plato</em> IV.2.8-9</a>).
+      
+          
+          <br><br>
+
+          "Passion (πάθος) is defined by Zeno as an irrational and unnatural movement in
+          the soul, or again as impulse in excess (ὁρμὴ πλεονάζουσα)"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.217.xml">1.110)</a>.
+
+          <br><br>
+
+          "They hold the passions (πάθη) to be judgements, as is stated by Chrysippus in
+          his treatise <em>On the Passions</em>"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.217.xml">1.111</a>).
+
+          <br><br>
+
+          "[T]hey say that the wise man is free from passion (ἀπαθῆ)"
+          (Diogenes Laertius, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.221.xml">1.117</a>).
+        </span>
+        Whereas the ancients [Plato and Aristotle] claimed the disorders  are
+        natural and have nothing to do with reason, and whereas they located desire in
+        one part of the soul, and reason in another, Zeno would not agree with that.
+        He thought that they were equally voluntary and arose
+        from a judgment which was a matter of opinion.
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;    Zeno reverts to the Socratic position that all desires stem from beliefs. In
+          so doing, he rejects the position in Plato and Aristotle according to which some desires
+          belong to reason and stem from beliefs about what is good or bad and that
+          other desires belong to parts of the soul that do not engage in reasoning and
+          do not have beliefs about what is good or bad.
+
+       
+      
+      <hr style="width:10%">
+      
+      <br>
+
+        <label for="hellen_readings_2-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-10" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        <!--
+         "But now that the cause of disorders is discovered, all of which originate in judgments
+        based upon opinons and the content of the will (<em>opinionum et voluntatibus</em>)..."
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.421.xml"><em>Tusculan Disputations</em> IV.38.82</a>).
+        -->
+
+   
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.341.xml"><em>Tusculan Disputations</em> IV.6.12</a>
+   
+      
+      <br><br>
+        <label for="hellen_readings_2-11" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-11" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br><br>
+
+          Stoic
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dpa%2Fqos">πάθη</a>
+          and
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Deu)pa%2Fqeia">εὐπάθειαι</a>
+
+          <br><br>
+          
+          "Also they [the Stoics] say that there are three emotional states
+          (εὐπαθείας) which are good, namely, joy, caution, and wishing (χαράν,
+          εὐλάβειαν, βούλησιν). Joy, the counterpart of pleasure, is rational
+          elation; caution, the counterpart of fear, rational avoidance; for
+          though the wise man will never feel fear, he will yet use caution. And
+          they make wishing the counterpart of desire (or craving), inasmuch as
+          it is rational appetency (εὔλογον ὄρεξιν)"
+
+       
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.221.xml">116</a>).
+
+          <br><br>
+
+          <!--
+        Cf. <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-tusculan_disputations/1927/pb_LCL141.255.xml"><em>Tusculan Disputations</em> III.24</a>.
+        -->
+        </span>
+        For by a law of nature all men pursue apparent good and shun its opposite;
+        for which reason, as soon as the semblance of any apparent good presents
+        itself, nature of itself prompts them to secure it. Where this takes place in
+        an equable and wise way the Stoics employ the term βούλησις for this sort of
+        longing, we should employ the term wish. That, they think, is found in the
+        wise man alone and they define it in this way: wish is a rational longing for
+        anything. Where, however, wish is alien from reason and is too violently
+        aroused, it is lust or unbridled desire, which is found in all fools. And
+        also, where we are satisfied that we are in possession of some good, this
+        comes about in two ways: for when the soul has this satisfaction rationally
+        and in a tranquil and equable way, then the term joy is employed; when on the
+        other hand the soul is in a transport of meaningless extravagance, then the
+        satisfaction can be termed exuberant or excessive delight and this they define
+        as irrational excitement of the soul. And since we naturally desire good in
+        the same manner as we naturally turn away from evil, and such a turning away,
+        when rational, would be called precaution, and is consequently found in the
+        wise man only; but when dissociated from reason and associated with mean and
+        abject pusillanimity, it would be named fear; therefore fear is precaution
+        alien from reason. The wise man, however, is not subject to the influence of
+        present evil; fools are subject to distress and feel its influence in the face
+        of expected evil, and their souls are downcast and shrunken together in
+        disobedience to reason. And consequently the first definition of distress is
+        that it is a shrinking together of the soul in conflict with reason. Thus
+        there are four disorders, three equable states, since there is no equable
+        state in opposition to distress.
+        
+       
+       </p>
+      
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  The Stoics thought that all adults (humans with reason) are either wise or are fools.
+      
+      Fools suffer
+      from passions. The wise do not. They are ἀπαθεῖς. This, though, does not mean that the wise
+      are without emotion. They know "joy," "caution," and "wishing." 
+      </p>
+      
+      <p>
+      Consider "caution." In fools, what corresponds to this emotion is "fear." 
+     
+      </p>
+      
+      <p>
+      The fool has false believes about what is good and what is bad.
+      Suppose, for example, that he believes that death is bad and that he 
+      gets and assents to the impression that 
+      he is in danger of dying. His assent issues in an 
+      "excessive impulse" (ὁρμὴ πλεονάζουσα) to eliminate this danger. 
+      According to the Stoics, this impulse is "excessive"
+      because it is way out of proportion to the value of 
+      his death. He thinks death is bad, but in fact it is indifferent.
+      </p>
+      
+      <p>
+      The wise do not have false beliefs about what is good and what is bad. 
+        He understands that nature in its providence arranges 
+      things so that in general living things find food when they are hungry, 
+      recover from illness when they are ill, and so on. He does not know whether 
+      nature has arranged things so that in his case he will avoid death, 
+      but given his understanding of the arrangement in nature generally, he knows
+      it is reasonable for him to to try to avoid his death.
+      So, like the fool, he tries to eliminate the danger,
+      but his impulse is not excessive. 
+      </p>
+      
+      <hr style="width:10%">
+      
+        
+      <br>
+
+      <p>
+       <label for="hellen_readings_2-13" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-13" class="margin-toggle" />
+        <span class="marginnote">
+
+ <!--'What then?' you say; 'when the wise man shall have something of this sort
+        to deal with, will not his mind be affected by it, will it not be moved
+        from its usual calm?' I admit that it will; it will experience some slight and
+        superficial emotion.-->
+        "For as Zeno says: 'Even the wise man’s mind will keep its scar long after the
+        wound has healed.' He will experience, therefore, certain suggestions and
+        shadows of passion, but from passion itself he will be free"
+        (Seneca,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/seneca_younger-de_ira/1928/pb_LCL214.149.xml?result=10&amp;rskey=eN5v20"><em>On Anger</em> I.16.7</a>).
+     
+     <br><br>
+      
+         "He [the judge in the afterworld] has often gotten hold of the Great King, or some other king or potentate, and 
+         noticed that there is nothing sound in his soul but that it has been thoroughly whipped
+         and covered with scars, the results of acts of perjury and of injustice, things that 
+         each of his actions stamped upon his soul"
+         (Plato, <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D524e"><em>Gorgias</em> 524e</a>).
+     
+     <br><br>
+     
+       Cf. Homer, <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D11%3Acard%3D1"><em>Odyssey</em> 11.40</a>
+     
+     <br><br>
+          "[T]hey say that the wise man will never form opinions, that is to say, he
+          will never give assent to anything that is false. ... [And] they declare that
+          he alone is free (ἐλεύθερον)..."
+          (Diogenes Laertius,
+          <a href=""><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.227.xml">1.121</a>).
+
+       
+
+            </span>
+          
+      
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-paradoxa_stoicorum/1942/pb_LCL349.285.xml"><em>Stoic Paradoxes</em> V</a>
+    
+      
+      <br><br>
+        <label for="hellen_readings_2-14" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-14" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        That only the wise man is free, and that every foolish man is a slave.
+      </p>
+      
+      <br>
+      
+      
+      
+
+
+      <br>
+
+      <h2>Epictetus (55-135 CE) </h2>
+      
+      <p>
+       Epictetus was born in Heirapolis (now in southwestern Turkey). He
+          seems to have been a slave by birth. He was acquired by
+          Epaphroditus (an ex-slave influential in the rule of the emperors Nero (54-69
+          CE) and Domitian (81-96 CE)), who allowed him to study philosophy (while
+          still a slave) with Musonius Rufus (30–101 CE). Epaphroditus eventually freed Epictetus,
+          He became a teacher in Rome. In 89, Domitian banished the philosophers.
+          Epictetus set up a school in Nicopolis in Epirus, in eastern Greece. He seems
+          to have remained there until his death.
+      </p>
+      
+      <p>
+       <label for="hellen_readings_2-16" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-16" class="margin-toggle" />
+        <span class="marginnote">
+         
+         "I attempted to write down in his own words as nearly as possible, for
+          the purpose of preserving them as memorials to myself afterwards of
+          the thoughts and the freedom of speech of Epictetus"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D0%3Achapter%3D0"><em>Discourses</em>. "Arrian to Lucius Gellius"</a>).
+
+           </span>
+       Epictetus wrote nothing. 
+      
+       His <em>Manual</em>  and
+         <em>Discourses</em> were compiled by his student Arrian.
+      </p>
+
+      <br>
+
+      <p>
+       
+        "[I]n a manner this is philosophizing (φιλοσοφεῖν), to seek how it is
+        possible to employ desire and aversion without impediment"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D14"><em>Discourses</em> III.14</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.99.xml">10</a>).
+      </p>
+
+      <br>
+
+      <p>
+        &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D1"><em>Discourses</em> I.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.7.xml">1</a>
+    
+      
+      <br><br>
+        Of all the faculties (except that which I shall soon mention), you will
+         find not one which is capable of contemplating itself, and, consequently,
+         not capable either of approving or disapproving. ...
+        <!--
+      How far does the grammatic art possess the contemplating
+      power? As far as forming a judgment about what is written and spoken. And how far music?
+      As far as judging about melody. Does either of them then contemplate itself? By no means.
+      But when you must write something to your friend, grammar will tell you what words you
+      should write; but whether you should write or not, grammar will not tell you. And so it
+      is with music as to musical sounds; but whether you should sing at the present time and
+      play on the lute, or do neither, music will not tell you. What faculty then will tell you?
+      That which contemplates both itself and all other things. -->
+
+       
+        
+       <label for="hellen_readings_2-17" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-17" class="margin-toggle" />
+        <span class="marginnote">
+        
+         "reasoning faculty" (ἡ δύναμις ἡ λογική)
+        
+        <br><br>
+        
+        "faculty which is capable of using impressions (ἡ χρηστικὴ δύναμις ταῖς φαντασίαις)"
+        
+        <br><br>
+        
+        "in our power (ἐφ᾿ ἡμῖν)"
+        
+        <br><br>
+        
+          "the right use of impressions (τὴν χρῆσιν τὴν ὀρθὴν ταῖς φαντασίαις)"
+        
+        <br><br>
+        
+         "the faculty of using the impressions  (τὴν χρηστικὴν ταῖς φαντασίαις)"
+        
+        <br><br>
+
+          "Of things some are in our power (ἐφ᾽ ἡμῖν), and others are not. In our power
+          ... [is] whatever is our own doing; not in our power ....[is] whatever is not
+          our own doing. And the things in our power are by nature free (ἐλεύθερα), not
+          subject to restraint nor hindrance..."
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D1"><em>Manual</em> 1</a>).
+
+          <br><br>
+
+          "What then is your own? The use of impressions (χρῆσις φαντασιῶν)"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D6"><em>Manual</em> 6</a>).
+      
+          
+       </span>
+       
+        And what is this faculty [capable of contemplating itself]? The reasoning
+        faculty; 
+       for this is the only faculty that we have received which
+        examines itself, what it is, and what power it has, and what is the value of
+        this gift, and examines all other faculties: for what else is there which
+        tells us that golden things are beautiful, for they do not say so themselves?
+       
+        Evidently it is the faculty which is capable of using impressions. ... 
+        As then it was fit to be so, that which is best
+        of all and supreme over all is the only thing which the gods have placed in
+        our power, the right use of impressions; but all other things they
+        have not placed in our power. ... [T]his faculty of pursuing an object and
+        avoiding it, and the faculty of desire and aversion, and, in a word, the
+        faculty of using the impressions; and if you will take care of this
+        faculty and consider it your only possession, you will never be hindered.
+        </p>
+      
+      
+      
+       
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  As part of having reason, human beings have the power to
+      use their impressions properly.  Further,  "the gods have placed [this ability] in our power." Just
+      what Epictetus means  by this is unclear, but the point seems to be that nothing
+      can prevent us from developing in such a way that we assent and dissent correctly and thus
+      live good lives. We ourselves might not use the power properly and hence might not live
+      good lives, but this is up to us. There is nothing about human nature, our particular constitution,
+      or the circumstances of our birth that can prevent us from developing
+       in such a way that we assent and dissent correctly and thus live good lives.
+      </p>
+      
+      <p>
+      Epictetus elsewhere calls this power the "will" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dproai%2Fresis">προαίρεσις</a>).
+      </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D6"><em>Discourses</em> I.6</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.43.xml">13</a>
+    
+      
+      <br><br>
+        Do the irrational animals understand how things come about? No, not at all,
+        since use is one thing and understanding  is another. God had
+        need of these animals, which merely make use of impressions, and of ourselves,
+        who understand the use.
+       </p>
+       
+      
+       
+        
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Animals cannot assent because they do not
+      have reason. They, however, do not need to assent.
+      Nature in its providence constructs them
+      such a way that in the appropriate circumstances they have impulsive impressions and 
+      thus the impulses that cause them to maintain themselves. 
+      <p>
+      
+      <p>
+       Nature constructs adults  differently.
+       They need to think about whether to give or withhold assent because 
+       their impulsive impressions give rise to impulses
+       only if they assent.
+       </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D17"><em>Discourses</em> I.17</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.117.xml">21</a>
+    
+      
+      <br><br>
+      
+        <label for="hellen_readings_2-18" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-18" class="margin-toggle" />
+        <span class="marginnote">
+          "will (προαίρεσιν)"
+          
+          <br><br>
+          "Disease is an impediment to the body, but not to the will (προαιρέσεως),
+          unless the will itself chooses. Lameness is an impediment to the leg, but not
+          to the will"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D9"><em>Manual</em> 9</a>).
+        </span>
+        [Y]ou have a will  by nature that is not hindered or
+        compelled.... I will show you this first in the matter of assent. Can any man
+        hinder you from assenting to the truth? No man can. Can any man compel you to
+        receive what is false? No man can. You see that in this you have a will that
+        is not hindered, compelled, or impeded. Well then, in desire and impluse is it
+        otherwise? And what can overcome impulse except another impulse? And what can
+        overcome desire and aversion except another desire and aversion? But, you
+        object: 'If you place before me the fear of death, you do compel me.' No, it
+        is not what is placed before you that compels, but your opinion that it is
+        better to do so and so than to die. In this matter then it is your opinion
+        that compelled you: that is, will compelled will.
+       </p>
+      
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  The will is free, but we can enslave ourselves. We do this to ourselves if we 
+      use our power of giving or withholding assent to form false beliefs about what is good 
+      and what is bad.
+      </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D18"><em>Discourses</em> I.18</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.119.xml">1</a>
+    
+      
+      <br><br>
+        If what philosophers say is true, that all men have one principle (πᾶσιν
+        ἀνθρώποις μία ἀρχὴ), as in the case of assent the persuasion that a thing is
+        so, and in the case of dissent the persuasion that a thing is not so, and in
+        the case of a suspense of judgment the persuasion that a thing is uncertain,
+        so also in the case of a movement towards any thing the persuasion that a
+        thing is for a man's advantage, and it is impossible to think that one thing
+        is advantageous and to desire another, and to judge one thing to be proper and
+        to move towards another, why then are we angry with the many? They are thieves
+        and robbers, you may say. What do you mean by thieves and robbers? They are
+        mistaken about good and evil. Ought we then to be angry with them, or to pity
+        them? But show them their error, and you will see how they desist from their
+        errors. If they do not see their errors, they have nothing superior to their
+        present opinion.
+       </p>
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  The problem is false belief about what is good and what is bad.
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D20"><em>Discourses</em> I.20</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.135.xml">5</a>
+   
+      
+      <br><br>
+        <label for="hellen_readings_2-19" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-19" class="margin-toggle" />
+        <span class="marginnote">
+          "When a man is born, the Stoics say, he has the commanding-part 
+          (ἡγεμονικὸν) of his soul like a sheet of paper ready for writing upon. On
+          this he inscribes each of his conceptions. The first method of
+          inscription is through the senses. For by perceiving something, e.g., white,
+          they have a memory of it when it has departed. And when many memories of a
+          similar kind have occurred, we then say we have experience (ἐμπειρίαν). For the
+          plurality of similar impressions is experience. Some conceptions arise naturally
+          in the aforesaid ways and undesignatedly, others through our own instruction and
+          attention. The later are called 'conceptions (ἔννοιαι)' only, the former are
+          called 'preconceptions (προλήψεων)' as well. Reason (λόγος), for which we are
+          called rational (λογικοί), is said to be completed from our preconceptions
+          during our first seven years"
+          (Pseudo-Plutarch,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0404%3Abook%3D4%3Achapter%3D11"><em>Placita</em> 4.11</a>).
+
+          <br><br>
+          
+           <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)%2Fnnoia">ἔννοια</a>, ennoia
+          
+          <br>
+         
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dpro%2Flhyis">πρόληψις</a>, prolēpsis
+         
+          <br>
+          
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=notitia">notitia</a>
+         
+         
+          <br><br>
+          
+         
+
+          Pseudo-Plutarch (2nd century CE) <em>Placita Philosophorum</em> (<em>Views of
+          the Philosophers</em>) (once wrongly attributed to Plutarch) records
+           views of the philosophers on physics. Stobaeus (5th century CE) and
+          Theodoret (5th century CE) preserve parts of this same work. Theodoret names
+          (the otherwise unknown) Aëtius as the source. 
+          
+          
+          
+          Pseudo-Plutarch is part of a tradition  that goes back to Theophrastus, Aristotle's
+          successor in the Lyceum. Diogenes Laertius lists "sixteen books of Physical
+          Opinions" in the catalog of works he attributes to Theophrastus (<em>Lives of
+          the Philosophers</em> V.2.48).
+          
+         
+          
+        </span>
+        Well then, for what purpose have we received reason from nature? For the
+        proper use of impressions. What, then, is reason itself? Something
+        composed out of a certain impressions. Thus it is by nature
+        it is self-contemplative. Again, what things does
+        wisdom contemplate? Things good, bad, and neither good
+        nor bad. What, then, is wisdom itself? A good. And what is folly? A bad. Do
+        you see, then, that wisdom inevitably comes to contemplate both itself and its
+        opposite? Therefore, the first and greatest task of the philosopher  is to test
+        the impressions and discriminate between them, and to apply none that has
+        not been tested.
+       </p>
+      
+    
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Reason consists initially in the preconceptions and the basic truths they embody. 
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D20"><em>Discourses</em> I.20</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.137.xml">12</a>
+    
+      
+      <br><br>
+        When you wish to realize how careless you are with respect to good and bad,
+        and how zealous you are about things which are indifferent, observe how you
+        feel with respect to being deprived of the sight of the eyes, and how with
+        respect to being deceived, and you will discover that you are far from feeling
+        as you ought to do in relation to good and bad. But this is a matter which
+        requires much preparation, and much labour and study. Well then do you expect
+        to acquire the greatest of arts with small labour? And yet the chief doctrine
+        of philosophers is very brief. If you would know, read Zeno's writings and you
+        will see how few words it requires to say that man's end is to follow the
+        <label for="hellen_readings_2-20" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-20" class="margin-toggle" />
+        <span class="marginnote">
+        "the nature of good is a proper use of impressions (οὐσία δ᾽
+        ἀγαθοῦ χρῆσις οἵα δεῖ φαντασιῶν)"
+        </span>
+        gods, and that the nature of good is a proper use of impressions.
+        </p>
+      
+     
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Human beings care about the wrong things. 
+      </p>
+      
+      <p>
+      Why does this happen? How do human beings acquire these false beliefs?
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0237%3Atext%3Ddisc%3Abook%3D2%3Achapter%3D6"><em>Discourses</em> II.6</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.243.xml">9</a>
+    
+      
+      <br><br>
+        Hence Chrysippus rightly says: While consequences are unclear, I will keep
+        to those things which will bring me most in harmony with nature; for God
+        himself hath formed me to choose this. If I knew that it was inevitable for
+        me to be sick, I would conform my inclinations that way; for even the foot,
+        if it had understanding, would be inclined to get into the dirt.
+        </p>
+      
+     
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  
+      Even the Stoic sage (the wise man) is not omniscient.
+      He understands that nature in its providence arranges things so that in general 
+      living things find food when they are hungry, recover from illness when they are ill, 
+      and so on. He does not always know, though, what nature has arranged 
+      for him in particular. Still, given his understanding of the arrangement in nature generally, 
+      it is reasonable for him to find food when he is hungry, take steps to recover his
+      health when he is ill, and so on. Further, if it turns out that nature has arranged
+      things so that this particular circumstances he is not to recover from his illness,
+      the sage is not upset because he does not have false beliefs about what is good and what is bad.
+      </p>
+      
+     
+      
+      <hr style="width:10%">
+      <br>
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D3"><em>Discourses</em> III.3</a>.
+       <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.29.xml">1</a>
+    
+      
+      <br><br>
+       
+       The material for the good and excellent man is his own ruling faculty....
+        <label for="hellen_readings_2-21" class="margin-toggle">&#8853;</label>
+       <input type="checkbox" id="hellen_readings_2-21" class="margin-toggle" />
+       <span class="marginnote">
+      "ruling faculty (ἡγεμονικόν)"
+      
+      <br><br>
+      "In the first place then you must make your ruling faculty pure,
+        and this mode of life also. Now (you should say), to me the matter to work on
+        is my understanding, as wood is to the carpenter, as hides to the shoemaker;
+        and my function is the right use of impressions"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D22"><em>Discourses</em> III.22</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.137.xml">19</a>).
+         
+      </span>
+       
+       The business of the good and excellent man is to use 
+      impressions in accordance with nature. It is the nature of every soul to assent 
+      to the truth, to dissent from the false, and to remain in suspense as to that which 
+      is uncertain; so it is its nature to be moved towards the desire of the good, and to 
+      aversion from bad and with respect to that which is neither good nor bad it feels 
+      indifferent.
+      
+        </p>
+        
+        
+         
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Nature in its providence arranges things so that if human beings do not enslave
+      themselves by developing false beliefs about what is good and what is bad, 
+      their lives will be good.
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+      <br>
+      
+     
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D3"><em>Discourses</em> III.3</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.35.xml">18</a>
+      
+      
+      <br><br>
+        <label for="hellen_readings_2-22" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-22" class="margin-toggle" />
+        <span class="marginnote">
+          "Say, 'Impressions, wait for me a little: let me see who you are, and what you
+           are about: let me put you to the test'"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D2%3Achapter%3D18"><em>Discourses</em> II.18</a>).
+
+          <br><br>
+
+          "Men are disturbed not by the things which happen, but by the opinions about
+          the things: for example, death is nothing terrible, for if it were, it would
+          have seemed so to Socrates; for the opinion about death, that it is terrible,
+          is the terrible thing. When then we are impeded or disturbed or grieved, let
+          us never blame others, but ourselves, that is, our opinions"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D5"><em>Manual</em> 5</a>).
+
+          <br><br>
+
+          "When you see a person weeping in sorrow when a child goes abroad or when he
+          is dead, or when the man has lost his property, take care that the impression
+          does not hurry you away with it, as if he were suffering in external things.
+          But straightway make a distinction in your own mind, and be in readiness to
+          say, it is not that which has happened that afflicts this man, for it does not
+          afflict another, but it is the opinion about this thing which afflicts the
+          man"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D16"><em>Manual</em> 16</a>).
+
+          <br><br>
+
+          "Remember that it is not he who reviles you or strikes you, who insults you,
+          but it is your opinion (δόγμα) about these things as being insulting. When
+          then a man irritates you, you must know that it is your own opinion which has
+          irritated you. Therefore especially try not to be carried away by the
+          impression. For if you once gain time and delay, you will more easily master
+          yourself"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D20"><em>Manual</em> 20</a>).
+
+          <br><br>
+
+          "If you have received the impression of some pleasure, guard yourself against
+          being carried away by it; but let the thing wait for you, and allow yourself a
+          certain delay on your own part. Then think of both times, of the time when you
+          will enjoy the pleasure, and of the time after the enjoyment of the pleasure
+          when you will repent and will reproach yourself. And set against these things
+          how you will rejoice if you have abstained from the pleasure, and how you will
+          commend yourself"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D34"><em>Manual</em> 34</a>).
+
+          <br><br>
+
+          "Overhastiness in assertion affects the actual course of events, so
+          that, unless we are well trained in handling impressions, we are
+          liable to fall into unseemly conduct and heedlessness"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.157.xml">1.48</a>).
+        </span>
+        
+        These, then, are the vicious judgements which we ought to eradicate; this is the 
+        subject upon which we ought to concentrate our efforts
+        Why, what is weeping and sighing [about something]? A judgement. What is misfortune? A judgement. 
+        What are strife, disagreement, faultfinding, accusing, impiety, foolishness? 
+        They are all judgements, and that, too, judgements about things that lie 
+        outside the will, assumed to be good or bad.
+       </p>
+      
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Human beings have false beliefs about what is good and what is bad.
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D12"><em>Discourses</em> III.12</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.85.xml">15</a>)
+   
+      
+      <br><br>
+        For as Socrates said, we ought not to live a life without examination, so we
+        ought not to accept an impression without examination, but we should say,
+        wait, let me see what you are and whence you come; just the watch at night
+        say, show me the pass. Have you the signal from nature which the
+        impression that may be accepted ought to have?
+         </p>
+      
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Assent should be given only to cognitive impressions.
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+     
+     
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D22"><em>Discourses</em> III.22</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.167.xml">103</a>
+    
+      
+      <br><br>
+        But where there is will and the use of impressions (προαίρεσις καὶ χρῆσις τῶν
+        φαντασιῶν), there you will see how many eyes he has so that you may say, Argus
+        [a legendary all-seeing giant] was blind compared with him. Is his assent ever
+        hasty, his impulse rash, does his desire ever fail in its object, does that
+        which he would avoid befall him, is his purpose unaccomplished, does he ever
+        find fault, is he ever humiliated, is he ever envious? To these he directs all
+        his attention and energy; but as to every thing else he snores supine. All is
+        peace; there is no robber who takes away his will, no tyrant over it. But of his body? 
+        Certainly. 
+        </p>
+
+     
+
+      <!--
+      <p>
+        "[I]f we place the good in a right determination of the will (ὀρθῇ προαιρέσει), the very observance
+        of the relations of life is good, and accordingly he who gives up any external things,
+        obtains that which is good"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D3%3Achapter%3D3"><em>Discourses</em> III.3</a>).
+      </p>
+
+      <p>
+        "When any person treats you ill or speaks ill of you, remember that he does this
+        or says this because he thinks that it is his duty (καθήκειν). It is not possible then for him to
+        follow that which seems right to you, but that which seems right to himself. Accordingly
+        if he is wrong in his opinion, he is the person who is hurt, for he is the person who has
+        been deceived; for if a man shall suppose the true conjunction to be false, it is not the
+        conjunction which is hindered, but the man who has been deceived about it. If you proceed
+        then from these opinions, you will be mild in temper to him who reviles you: for say on
+        each occasion, It seemed so to him (ἔδοξεν αὐτῷ)"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Denc%3Achapter%3D42"><em>Manual</em> 42</a>).
+      </p>
+       -->
+       
+     
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  It is up to us how to use our impressions.
+      </p>
+      
+      <hr style="width:10%">
+
+      <br>
+
+      <p>     
+       &bull;   <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0237%3Atext%3Ddisc%3Abook%3D1%3Achapter%3D22"><em>Discourses</em> I.22</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.141.xml">1</a>
+    
+       
+       <br><br>
+        <label for="hellen_readings_2-23" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-23" class="margin-toggle" />
+        <span class="marginnote">
+        "Socrates didn't write? Who has written as much as he? But how? Because,
+        since he couldn't always have someone to test his judgements or to be tested
+        by him in turn, he made a habit of testing and examining himself, and was
+        for ever trying out the use of some particular preconception.
+        That is how a philosopher writes"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D2%3Achapter%3D1"><em>Discourses</em> II.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL131.217.xml">32</a>).
+        
+        <br><br>
+        
+        "[T]o learn what Socrates taught, what is the nature of each thing that
+        exists, and that a man should not rashly adapt preconceptions  to
+        the several things which are. For this is the cause to men of all their evils,
+        the not being able to adapt the general preconceptions to the several things.
+        But we have different opinions. One man thinks that he is sick: not so
+        however, but the fact is that he does not adapt his preconceptions right.
+        Another thinks that he is poor; another that he has a severe father or mother;
+        and another again that Caesar is not favourable to him. But all this is one
+        and only one thing, the not knowing how to adapt the preconceptions. For who
+        has not a preconception of that which is bad, that it is hurtful, that it
+        ought to be avoided, that it ought in every way to be guarded against? One
+        preconception is not repugnant to another, only where it comes to the matter
+        of adaptation"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D4%3Achapter%3D1"><em>Discourses</em> IV.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.257.xml">41</a>).
+    
+        </span>
+         Preconceptions  are common to all men, nor does one such principle
+        contradict another; for which of us does not admit that good is advantageous
+        and something to be chosen (τὸ ἀγαθὸν συμφέρον ἐστὶ καὶ αἱρετὸν), and that in every circumstance we ought to seek and pursue it? 
+        Who does not admit
+        that justice is fair and becoming? Where, then, arises the dispute? In
+        adapting these preconceptions to particular cases; as when one cries, 'Such a
+        person has acted well,-he is a gallant man;' and another, 'No, he has acted
+        like a fool.' Hence arise disputes among men. ... 
+       
+        
+        What, then, is it to be
+        properly educated? To learn how to apply the  natural preconceptions to particular
+        cases, each to the other in conformity with nature, and, further,
+        
+        to make the distinction that some things are in our power, 
+        while others are not. In our own power are the will
+        and all acts of the will; out of our power, the body and its parts,
+        property, parents, brothers, children, country, and, in short, all our
+        fellow-beings. Where, then, shall we place good? In what shall we define it to
+        consist? In things within our own power.
+       </p>
+       
+       
+       
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  As human beings mature, their sense-impressions are part of a 
+      causal process that issues in reason. Children have the same kind of 
+      sense-impressions as animals, but unlike in animals, impressions in 
+      children give rise to certain "preconceptions." 
+      </p>
+      
+      <p>
+      A "preconception" (πρόληψις) is a notion in terms of which a human being can
+      have a cognitive impression and hence a "cognition" (κατάληψις).
+      </p>
+      
+      <p>
+       The problem is to apply preconceptions. Suppose that the "good is advantageous." This leaves
+       the question of what in particular is good. Most people think that things like health are
+       the goods in a good life, but the Stoics thought that such beliefs are false.
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      
+       
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0236%3Atext%3Ddisc%3Abook%3D4%3Achapter%3D1"><em>Discourses</em> IV.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/epictetus-discourses/1925/pb_LCL218.245.xml">1</a>
+   
+      
+      <br><br>
+        He is free who lives as he wills, who is subject neither to compulsion, nor
+        hindrance, nor force, whose choices are unhampered, whose desires attain their
+        end, whose aversions do not fall into what they would avoid. Who, then, wishes
+        to live in error?—No one.—Who wishes to live deceived, impetuous, unjust,
+        unrestrained, peevish, abject?—No one.—Therefore, there is no bad man who
+        lives as he wills, and accordingly no bad man is free.
+          </p>
+          
+         
+          <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  The Stoics think that only the wise are free. The rest of us are fools. We have
+      enslaved ourselves by developing false beliefs about what is good and what is bad.
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      
+
+      <br>
+
+      <h2>Galen (130-210 CE)</h2>
+
+     
+        <p>
+        Galen of Pergamum is a Greek physician and philosopher.
+       </p>
+       
+      <p>
+      <label for="hellen_readings_2-24" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-24" class="margin-toggle" />
+        <span class="marginnote">
+         Galen wrote the first six (of the nine) books of <em>On the Doctrines of
+          Hippocrates and Plato</em> in  162 to 166 CE. His aim
+          was to show that Hippocrates and Plato agreed and were correct about
+          the faculties of animals. The work is largely polemical. In books
+          III-V, he attacks Chrysippus' understanding of the soul and conception
+          of the passions.
+        </span>
+       
+        In <em>On the Doctrines of Hippocrates and Plato</em>, 
+        Galen preserves an argument between Chrysippus (279-200 BCE) and Posidonius
+        (135-51 BCE) about the origin of vice. 
+        </p>
+        
+        <p>
+        The early Stoic position, it seems,
+        is that everyone acquires
+        false beliefs about what is good and bad as he acquires reason when he becomes
+        an adult and hence that every wise man was once a fool. The issue
+         between Chrysippus and Posidonius is how this happens.
+      </p>
+      
+      <br>
+
+     
+
+      <p>
+      &bull;  <a href="http://cmg.bbaw.de/epubl/online/cmg_05_04_01_02.html?custom=1&amp;pn=318&amp;AnzFrames=2&amp;dw=661&amp;dh=1930"><em>On the Doctrines of Hippocrates and Plato</em> V.5.9-20</a>
+    
+      
+      <br><br>
+        [I]t is not surprising that he [Chrysippus] was perplexed about the origin of
+        vice. He could not state its cause or the ways in which it comes to exist; and
+         he could not discover how it is that children err. On all these points it was
+        reasonable, I think, for Posidonius to censure and refute him. For if from the
+        start children felt a kinship with excellence, their misconduct could not
+        arise internally or from themselves, but necessarily come to them only from
+        the outside. But even though they are brought up in good habits and are given
+        the education that they ought to have, yet they are invariably observed doing
+        something wrong; and Chrysippus acknowledges this fact. ... [H]e granted that
+        even if children were raised under the exclusive care of a philosopher and
+        never saw or heard any example of vice, nevertheless they would not
+        necessarily become philosophers. There are two causes (he says) of their
+        corruption; one arises in them from the conversation of the majority of men,
+        the other from the nature of things itself.
+        <label for="hellen_readings_2-25" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-25" class="margin-toggle" />
+        <span class="marginnote">
+          "When a rational being is perverted, this is due to the
+          persuasiveness of things (πραγματειῶν πιθανότητας) or sometimes to
+          the influence of associates. For the starting-points of nature are never
+          perverse"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.197.xml">89</a>).
+        </span>
+        I have objections to both of these causes, beginning with that arises from
+        associations. It occurs to me to wonder why it is that when they have seen and
+        heard an example of vice, they do not hate it and flee from it, since they no
+        kinship with it; and I wonder all the more that they should be corrupted when
+        they neither seen nor hear such examples and are deceived by the very things
+        themselves. What necessity it there that children be enticed by pleasure as a
+        good thing, when they feel no kinship with it, or that they avoid and flee
+        from pain if they are not by nature also alienated from it? ...
+        <!--And what necessity is there that they are eager for praise and
+       honor and take delight in them, but are distressed by dispraise and disgrace and try to
+       avoid them if they do not feel some natural kinship and alienation relative to these things also?
+       If Chrysippus does not actually so say, yet his words seem to imply acceptance of the view
+       that we feel a natural kinship and alienation relative to each of the things mentioned.
+        -->
+        [W]hen he says that corruption arises in inferior men in regard to good and bad
+       because of the persuasiveness of impressions (πιθανότητα τῶν φαντασιῶν) and the
+       talk of men, we must ask him why it is that pleasure projects the persuasive
+       impression that it is good, and pain that it is bad.
+        
+       
+     </p>
+
+     
+       
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  Vice consists in false beliefs about what is good and what is bad.
+      </p>
+      
+      <p>
+       Human beings develop reason as they become adults. When this happens, they always
+       form false beliefs about what is good and what is bad.
+      </p>
+      
+      <p>
+      Why?
+      </p>
+      
+      <p>
+      There are two causes: "one arises in them from the conversation of the majority of men, 
+      the other from the very nature of things."
+      </p>
+      
+      <p>
+       The one most puzzling to understand is the second.
+      </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <h2> Sextus Empiricus (2nd or 3rd century CE)</h2>
+      
+      <p>
+         Sextus Empiricus was a physician and philosopher (in the empirical and
+        Pyrrhonian tradition).
+      </p>
+      
+      <p>
+      
+           In a list of Empiricist physicians, Diogenes Laertius mentions "Sextus the Empiricist"  (Σέξτος ὁ ἐμπειρικός)
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D12"><em>Lives of the Philosophers</em> IX</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_ix_chapter_12_timon/1925/pb_LCL185.527.xml">116</a>).
+          
+          Sextus Empiricus says that he himself wrote a (now lost) set of discourses on Empiricism
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_professors/1949/pb_LCL382.37.xml"><em>Against the Grammarians</em> III.61</a>).
+
+          <br><br>
+
+          Sextus Empiricus' surviving works include: 
+          <br><br>
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL273/1933/volume.xml"><em>Outlines of Pyrrhonism</em></a>
+          <br>
+          <em>Against the Mathematicians</em> (<em>Adversus Mathematicos</em>)
+
+          <br><br>
+
+          <em>Against the Mathematicians</em> (<em>M</em>)
+          is in eleven books that have separate titles:
+
+          <br><br>
+
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_professors/1949/pb_LCL382.3.xml?rskey=VVsQtY&amp;result=4"><em>Against the Grammarians</em></a> is <em>M</em> I
+          <br>
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL291/1935/volume.xml"><em>Against the Logicians</em></a> I and II is <em>M</em> VII and <em>M</em> VIII.
+          <br>
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL311/1936/volume.xml"><em>Against the Physicists</em></a> I and II is <em>M</em> IX and <em>M</em> X
+          <br>
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL311/1936/volume.xml"><em>Against the Ethicists</em></a> is <em>M</em> XI.
+        
+      </p>
+
+      <br>
+
+     
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.83.xml"><em>Against the Logicians</em> I.151</a>
+   
+  
+      <br><br>
+       <label for="hellen_readings_2-26" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-26" class="margin-toggle" />
+        <span class="marginnote">
+         
+          "These men [the Stoics], then, assert that the criterion of truth is the
+        cognitive impression (καταληπτικὴν φαντασίαν)"
+        
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.123.xml"><em>Against the Logicians</em> I.227</a>).
+     
+         <br><br>
+         
+          "Knowledge itself they define either as secure cognition (κατάληψιν ἀσφαλῆ) or
+          as a habit or state which in reception of impressions cannot be shaken by
+          argument. Without the study of dialectic (διαλεκτικῆς), they say, the wise man
+          cannot guard himself in argument so as never to fall; for it enables him to
+          distinguish between truth and falsehood, and to discriminate what is merely
+          plausible and what is ambiguously expressed, and without it he cannot
+          methodically put questions and give answers"
+          (Diogenes Laertius,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.157.xml">47</a>).
+
+         
+          <br><br>
+
+          "The criterion of truth they declare to be the cognitive impression
+          (καταληπτικὴν φαντασίαν)"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.163.xml">1.54</a>).
+        </span>
+        [The Stoics] assert that there are three criteria—knowledge and opinion and,
+        set midway between these two, cognition; and of these knowledge is
+        the unerring and firm cognition which is unalterable by reason, and opinion is
+        weak and false assent, and cognition is intermediate between these, being
+        assent to a cognitive impression; and a cognitive
+        impression, according to them, is one which is true and of such a kind as to
+        be incapable of becoming false. And they say that, of these, knowledge
+        subsists only in the wise, and opinion only in the fools, but cognition is
+        shared alike by both, and it is the criterion of truth.
+       </p>
+          
+    
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       &bull;  This is a good summary of the main points in Stoic epistemology.
+       </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.137.xml"><em>Against the Logicians</em> I.257</a>
+  
+      
+      <br><br>
+       
+    [A cognitive impression] being plainly evident and striking, lays hold of us,
+        almost by the very hair, as they say, and drags us off to assent, needing
+        nothing else to help it to be thus impressive or to suggest its superiority
+        over all others. For this reason, too, every man, when he is anxious to
+        cognize any object exactly, appears of himself to pursue after an impression
+        of this kind—as, for instance, in the case of visible things, when he receives
+        a dim impression of the real object. For he intensifies his gaze and draws
+        close to the object of sight so as not to go wholly astray, and rubs his eyes
+        and in general uses every means until he can receive a clear and striking
+        impression of the thing under inspection, as though he considered that the
+        credibility of the cognition (τὴν τῆς καταλήψεως πίστιν) depended upon that.
+       
+       </p>
+      
+     
+      
+         <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+      &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.231.xml"><em>Against the Logicians</em> I.432</a>
+   
+      
+      <br><br>
+       [If] only the wise man speaks the truth and possesses firm knowledge of the
+        truth, it follows that, since up till now the wise man has proved
+        undiscoverable, the truth also is necessarily undiscoverable; and because of
+        this, all things are non-graspable (ἀκατάληπτα), seeing that we all, being
+        fools, do not possess a firm grasp [or: cognition] of existent things (οὐκ
+        ἔχομεν βεβαίαν τῶν ὄντων κατάληψιν).
+        
+        
+         </p>
+         
+         <br>
+
+      <p>
+      &bull;   <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-ethicists/1936/pb_LCL311.473.xml"><em>Against the Ethicists</em> 183</a>
+  
+      
+      <br><br>
+      
+       [A]ccording to the Stoics the cognitive impression (καταληπτικὴ φαντασία)
+        is judged to be cognitive by the fact that it proceeds from an existing
+        object and in such a way as to bear the impress and stamp of that existing
+        object; and the existing object is approved as existent because of its
+        exciting a cognitive impression.
+        
+  
+         </p>
+
+      <br>
+
+      <h2>Arius Didymus (1st century BCE to 1st century CE)</h2>
+      
+      
+      <p>
+      Arius Didymus was active in the time of the Roman emperor Augustus (63 BCE-14 CE). 
+      </p>
+      
+      <p>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0104%3Aalphabetic+letter%3DS%3Aentry+group%3D27%3Aentry%3Dstobaeus-joannes-bio-1">Stobaeus</a> 
+      (John of Stobi, 5th century CE) compiled an anthology of extracts
+          from philosophers for the education of his son, Septimius. Book II begins with "The views
+          of Zeno and the rest of the Stoics about the ethical part of philosophy"
+         (II.7.5-12). Stobaeus does not mention the source for this extract, but it is
+         conjectured to be Arius Didymus.
+      </p>
+
+      <br>
+
+    
+
+      <!--
+        "What sets impulse in motion, they [the Stoics] say is nothing other than an
+        impression capable of directly impelling an appropriate act (τὸ δὲ κινοῦν τὴν
+        ὁρμὴν οὐδὲν λέγουσιν ἀλλ' ἢ φαντασίαν ὁρμητικὴν τοῦ καθήκοντος αὐτόθεν)"
+        (2.86.17-18).
+        -->
+
+        <p>
+
+        "They say [the Stoics] that all impulses are acts of assent, and [although
+        there are other kinds of assent,] the practical ones also contain motive 
+        power. Acts of assent and impulses differ in their objects: propositions
+        are the objects of acts of assent, but impulses are directed toward predicates
+        contained somehow (πως) in  the
+        propositions" (2.88.2-6).
+        
+        <!--
+        (πάσας δε τας όρμάς συγκαταθέσεις είναι, τὰς δε πρακτικάς και το κινητικόν
+        περιέχειν)
+        
+        (ἐπὶ κατηγορήματα τα περιεχόμενά πως ἐν)
+        
+        -->
+      </p>
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+      &bull;  
+      </p>
+      
+      <hr style="width:10%">
+      <br>
+
+      <br>
+
+      <h2>Diogenes Laertius (3rd century CE) </h2>
+
+     
+
+      <p>
+       Life of Zeno = <em>Lives of the Philosophers</em> VII.1
+      </p>
+      
+       <br>
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.153.xml">1.42</a>
+   
+      
+      <br><br>
+        "Now the part which deals with canons or criteria (κανόνων καὶ κριτηρίων) they
+        admit as a means for the discovery of truth, since in the course of it they
+        explain the different kinds of impressions that we have. And similarly the part
+        about definitions is accepted as a means of recognizing truth, inasmuch as
+        things are apprehended (λαμβάνεται) by means of general notions (ἐννοιῶν)" 
+           </p>
+      
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.161.xml">51</a>
+     
+      
+      <br><br>
+        "Another division of impressions is into rational (λογικαί) and irrational,
+        the former being those of rational creatures, the latter the irrational.
+        Rational impressions are thoughts (νοήσεις), while those which are irrational
+        have no name"
+       </p>
+      
+      <br>
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.163.xml">1.54</a>
+    
+      
+      <br><br>
+        In the first book of his <em>Exposition of Doctrine</em>, he contradicts
+        himself and declares that sensation and preconception (αἴσθησιν καὶ πρόληψιν)
+        are the only standards, preconception being a general notion which comes by
+        the gift of nature (ἔστι δ᾽ ἡ πρόληψις ἔννοια φυσικὴ τῶν καθόλου)"
+          </p>
+      
+      <br>
+
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.169.xml">1.61</a>
+   
+      
+      <br><br>
+        "A notion or object of thought is an impression to the intellect (Ἐννόημα δέ
+        ἐστι φάντασμα διανοίας)..."
+          </p>
+      
+      <br>
+
+      <p>
+      &bull; <a href=""><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.239.xml">134</a>
+    
+      
+      <br><br>
+        "They hold that there are two principles in the universe, the active principle
+        and the passive. The passive principle, then, is a substance without quality,
+        i.e. matter, whereas the active is the reason (λόγον) inherent in this
+        substance, that is God. For he is everlasting and is the artificer of each
+        several thing throughout the whole extent of matter"
+       </p>
+      
+      <br>
+
+      <p>
+      &bull; <a href=""><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.241.xml">135</a>
+     
+      
+      <br><br>
+        <label for="hellen_readings_2-27" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="hellen_readings_2-27" class="margin-toggle" />
+        <span class="marginnote">
+          "Chrysippus..., musters an enormous mob of unknown gods.... He says that
+          the divine power resides in reason, and the soul and mind of the universe;
+          the the world itself a god, and also the all-pervading world-soul, and
+          again the guiding principle of that soul, which operates in the intellect
+          and reason, and the common and all-embracing nature of things; and also
+          the power of fate, and the necessity that governs future events; besides
+          this, [many other things]"
+          (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_natura_deorum/1933/pb_LCL268.41.xml"><em>On the Nature of the Gods</em>, I.39</a>).
+        </span>
+        "God is one and the same with Mind, Fate, and Zeus (νοῦν καὶ εἱμαρμένην καὶ
+        Δία); he is also called by many other names"
+        </p>
+      
+      <br>
+
+      <p>
+      &bull;  <a href=""><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.163.xml">53</a>
+    
+      
+      <br><br>
+        "The notions of justice and goodness come by nature (φυσικῶς δὲ νοεῖται
+        δίκαιόν τι καὶ ἀγαθόν)"
+        </p>
+      
+      <br>
+
+      <p>
+      &bull; <a href=""><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.201.xml">94</a>
+    
+      
+      <br><br>
+        "[A] definition of good which they give is 'the natural perfection of a
+        rational being qua rational (τὸ τέλειον κατὰ φύσιν λογικοῦ ὡς λογικοῦ).' To
+        this answers virtue and, as being partakers in virtue, virtuous acts and good
+        men; as also its supervening accessories, joy and gladness and the like"
+       </p>
+      
+      <br>
+
+      <p>
+      &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.231.xml">1.127</a>
+     
+      
+      <br><br>
+        "It is a tenet of theirs that between virtue and vice (ἀρετῆς καὶ κακίας)
+        there is nothing.
+       </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="hellen_readings.html"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="hellen_readings.html"><img class="left" src="goback.gif" alt="go back"></a>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="lastLine.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

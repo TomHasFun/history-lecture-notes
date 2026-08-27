@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Second Philosophy | Natures are Forms</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>What Natural Bodies Are</h1>
+    <p class="subtitle">A Theory of the Existence of Natural Bodies in terms of Forms</p>
+
+    <section>
+    
+     <p>
+      Some things we find in the world, and other things we make. The things we find have an existence
+      of their own. These things do not depend on us, unlike the tables, chairs, and other things we make.
+     </p>
+     
+     <p>
+     We can say that the things we find are "natural bodies," and we can ask what their existence is.
+     </p>
+
+      <p>
+        <label for="72-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="72-0" class="margin-toggle">
+        <span class="marginnote">
+          The noun <em>nature</em> derives from the Latin
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=natura"><em>natura</em></a>,
+          which was a standard translation of the Greek noun
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfu%2Fsis">φύσις</a>.
+
+          <br><br>
+
+          The Latin noun
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dphysica1"><em>physica</em></a>
+          transliterates the substantive use (the use as a noun) of the Greek adjective
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfusiko%2Fs">φυσική</a>.
+
+          <br><br>
+
+          In the phrase 'inquiry into nature,' the Greek for 'inquiry' is
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=i%28stori/a">ἱστορία</a>.
+          This Greek noun transliterates as <em>historia</em>.
+
+          <br><br>
+
+          The title of Herodotus's <em>Histories</em> is <em>Ἱστορίαι</em>.
+
+          <br><br>
+          "This is the display of the inquiry (ἱστορίης) of Herodotus of Halicarnassus,
+          so that things done by man not be forgotten in time, and that great and marvelous deeds,
+          some displayed by the Hellenes, some by the barbarians, not lose their glory,
+          including among others what was the cause of their waging war on each other"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0126"><em>Histories</em> I.1</a>).
+
+          <br><br>
+          
+          The term 'natural history' preserves some of the ancient sense of 'inquiry
+          into nature' (ἱστορία περὶ φύσεως). This is due in part to the importance in
+          the history of science of Aristotle's Περὶ Τὰ Ζῷα Ἱστορίαι ("Inquiries about
+          Animals"), which is commonly called by its Latin title <em>Historia
+          Animālium</em> or English translation
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-history_animals/1965/pb_LCL437.3.xml?rskey=JWs4CK&result=6"><em>History of Animals</em></a>.
+
+          <br><br><br>
+
+          Book II of the <em>Physics</em>:
+
+          <br><br>
+
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.107.xml">1</a>. The nature in a thing<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.117.xml">2</a>. The physicist<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.127.xml">3</a>. Causes.<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.139.xml">4</a>. Outcomes by luck and by accident<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.147.xml">5</a>. Luck<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.157.xml">6</a>. Accident<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.163.xml">7</a>. Summary thus far<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.169.xml">8</a>. The for something<br>
+          Chapter <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.179.xml">9</a>. Necessity
+
+          <br><br><br>
+
+          "Of things that are, some are by nature, some because of other causes.
+          By nature are the animals and their parts, and the plants and the simple
+          bodies (earth, fire, air, water)—for we say these and the like exist by
+          nature. They seem distinguishable from
+          things not united by nature. Each of the beings that exist by nature  has within itself a
+          starting-point of change and staying unchanged"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.107.xml"><em>Physics</em> II.1.192b</a>).
+
+          <br><br>
+          
+          "For nature is a starting-point and cause of
+          being moved and of being at rest in that to which it belongs primarily according to
+          itself and not accidentally"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.109.xml"><em>Physics</em> II.1.192b</a>).
+        
+          <br><br>
+
+          "[One of the things] nature is said to be is the shape and form according to the
+          account  [of what the object is]"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.113.xml"><em>Physics</em> II.1.193a</a>).
+
+          <br><br>
+          
+          "What is potentially flesh or bone has not yet its own nature, and does not
+          exist by nature, until it receives the form according to the account, 
+		  which we name in defining what flesh or bone is. ... So
+           the nature of things having a starting point of motion is the
+          shape or form, which is not separable  except according to the account . ... And this is more [what] nature [is] than
+          the material [is what nature is]"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.115.xml"><em>Physics</em> II.1.193b</a>).
+
+          
+          <br><br>
+		  
+		  "separate" (χωριστὸν)
+		  
+		  <br><br>
+          
+          "To what point should the physicist know the form and the what it is (τὸ εἶδος
+          καὶ τὸ τί ἐστιν)? ... [To the point of knowing] what is separable in form but in
+          matter (χωριστὰ μὲν εἴδει, ἐν ὕλῃ δέ) ... What is separable [without qualification], and how
+          things are with it, is the work of first philosophy to determine"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.125.xml"><em>Physics</em> II.2.194b</a>).
+       
+          <!--
+          <br><br>
+
+          "...the account and shape, which is a some this and is separable according to the account
+          (ὃ τόδε τι ὂν τῷ λόγῳ χωριστόν ἐστιν)..."
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D8%3Asection%3D1042a"><em>Metaphysics</em> VIII.1042a</a>).
+          -->
+        </span>
+        Aristotle thinks that the natural bodies exist by having a "nature" (φύσις) and that this
+        nature is the "starting point of change and staying unchanged" in the body. The nature 
+		unites the differences in the history of a natural body so
+        that these differences are changes in the history of one object that persists through time.
+      </p>
+      
+      <p>
+       Some of the details of what Aristotle has in mind are challenging to see,
+       but it seems clear that he is trying to explain something 
+       we commonly think:
+       that human beings and other living natural bodies we find in the world are objects that can persist through
+       change. The philosophical challenge is explain how this is true and hence why these bodies are not really
+       just heaps of material, and Aristotle proposes that it is because they  have a nature.
+      </p>
+      
+      <p>
+       For his explanation to be plausible, as he himself realizes, we need to know what a nature is.
+      </p>
+
+      <h2>Natures are Forms in Matter</h2>
+
+      <p>
+        <label for="72-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="72-3" class="margin-toggle">
+        <span class="marginnote">
+
+          <br><br>
+
+          Theseus slays the Minotaur.
+          <img class="myImg" src="Amphora_with_Theseus_slaying_the_Minotaur.jpg" alt="Theseus slays the minotaur">
+
+          <br><br>
+
+          In the <em>Phaedo</em>, Echecrates
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D57b">asks</a> why Socrates spent so much time in jail after
+          his conviction. Phaedo answers that the execution was delayed because the ship
+          of Theseus had not returned from Delos. Athens had to be kept pure until the
+          ship returned, so no executions were carried out.
+
+          <br><br>
+
+          Delos (Δήλος) is an island in the Aegean Sea.
+        </span>
+        To understand what Aristotle thinks a nature is, it helps to think about the prior history.
+        </p>
+        
+        <p>
+        The Presocratic tradition after Parmenides 
+        eliminates natural bodies. Democritus conceives of them as the product of a "bastard" way of
+        thinking about  atoms in the void. So in this Presocratic tradition, 
+        what we think of as natural bodies
+        are really heaps of materials that appear as objects that can persist through change.
+        </p>
+        
+        <p>
+        Just how Plato understands natural bodies in the <em>Timaeus</em> is
+        not completely clear, but he seems to think that forms are the
+        reality of natural bodies. Aristotle accepts this general line of
+        thought. He thinks that natures are forms, but he also understands the existence
+        of these forms in a new way.
+        He does not think that
+        the forms of natural bodies 
+        are "separate," as Plato seems to have thought. He says they 
+        are "in matter" and only "separate in account."
+      </p>
+      
+      <p>
+      We need to know how Aristotle
+      understands what it is for form to be "in matter" and "separate in account."
+      </p>
+
+      <h2>The  Ship of Thesesus</h2>
+
+      <p>
+        <label for="72-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="72-6" class="margin-toggle">
+        <span class="marginnote">
+
+          <br>
+
+          "The ship on which Theseus sailed with the youths and returned in safety, the
+          thirty-oared galley, was preserved by the Athenians down to the time of
+          Demetrius Phalereus [fourth to third century BCE]. They took away the old
+          timbers from time to time, and put new and sound ones in their places, so that
+          the vessel became a standing illustration for the philosophers in the mooted
+          question of growth, some declaring that the vessel remained the same, others that it
+          was not the same"
+          (Plutarch, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D23"><em>Life of Theseus</em> 23</a> 
+          (in <em>Parallel Lives</em> (a set of biographies of famous men))).
+        </span>
+        We can use an ancient thought
+        experiment to help us.
+        The subject of this  experiment is the ship of Theseus, and the question is  what makes
+        the ship one object that has persisted so long through its many repairs.
+      </p>
+
+      <p>
+        The ship was thought to be ancient by the time of Socrates' death and to have
+        been repaired many times. If we ask what makes "the ship that was repaired" and "the
+        ship that first came into existence" be the same ship, its material does not seem to
+        be the right answer. The boards and other parts were replaced as the ship was
+        repaired, but it is implausible to think that repairing the ship caused the
+        unrepaired one to go out of existence and a new one to come into
+        existence.
+      
+        It seems instead that what makes the unrepaired and repaired ship be the same ship is the
+        organization of the material. This organization does not change in the course
+        of the repairs to the ship. It is what persists and makes the ship of Theseus
+        exist as one ship that was repaired over time.
+      </p>
+
+      <p>
+        Aristotle thinks that for natural bodies,  the
+        organization that unites the material makes there be  one object  
+         that  persists through changes (such as the "repair" the occurs in living
+        bodies when they
+        recover from illness). 
+      </p>
+
+      <h2>Aristotle's Theory of Forms</h2>
+
+      <p>
+       The ship of Theseus example provides some insight into how the forms of natural bodies are
+      </p>
+
+      <p class="subcontent">
+        &bull; "in matter" and are only "separate from the matter in account"
+      </p>
+
+      <p>
+        Because the forms of natural bodies are each the organization of some "matter," they
+        cannot exist apart  from  matter. We can, though, think
+        about this organization without thinking about the matter it organizes. So for Aristotle these
+        forms are separate from  matter in a way. 
+       They are separate from it "in account." 
+      </p>
+
+      <p>
+        To understand this a little more clearly, consider 
+        the example of the ship again. 
+        </p>
+        
+        <p>
+        The form of the ship  is the particular organization of boards and other
+        materials so that there exists a ship of a certain kind. Removing this organization
+        from these boards and other materials causes the organization to go out of existence because it destroys 
+        the ship. In the absence of this organization, there
+        is no ship of Theseus. There is only a pile of boards and other materials we might use to put the ship back together.
+      </p>
+
+     
+        
+        <p>
+        The ship has the form of a galley. 
+        To be a galley is to be a ship that functions
+        in a certain way. It is
+        propelled primarily by oars, has a shallow draft, and low
+        freeboard. This description makes no mention of  the
+        pieces of wood and other things we use to build galleys. In this way,
+        the form is separate from the matter in account. 
+      </p>
+
+      <p>
+        The language  "in matter with and separate from it in account" marks 
+        what Aristotle takes to be the 
+        truth in  Plato's conception the existence the forms of natural bodies. 
+        Aristotle thinks Plato was right in a way. The forms of
+        natural bodies are separate, but he was wrong to think  they are
+        separate from matter without qualification. As Aristotle understands them,
+         the forms of natural bodies exist in matter and cannot exist separately from it.
+        </p>
+        
+       <p>
+        We need to consider in more detail  this mode of existence 
+        Aristotle attributes to the forms of natural bodies,
+        but now we can state a consequence of 
+        his view. For the natural bodies of some kind, 
+        </p>
+        
+        <p class="subcontent">
+        
+         &bull;  the forms are numerically distinct but identical in account 
+        </p>
+        
+        <p>
+        Each form  is
+        a numerically distinct organization of some materials. For a given kind of natural body,
+         these forms and 
+        organizations make collections of materials be or exist as bodies of this kind. 
+      </p>
+
+      
+      <p>
+      <!--"The completed whole, such-and-such a form in this flesh and these bones,
+      is Callias or Socrates.  They are different because of the matter, as it is different, but they are the
+       same in form"
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D7%3Asection%3D1034a"><em>Metaphysics</em> VII.8.1034a</a>).
+      -->
+        "Your matter (ὕλη) and form (εἶδος) and moving cause are different from mine, but 
+       they are the same in their general  account [because we are both human beings]"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1071a"><em>Metaphysics</em> XII.5.1071a</a>).
+      </p>
+
+      <br>  <br>
+
+      <hr style="width:10%">
+      <p class="small">Perseus Digital Library
+
+        <br><br>
+
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>
+
+        <br>
+
+        <em>A Dictionary of Greek and Roman Antiquities</em>: <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0063:id=theoris-cn">THEO´RIS (θεωρίς)</a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0063:id=theori-cn">THEO´RI (θεωροί)</a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=qewri/a">θεωρία</a>, theōria, noun, "a sending of θεωροί or state-ambassadors to the oracles or games, or, collectively, the θεωροί themselves.
+		    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/morph?l=qewri%2Fs&la=greek&can=qewri%2Fs0#lexicon">θεωρίς</a>, theōris, noun, "sacred ship, which carried the θεωροί to their destination"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dqewro%2Fs">θεωρός</a>, theōros, noun, "envoy," ("spectator" in the sense of "overseer")
+
+        <br><br>
+
+        The θεωροί ("overseers") were sacred ambassadors  sent on
+        special missions (θεωρίαι) to perform some religious duty for the state,
+        to consult an oracle, or to represent the state at some religious
+        festival. In Athens, it seems that three ships carried the θεωροί: the
+        Delia (Δηλία), the Salaminia (Σαλαμινία), and the Paralus (Πάραλος).) 
+        The Greeks thought that the Δηλία was very old and that it
+        had once taken Theseus to Crete.
+
+        <br><br>
+
+        Arizona State University Library.  Loeb Classical Library.
+
+        <br>
+
+        Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL228/1957/volume.xml"><em>Physics</em></a>
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small">
+        "Aristotle thinks that the capacity of an object to behave in this
+        characteristic way [that characterizes it as a member of a natural kind]
+        depends on its organization, structure, and disposition, indeed, he thinks that
+        it is just this disposition or organization that enables the object to behave
+        the way it does. Now, for Aristotle, the form is this disposition or
+        organization, while the matter is what is thus disposed or organized.
+        How could the form, so construed, satisfy the requirements laid down for being
+        a substance?
+        An important requirement was that the substance was to explain why, despite
+        all the changes an object had undergone, it still is the same object. How the
+        form could satisfy this requirement, we can see from the ancient example, 
+        expanded by Hobbes, of Theseus's ships, <em>Theoris</em>, which for centuries
+        has been sent to Delos on an annual pilgrimage and whose return Socrates, in
+        the <em>Phaedo</em>, must await before he may drink the poison. 
+        Over the
+        years, the ship is repaired, plank by plank, always, however, according to the
+        original plan. Now, let us suppose there is a shipwright who keeps the old
+        planks. After all the old planks have been replaced in <em>Theoris</em>, he
+        puts them together again according to the original plan and thus has a second
+        ship. It seems obvious to me that this ship, even though it is constructed
+        from all the old planks and according to the original plan, is not the old
+        ship, <em>Theoris</em>, but a new ship; the ship constructed from the new
+        planks is, in fact, the old ship. <!--No insurance company, presented with a
+        policy written for <em>Theoris</em>, would pay for damages suffered if the
+        ship constructed from the old planks had been ship-wrecked.
+         Moreover,  this  would be  so even if  the
+      planks had been  changed all at once, not over  many years; it would be even so  if the ship
+      constructed from the  new planks were  constructed  according to a modified plan so that,
+      perhaps, only the ship constructed from the  old planks was constructed  according to
+      the original  plan.--> ...
+      What makes for the identity of the repaired ship with the original ship is
+      obviously a certain continuity. This is not the continuity of matter, or of
+      properties, but the continuity of the organization of changing matter, an
+      organization which enables the object to function as a ship, to exhibit the
+      behavior of a ship"
+        (Michael Frede, "Individuals in Aristotle," 66.  <em>Essays in Ancient Philosophy</em>, 49-71).
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter73.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter71.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

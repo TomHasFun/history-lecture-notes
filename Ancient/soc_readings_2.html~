@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Socrates | Search for Definitions | Selected Texts</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+
+<style>
+   h3 { font-style: normal;
+     font-weight: 400;
+     font-size: 1.7rem;
+     margin-top: 2rem;
+     margin-bottom: 1.4rem;
+     line-height: 1; }
+   </style>
+</head>
+
+<body>
+  <article>
+
+    <h1>SOCRATES</h1>
+    <p class="subtitle">Selected Passages from Plato's Early Dialogues</p>
+
+    <section>
+
+      <div id="myModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01" src="?" alt="?">
+        <div id="caption"></div>
+      </div>
+
+      <h2>The Search for Definitions</h2>
+
+      
+      
+      <p>
+      The <em>Euthyphro</em> is a good example of a dialogue in which there is a "search for a definition." This search, it seems, is an instance of the questioning
+      that Socrates, in the <em>Apology</em>, says that he will not stop pursuing even if it costs
+      him his life, which it does in 399 BCE.
+      </p>
+      
+      <p>
+      What is a definition?
+      </p>
+      
+      <p>
+      A definition is a set of sufficient and jointly necessary conditions. 
+      In the <em>Euthyphro</em>,  Socrates asks Euthyphro to tell him  
+      what piety is. Suppose that in reply Euthyphro  says
+      that piety is what is appropriate with respect to the gods. What he would be telling Socrates
+      is that something is
+      pious just in case it is appropriate with respect to the gods. He is saying that being appropriate with
+      respect to the gods is both sufficient and necessary for something to be pious.
+      </p>
+      
+      <p>
+      Socrates tests the answers his interlocutors provide by asking them further questions. 
+      If they commit themselves to answers  they 
+      think are inconsisent with their definition, 
+      they must retract either the definition or the answer that they 
+      think is inconsistent with the definition.
+      </p>
+      
+      <p>
+      None of the dialogues in which Socrates searches for a definition end
+      with a definition that survives Socrates' testing. The interlocutors always retract their definitions. 
+      </p>
+      
+      <p>
+      Socrates pursues the "search for definitions" in other dialogues too. I some include texts from
+      some of these dialogues, but the most of the texts here are from the <em>Euthyphro</em>.
+      </p>
+      
+      <p>
+       The dramatic date of the <em>Euthyphro</em> is 399 BCE, before Socrates was tried and executed.
+      </p>
+      
+      <br>
+
+      <p>
+        <label for="soc_readings_2-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-0" class="margin-toggle" />
+        <span class="marginnote">
+          <img src="athensim.gif" class="myImg" alt="Map of Ancient Athens">
+
+          <br><br>
+
+          <img src="agora.gif" class="myImg" alt="Map of the Agora in Athens">
+
+          <br><br>
+
+          The remains of the Royal Stoa,
+          <a href="https://www.ascsa.edu.gr/uploads/media/hesperia/147527.pdf">discovered</a> in June of 1970.
+
+          <br><br>
+
+          <img src="royal_stoa.jpg" class="myImg" alt="Remains of the Royal Stoa">
+
+          <br><br>
+
+          "What strange thing has happened, Socrates, that you have left your accustomed
+          haunts in the Lyceum [a gymnasium with covered walks in the Eastern suburb of
+          Athens] and are now haunting the portico where the King Archon sits (τὴν τοῦ
+          βασιλέως στοάν)? For it cannot be that you have an action before the king, as
+          I have"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D2a"><em>Euthyphro</em> 2a</a>).
+
+          <br><br>
+
+          "And now I must go to the portico of the King (τὴν τοῦ βασιλέως στοὰν), to
+          answer to the suit which Meletus has brought against me. But in the morning,
+          Theodorus, let us meet here again"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D210d"><em>Theaetetus</em> 210d</a>).
+
+          <br><br>
+
+          "I was making my way from the Academy (Ἀκαδημείας) straight to the Lyceum (Λυκείου), by the
+          road outside the town wall,— just under the wall; and when I reached
+          the little gate that leads to the spring of Panops, I chanced there
+          upon Hippothales, son of Hieronymus, and Ctesippus of Paeania, and
+          some other youths with them, standing in a group together"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLysis%3Asection%3D203a"><em>Lysis</em> 203a</a>).
+
+          <br><br>
+
+          "Who was it, Socrates, that you were talking with yesterday at the Lyceum? Why,
+          there was such a crowd standing about you that when I came up in the hope of
+          listening I could hear nothing distinctly: still, by craning over I got a
+          glimpse, and it appeared to me that it was a stranger with whom you were
+          talking"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DEuthyd.%3Asection%3D271a"><em>Euthydemus</em> 271a</a>).
+
+          <br><br>
+
+          A "<a href="http://www.perseus.tufts.edu/hopper/artifact?name=Athens,%20Middle%20Stoa&object=Building">stoa</a>" (στοά) is
+          a portico or covered colonnade.
+
+          <br><br>
+
+          <img src="stoa.gif" alt="">
+
+          <br><br>
+
+          The
+          "<a href="http://www.perseus.tufts.edu/hopper/artifact?name=Athens%2c+Stoa+Basileios+(Royal+Stoa)&object=Building">Royal Stoa</a>"
+          (ή του βασιλέως στοά) served as the office the legal magistrate known as the
+          "King Archon" (ἄρχων βασιλεύς), who was responsible for religious matters. The
+          summons Meletus delivered required Socrates to appear in the Royal Stoa before
+          the King Archon to answer the charge of impiety. The Archon determined whether
+          the suit could go forward under Athenian law.
+
+          <br><br>
+
+          Murder was understood as a religious offense, and so fell under the jurisdiction
+          of the King Archon, because unless the murder is
+          held responsible and appropriately punished, the gods take offense at the taint of "pollution"
+          attaches to the murderer and those with whom he comes into contact. 
+
+          <br><br>
+
+          Just why the gods have this attitude is unclear. Socrates, in the
+          <em>Phaedo</em>, says that he thinks that "the gods are our guardians and that
+          we men are one of the chattels of the gods"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D62b"><em>Phaedo</em> 62b</a>)
+          and that this is why suicide is prohibited.
+
+          <br><br>
+
+          "It is ridiculous, Socrates, that you think it matters whether the man who was
+          killed was a stranger or a relative, and do not see that the only thing to
+          consider is whether the action of the slayer was justified or not, and that if
+          it was justified one ought to let him alone, and if not, one ought to proceed
+          against him, even if he share one's hearth and eat at one's table. For the
+          pollution
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dmi%2Fasma">μίασμα</a>) is the same if you associate knowingly with such a man
+          and do not purify yourself and him by proceeding against him"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D4b"><em>Euthyphro</em> 4b</a>).
+
+          <br><br>
+
+          Plato discusses regulations for various cases of homicide and the accompanying
+          pollution in the <em>Laws</em>
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D9%3Apage%3D865"> IX.865a</a>).
+     
+          <br><br><br>
+          
+         
+       τὸ εὐσεβὲς, "the pious," "piety"
+       <br>
+       τὸ ἀσεβὲς, "the impious," "impiety"
+       <br>
+       τὸ ὅσιον, "the holy," "holiness"
+       <br>
+       τὸ ἀνόσιον, "the unholy," "unholiness"
+       
+       
+        <br><br>
+       The definite article together with the adjective can function as a noun. So
+      "piety" and "impiety" translate
+      τὸ <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Deu)sebh%2Fs">εὐσεβὲς</a> ("the pious") and
+      τὸ <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)sebh%2Fs">ἀσεβὲς</a> ("the impious"). 
+      
+      
+      <!--
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*e%3Aentry+group%3D305%3Aentry%3Deu%29se%2Fbeia">εὐσέβεια</a>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D323%3Aentry%3Da%29se%2Fbeia">ἀσέβεια</a>
+      
+      -->
+      
+      <br><br>
+      In the <em>Euthyphro</em>, Socrates treats τὸ εὐσεβὲς  and τὸ ἀσεβὲς  as synonymous with
+      τὸ <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Do(%2Fsios">ὅσιον</a> and
+      τὸ <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)no%2Fsios">ἀνόσιον</a>.
+      
+        </span>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D4a"><em>Euthyphro</em> 4a</a>
+
+        <br><br>
+
+        Surely, Euthyphro, most people do not know where the right lies; for I fancy it
+        is not everyone who can rightly do what you are doing [prosecuting his father on the charge of murder], 
+        but only one who is already
+        very far advanced in wisdom (σοφίας).
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+      
+      <h3>Notes on the Text</h3>
+      
+      <p>
+        Euthyphro is a "seer" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dma%2Fntis">μάντις</a>), 
+        someone who divines 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D3e"><em>Euthyphro</em> 3e</a>). He
+        thinks, it seems, that he has "wisdom," that he knows what to do in situations that would
+        confuse those who lack wisdom. Socrates assumes that if Euthyphro has this wisdom, he should
+        be able to answer certain questions about piety. Euthyphro thinks he will be able to answer, but
+        he is unable to defend his answers when Socrates continues to question him. Socrates does not say
+        that this failure shows that Euthyphro lacks wisdom, but the reader is left to draw this conclusion.
+      </p>
+      
+      
+      
+      <p>
+        "most people do not know where the right lies." 
+        </p>
+        
+        <p>
+        What does this mean? 
+        </p>
+        
+        <p>
+        Most people do know "know where the right lies" for at least some matters. Euthyphro, though,
+        thinks he knows where it lies in a situation about which most people would be uncertain.
+      </p>
+      
+      <hr style="width:10%">
+
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D4e"><em>Euthyphro</em> 4e</a>
+
+        <br><br>
+
+        &nbsp;&nbsp;But, in the name of Zeus, Euthyphro, do you think your knowledge about divine
+        laws and holiness and unholiness is so exact that, when the facts are as you
+        say, you are not afraid of doing something unholy yourself in prosecuting your
+        father for murder?<br>
+        &nbsp;&nbsp;I should be of no use, Socrates, and Euthyphro would be in no way different from
+        other men, if I did not have exact knowledge about all such things.
+        </p>
+        
+        <hr style="width:10%">
+      
+      <h3>Notes on the Text</h3>
+      
+      <p>
+       Euthyphro claims "exact knowledge" of piety. He thinks he is an expert.
+      </p>
+      
+       <hr style="width:10%">
+        
+        <br>
+        
+        <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D5a"><em>Euthyphro</em> 5a</a>
+        
+        <br><br>
+        &nbsp;&nbsp;Then the best thing for me, my admirable Euthyphro, is to become your pupil and,
+        before the suit with Meletus comes on [that Plato represents in the
+        <em>Apology</em>], to challenge him and say that I always thought it very
+        important before to know about divine matters and that now, since he says I am
+        doing wrong by acting carelessly and making innovations in matters of religion,
+        I have become your pupil. And "Meletus," I should say, "if you acknowledge that
+        Euthyphro is wise in such matters, then believe that I also hold correct
+        opinions, and do not bring me to trial; and if you do not acknowledge that, then
+        bring a suit against him, my teacher, rather than against me, and charge him
+        with corrupting the old, namely, his father and me, which he does by teaching me
+        and by correcting and punishing his father." And if he does not do as I ask and
+        does not release me from the indictment or bring it against you in my stead, I
+        could say in the court the same things I said in my challenge to him, could I
+        not?<br>
+        &nbsp;&nbsp;By Zeus, Socrates, if he should undertake to indict me, I fancy I should find
+        his weak spot, and it would be much more a question about him in court than
+        about me.
+      </p>
+
+     
+      
+      <hr style="width:10%">
+      
+      <h3>Notes on the Text</h3>
+      <p>
+      
+     
+      <p>
+         The argument is meant to be funny, but it exhibits a valid form.
+      </p>
+      
+      
+      <p>
+      Meletus accepts or does not accept
+      that Euthyphro is an expert on religious matters. If he accepts, he should not bring Socrates
+      to trail. If he does not accept, he should
+      not bring Socrates to trail. So it follows
+      that Miletus should not bring Socrates to trail.
+      </p>
+      
+      <p>
+      E = Euthyphro is an expert on religious matters<br>
+      T = Miletus should bring Socrates to trail
+      </p>
+      
+      <p>
+      1. E or not-E <br>
+      2. If E, then not-T<br>
+      3. If not-E, then not-T<br>
+      ----<br>
+      4. not-T
+      </p>
+      
+      <p>
+      What follows from both disjuncts is a logical consequence of the disjunction.
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+      
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D5c"><em>Euthyphro</em> 5c</a>
+
+        <br><br>
+
+        &nbsp;&nbsp;And I, my dear friend, perceiving this, wish to become your pupil; for I know
+        that neither this fellow Meletus, nor anyone else, seems to notice you at all,
+        but he has seen through me so sharply and so easily that he has indicted me for
+        impiety. Now in the name of Zeus, Euthyphro, tell me what you just now asserted
+        that you knew so well. What do you say about how the pious and the impious 
+        is, both in relation to murder and to other things? 
+        Is not the holy always the same with itself in every action and, on the other hand, 
+        is not the unholy the opposite of all holiness, always the same with itself and whatever 
+        is to be unholy possessing some one form?  <br>
+        &nbsp;&nbsp;Certainly, Socrates.<br>
+        &nbsp;&nbsp;Tell me then, what do you say the holy is, and what the unholy is?
+      </p>
+      
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+      
+     
+      
+      <p>
+      "possessing some one form (ἔχον μίαν τινὰ ἰδέαν)" 
+      </p>
+      
+      <p>
+       What does this mean?
+      </p>
+      
+      <p>
+      When we say something, <em>x</em>, is pious (or holy), what is the thing 
+      we are saying about <em>x</em>? 
+      </p>
+      
+      <p>
+      This thing, whatever it is, is the "some one form."
+      </p>
+      
+       <hr style="width:10%">
+      
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D5d"><em>Euthyphro</em> 5d</a>
+      
+      <br><br>
+      
+      I say that holiness is doing what I am doing now, 
+      prosecuting the wrongdoer who commits murder or steals from the temples or 
+      does any such thing, whether he be your father, or your mother or anyone else, and not 
+      prosecuting him is unholy. And, Socrates, see what a sure proof  I offer you,—a proof 
+      I have already given to others,—that this is established and right and that we ought 
+      not to let him who acts impiously go unpunished, no matter who he may be. Men believe 
+       that Zeus is the best and most just of the gods, and they acknowledge that he put his 
+       father in bonds because he wickedly devoured his children, and he in turn had mutilated 
+       his father for similar reasons; but they are incensed against me because I proceed against 
+       my father when he has done wrong, and so they are inconsistent in what they say about the 
+       gods and about me.
+      </p>
+      
+     
+      
+       <hr style="width:10%">
+        <h3>Notes on the Text</h3>
+        
+        <p>
+        Euthyphro says that "holiness is doing what I am doing now." 
+        </p>
+        
+        <p>
+        It may be that what Euthyphro is doing "now" when he meets Socrates
+        (prosecuting his father)
+        is holy, but doing this is not what holiness is.
+ 
+        Why not? 
+         
+        We can easily imagine 
+         holy actions that have nothing to do with Euthyphro and his father. 
+        So, as an answer to the question
+        what is holiness, "what I am doing now" is open to counterexample.
+        </p>
+        
+        <p>
+        The same is true for the other example of holiness that Euthyphro gives:
+        " prosecuting the wrongdoer who ... steals from the temples." This is not what holiness is.
+        </p>
+       
+       <p>
+        Euthyphro complains that those who deny that what he is doing  is pious contradict 
+        themselves and so have a 
+        reason to withdraw their assertion  that what he is doing is not pious. 
+        </p>
+        
+        <p>
+        Socrates will 
+        soon force Euthyphro to contradict himself.
+        
+       </p>
+       
+        <hr style="width:10%">
+
+        <br>
+
+      <p>
+       &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D6d"><em>Euthyphro</em> 6d</a>
+
+         <br><br>
+
+        &nbsp;&nbsp;Now call to mind, Euthyphro, that this is not what I asked you, to tell me one
+        or two of the many holy acts, but to tell me the form itself by which all holy acts are
+        holy (αὐτὸ τὸ εἶδος ᾧ πάντα τὰ ὅσια ὅσιά ἐστιν). For you said that all unholy acts 
+        were unholy and all holy ones holy by one form. Or don't you remember?<br>
+        &nbsp;&nbsp;I remember, Socrates.<br>
+        &nbsp;&nbsp;Tell me then what this form is so that I may pay attention to it and
+        employ it as a pattern (παραδείγματι) and, if anything you or anyone else does agrees with it,
+        may say that the act is holy, and if not, that it is unholy.
+      </p>
+
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+      <p>
+       "keep my eye fixed upon it" 
+       </p>
+       
+       <p>
+       In a case in which one wonders
+       whether something is pious (for example, whether or not what 
+       Euthyphro is doing right now is pious), how do we make progress?
+       </p>
+       
+       <p>
+       Socrates seems to think that if we knew
+       what piety is, we could make progress by determining whether the thing
+       in question meets the definition (and so has the form).
+      </p>
+      
+      <p>
+        There can be a temptation to think what the definition specifies must be something we can 
+        easily recognize, but Socrates does not say this. Nor does it seem to be true.
+      </p>
+      
+      <p>
+      
+       <label for="soc_readings_2-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-1" class="margin-toggle" />
+        <span class="marginnote">
+        "Protagoras, I find I am a forgetful sort of person, and if someone addresses me at 
+        any length I forget the subject on which he is talking. So, just as you, in entering 
+        on a discussion with me, would think fit to speak louder to me than to others if I 
+        happened to be hard of hearing, please bear in mind now that you have to deal with a 
+        forgetful person, and therefore cut up your answers into shorter pieces, that I may be 
+        able to follow you"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Asection%3D334c"><em>Protagoras</em> 334c</a>).
+        
+        <br><br>
+        "Well, I said rather a branch of flattery. Why, at your age, Polus, have you no memory? What will you do later on?"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D466a"><em>Gorgias</em> 466a</a>).
+      </span>
+       "Or don't you remember?"
+       </p>
+       
+       <p>
+       Socrates is making Euthyphro think about his
+      thinking. To do that, he must remember it. 
+      Aristophanes, who makes funny of Socrates,
+       makes a good memory necessary for the 
+      wisdom the character teaches
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0241%3Acard%3D392"><em>Clouds</em> 412</a>), 
+      so it seems that the "Or don't you remember?" was 
+      something  the historical Socrates would say in the course of his questioning.
+      
+      
+       </p>
+      
+      <hr style="width:10%">
+      
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D6e"><em>Euthyphro</em> 6e</a>
+      
+      <br><br>
+      
+      &nbsp;&nbsp;Well then, Socrates, what is dear to the gods is holy, 
+      and what is not dear to them is unholy.<br>
+      &nbsp;&nbsp;Excellent, Euthyphro, now you have answered as I asked you to answer. 
+      However, whether it is true, I am not yet sure; but you will, of course, 
+      show that what you say is true.
+      
+      </p>
+      
+       
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       To the question what is holiness, Euthyphro finally
+       gives an answer of the right form: that holiness and unholiness are what the gods love and what they hate.
+       </p>
+       
+       <p>
+       Now that Socrates has a proposed definition, the next step is to test it.
+       </p>
+         <hr style="width:10%">
+      
+      <br>
+      
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D8a"><em>Euthyphro</em> 8a</a>
+      
+      <br><br>
+      
+     Then you did not answer my question, Euthyphro. For I did not ask you what is at once 
+      holy and unholy; but, judging from your reply, what is dear to the gods is also hateful 
+      to the gods.  
+      
+      </p>
+      
+      
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+      
+      <p>
+       "you did not answer my question." 
+       </p>
+       
+       <p>
+       Why?
+      </p>
+      
+      <p>
+       Euthyphro has said that the holy and unholy are what the gods love and what they hate. 
+     </p>
+       
+       <p>
+       In subsequent
+       questioning from Socrates, however, he has agreed that the gods 
+       disagree with one another in what
+       they love and hate and that therefore that some things are holy and unholy. If
+        nothing can be holy and unholy, then a contradiction follows.
+      </p>
+      
+      <p>
+       So Euthyphro, it seems, has to withdraw his answers to what holiness and unholiness are.
+      </p>
+     
+      
+      <hr style="width:10%">
+      
+      
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D9d"><em>Euthyphro</em> 9d</a>
+      
+      <br><br>
+       &nbsp;&nbsp;But shall we now emend our definition and say that whatever all the gods hate 
+       is unholy and whatever they all love is holy, and what some love and others hate 
+       is neither or both? Do you wish this now to be our definition of holiness and unholiness?<br>
+       &nbsp;&nbsp;What is to hinder, Socrates?<br>
+       &nbsp;&nbsp;Nothing, so far as I am concerned, Euthyphro, but consider your own 
+       position, whether by adopting this definition you will most easily teach me what you 
+       promised.<br>
+       &nbsp;&nbsp;Well, I should say that what all the gods love is holy and, on the other hand, 
+       what they all hate is unholy.<br>
+       &nbsp;&nbsp;Then shall we examine this again, Euthyphro, to see if it is correct, or 
+       shall we let it go and accept our own statement, and those of others, agreeing that it is 
+       so, if anyone merely says that it is? Or ought we to inquire into the correctness of the 
+       statement?<br>
+       &nbsp;&nbsp;We ought to inquire. However, I think this is now correct.<br>
+       &nbsp;&nbsp;We shall soon know more about this, my friend.
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+      
+      <p>
+       Euthyphro tries again to say what the holy is, but again he cannot defend his answer.
+       </p>
+      <hr style="width:10%">
+      
+      <br>
+      
+      
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D12d"><em>Euthyphro</em> 12d</a>
+
+        <br><br>
+        
+        &nbsp;&nbsp;If, Euthyphro, the holy is a part of the right (δικαίου), we must, apparently, 
+        find out what part of the right holiness is. Now if you asked me about one of the 
+        things I just mentioned, as, for example, what part of number the even was, and what 
+        kind of a number it was I should say, that which is not indivisible by two, but 
+        divisible by two; or don't you agree?<br>
+        &nbsp;&nbsp;I agree.<br>
+        &nbsp;&nbsp;Now try in your turn to teach me what part of the right holiness is, 
+        that I may tell Meletus not to wrong me any more or bring suits against me for 
+        impiety, since I have now been duly instructed by you about what is, and what is not, 
+        pious and holy.<br>
+        
+        &nbsp;&nbsp;This then is my opinion, Socrates, that the part of the right which has 
+        to do with attention to the gods constitutes piety and holiness, and that the remaining 
+        part of the right is that which has to do with the service of men.<br>
+        
+         <label for="soc_readings_2-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-2" class="margin-toggle" />
+        <span class="marginnote">
+        </span>
+        </p>
+        
+          <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       Euthyphro has met with no success, so Socrates tries to help him. Socrates asks him
+       about the connection between
+       the holy and the right (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D11e">11e</a>).
+       
+       In questioning from Socrates, Euthyphro commits himself to the proposition that the holy is part of "the right (δικαίου)."
+       </p>
+       
+       <p>
+       What is "the right"?
+       </p>
+       
+       <p>
+       δικαίου is a form of the adjective 
+       <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Ddi%2Fkaios">δίκαιος</a>,
+       which means "right, just, fitting."
+       </p>
+       
+       <hr style="width:10%">
+       
+       <br>
+       
+        
+        <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D12e"><em>Euthyphro</em> 12e</a>
+
+        <br><br>
+        &nbsp;&nbsp;I think you are correct, Euthyphro;  but there is one little point about 
+        which I still want information, for I do not yet understand what you mean by "attention."
+        I don't suppose you mean the same kind of attention to the gods which is paid to other 
+        things. We say, for example, that not everyone knows how to attend to horses,
+         but only he who is skilled in horsemanship, do we not?<br>
+         &nbsp;&nbsp;Certainly.<br>
+         &nbsp;&nbsp;Then horsemanship is the art of attending to horses?<br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;And not everyone knows how to attend to dogs, but only the huntsman?<br>
+         &nbsp;&nbsp;That is so.<br>
+         &nbsp;&nbsp;Then the huntsman's art is the art of attending to dogs? <br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;And the oxherd's art is that of attending to oxen?<br>
+         &nbsp;&nbsp;Certainly.<br>
+         &nbsp;&nbsp;And holiness and piety is the art of attending to the gods? 
+         Is that what you mean, Euthyphro?<br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;Now does attention always aim to accomplish the same end? 
+         I mean something like this: It aims at some good or benefit to the one to whom 
+         it is given, as you see that horses, when attended to by the horseman's art are 
+         benefited and made better; or don't you think so?<br>
+         &nbsp;&nbsp;Yes, I do.<br>
+         &nbsp;&nbsp;And dogs are benefited by the huntsman's art and oxen by the 
+         oxherd's and everything else in the same way? Or do you think care and 
+         attention are ever meant for the injury of that which is cared for?<br>
+         &nbsp;&nbsp;No, by Zeus, I do not.<br>
+         &nbsp;&nbsp;But for its benefit?<br>
+         &nbsp;&nbsp;Of course.<br>
+         &nbsp;&nbsp;Then holiness, since it is the art of attending to the 
+         gods, is a benefit to the gods, and makes them better? And you would 
+         agree that when you do a holy or pious act you are making one of the gods better?<br>
+         &nbsp;&nbsp;No, by Zeus, not I.<br>
+         &nbsp;&nbsp;Nor do I, Euthyphro, think that is what you meant. Far from it. 
+         But I asked what you meant by "attention to the gods" just because I did 
+         not think you meant anything like that.
+         &nbsp;&nbsp;You are right, Socrates; that is not what I mean.<br>
+         &nbsp;&nbsp;Well, what kind of attention to the gods is holiness?<br>
+         &nbsp;&nbsp;The kind, Socrates, that servants pay to their masters.<br>
+         &nbsp;&nbsp;I understand. It is, you mean, a kind of service to the gods?<br>
+         &nbsp;&nbsp;Exactly.<br>
+         &nbsp;&nbsp;Now can you tell me what result the art that serves the physician 
+         serves to produce? Is it not health?<br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;Well then; what is it which the art hat serves shipbuilders serves to produce?<br>
+         &nbsp;&nbsp;Evidently, Socrates, a ship.<br>
+         &nbsp;&nbsp;And that which serves housebuilders serves to build a house?<br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;Then tell me, my friend; what would the art which serves the
+          gods serve to accomplish? For it is evident that you know, since you say you
+           know more than any other man about matters which have to do with the gods.<br>
+        &nbsp;&nbsp;And what I say is true, Socrates.<br>
+        &nbsp;&nbsp;Then, in the name of Zeus, tell me, what is that glorious result which the 
+        gods accomplish by using us as servants?<br>
+        &nbsp;&nbsp;They accomplish many fine results, Socrates. <br>
+        &nbsp;&nbsp;Yes, and so do generals, my friend; but nevertheless, you could easily 
+        tell the chief of them, namely, that they bring about victory in war. Is that not the case?<br>
+        &nbsp;&nbsp;Of course.<br>
+        &nbsp;&nbsp;And farmers also, I think, accomplish many fine results; but still the 
+        chief result of their work is food from the land?<br>
+        &nbsp;&nbsp;Certainly.<br>
+        &nbsp;&nbsp;But how about the many fine results the gods accomplish? What is the 
+        chief result of their work?<br>
+        &nbsp;&nbsp;I told you a while ago, Socrates,  that it is a long task 
+        to learn accurately all about these things. However, I say simply that when one 
+        knows how to say and do what is gratifying to the gods, in praying and sacrificing, 
+        that is holiness, and such things bring salvation to individual families and 
+        to states; and the opposite of what is gratifying to the gods is impious, and that 
+        overturns and destroys everything.<br>
+        &nbsp;&nbsp;You might, if you wished, Euthyphro, have answered much more briefly the chief
+        part of my question. But it is plain that you do not care to instruct me. For
+        now, when you were close upon it you turned aside; and if you had answered it, I
+        should already have obtained from you all the instruction I need about holiness.
+        
+      </p>
+      
+        <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       What is the point of the long exchange about "attention"?
+       
+       <p>
+       Socrates thinks, it seems, that holiness and piety is what is "right" 
+         with respect to the gods.
+       Euthyphro gets close to saying that, 
+        but he cannot defend his answers.
+        
+      </p>
+        
+       
+       
+       <hr style="width:10%">
+
+      <br>
+      
+      
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D15c"><em>Euthyphro</em> 15c</a>
+
+        <br><br>
+
+        &nbsp;&nbsp;Then we must begin again at the beginning and examine what holiness is. Since I
+        shall not willingly  give up until I learn. And do not scorn me, but by all means
+        apply your mind now to the utmost and tell me the truth; for you know, if anyone
+        does, and like Proteus, 
+         <label for="soc_readings_2-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-3" class="margin-toggle" />
+        <span class="marginnote">
+        Proteus is mythical figure who could answer all questions but
+        changed shapes to escape from answering. 
+        </span>
+        you must be held until you speak. For
+        if you had no clear knowledge of holiness and unholiness, you would surely not
+        have undertaken to prosecute your aged father for murder for the sake of a
+        servant. You would have been afraid to risk the anger of the gods, in case your
+        conduct should be wrong, and would have been ashamed in the sight of men. But
+        now I am sure you think you know what is holy and what is not. So tell me, most
+        excellent Euthyphro, and do not conceal your thought.<br>
+        &nbsp;&nbsp;Some other time, Socrates. Now I am in a hurry and it is time for me to go.<br>
+        &nbsp;&nbsp;Oh my friend, what are you doing? You go away and leave me cast down from the
+        high hope I had that I should learn from you what is holy, and what is not, and
+        should get rid of Meletus's indictment by showing him that I have been made wise
+        by Euthyphro about divine matters and am no longer through ignorance acting
+        carelessly and making innovations in respect to them, and that I shall live a different
+        life that is better.
+      </p>
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       Euthyphro has not successfully defending his answers. 
+       Socrates is a "lover of wisdom" (φιλόσοφος). He is ready to continue the search, but
+       Euthyphro has had enough.
+       </p>
+       
+       <p>
+        The dialogue thus ends in 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)pori/a">ἀπορία</a> or "lack of passage."
+       </p>
+       
+       <p>
+       Socrates concludes for himself that he is not "wise... about divine matters." He had hoped
+       to learn this "wisdom" from Euthyphro, but he did not tell him what holiness is. Further, 
+       he says if he had this wisdom, he would have lived a "different" and "better" life.
+       </p>
+       
+       <p>
+       This suggests that Socrates thinks that knowing what piety and the other virtues are is
+       necessary and also sufficient for possessing the wisdom one needs to live the good life.
+       </p>
+       
+       <hr style="width:10%">
+
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D179a"><em>Laches</em> 179a</a>
+
+        <br><br>
+
+       
+      
+         [W]e [Lysimachus and Melesias] have resolved to give them [our sons] our most
+        constant care, and not--as most fathers do when their boys begin to be young
+        men--let them run loose as their fancy leads them, but begin forthwith taking
+        every possible care of them.
+        Now, knowing that you [Nicias and Laches, two Athenian generals] too have sons, we thought that you
+        above all men must have concerned yourselves with the question of the kind of
+        upbringing that would make the best of them; and if by any chance you have not
+        given your attention to the subject, we would remind you that it ought not to
+        be neglected, and we invite you to join us in arranging some way of taking
+        care of our sons.
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+         <label for="soc_readings_2-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-4" class="margin-toggle" />
+        <span class="marginnote">
+         "I happened to meet a man who has spent more on sophists (σοφισταῖς) than all
+          the rest, Callias, the son of Hipponicus. So I asked him—for he has two
+          sons—if your sons were colts or calves, we should be able to hire an overseer
+          who would make them good in the virtue proper to them (τὴν προσήκουσαν
+          ἀρετήν), and he would be a horse-trainer or a husbandman. But since they are
+          human beings, whom have you in mind to get as overseer? Who has knowledge
+          (ἐπιστήμων) of that kind of virtue, that of a man and a citizen (ἀνθρωπίνης τε
+          καὶ πολιτικῆς)? I assume you have looked into the matter, Callias, as you have
+          two sons. Is there anyone or not"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D20a"><em>Apology</em> 20a</a>)?
+        </span>
+       Lysimachus and Melesias are concerned about how they should educate their 
+       sons because they have not done as well in life as their famous fathers 
+       (Aristides and Thucydides). It is natural for parents to want good lives 
+       for their children, and Lysimachus and Melesias are troubled because they 
+       do not know how to proceed. They turn to Socrates for advice, and he questions 
+       the Athenian generals Laches and Nicias about the form the education 
+       should take. 
+       </p>
+       
+       <hr style="width:10%">
+      
+
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D185d"><em>Laches</em> 185d</a>
+      
+      <br><br>
+      
+      &nbsp;&nbsp;And we say that our present subject [the proper education for the young] 
+      is an accomplishment studied for the sake of 
+      young men's souls?<br>
+      &nbsp;&nbsp;Yes, Socrates.
+      
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+        <hr style="width:10%">
+      
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D186a"><em>Laches</em> 186a</a>
+      
+      
+      <br><br>
+      Lysimachus and Melesias have invited us to a consultation on their sons, whose souls they are anxious to have as good as possible 
+      (ὅτι ἀρίστας γενέσθαι τὰς ψυχάς).
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+        <hr style="width:10%">
+      
+      
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D190b"><em>Laches</em> 190b</a>
+
+        <br><br>
+
+        &nbsp;&nbsp;And you know, Laches, at this moment our two friends are inviting us to a
+        consultation as to the way in which virtue (ἀρετὴ) may be joined to their sons' souls,
+        and so make them better?<br>
+        <label for="soc_readings_2-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-5" class="margin-toggle" />
+        <span class="marginnote">
+         
+        </span>
+        &nbsp;&nbsp;Yes, indeed, Socrates.<br>
+        &nbsp;&nbsp;Then our first requisite is to know what virtue is? For surely, if we had no
+        idea at all what virtue actually is, we could not possibly consult with anyone
+        as to how he might best acquire it?<br>
+        &nbsp;&nbsp;I certainly think not.<br>
+        &nbsp;&nbsp;Then we say, Laches, that we know what it is.<br>
+        &nbsp;&nbsp;I suppose we must.<br>
+        &nbsp;&nbsp;And of that which we know, I presume, we can also say what it is.<br>
+        &nbsp;&nbsp;To be sure.<br>
+        <label for="soc_readings_2-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-6" class="margin-toggle" />
+        <span class="marginnote">
+       
+          Socrates focuses the conversation on what courage is because this is the
+          traditional virtue of character that the generals Laches and Nicias should
+          understand.
+        
+          </span>
+        &nbsp;&nbsp;Let us not, therefore, my good friend, inquire forthwith about the whole of
+        virtue, since that may well be too much for us; but let us first see if we are
+        sufficiently provided with knowledge about some part of it. In all likelihood
+        this will make our inquiry easier.<br> 
+        &nbsp;&nbsp;Yes, let us do as you propose, Socrates.<br>
+        &nbsp;&nbsp;Then which of the parts of virtue shall we choose? Clearly,
+        I think, that which the art of fighting in armor is supposed to promote;
+        and that, of course, is generally supposed to be courage, is it not?<br>
+        &nbsp;&nbsp;Yes, it generally is, to be sure.<br>
+        &nbsp;&nbsp;Then let our first endeavor be, Laches, to say what courage is. 
+        After that we can proceed to inquire in what way our young men may obtain it, 
+        in so far as it  is to be obtained by means of   pursuits and studies. Come,
+         try and tell me, as I suggest, what is courage: after that we can proceed to inquire 
+        in what way our young men may obtain it, in so far as it is to be obtained by 
+        means of pursuits and studies.
+         <label for="soc_readings_2-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-7" class="margin-toggle" />
+        <span class="marginnote">
+        
+        
+          
+          <!--
+          "Other people are likely not to be aware that those who pursue philosophy aright 
+          are practicing 
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)pithdeu%2Fw">ἐπιτηδεύουσιν</a>) 
+          nothing but dying and being dead"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:abo:tlg,0059,004:64a&lang=original"><em>Phaedo</em> 64a</a>).
+          -->
+        </span>
+        Come, try and tell me, as I suggest, what is courage.
+      </p>
+      
+     
+      
+      <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+         Socrates assumes, it seems, that the soul has virtue just in case the human
+          being has the virtues of character (courage, temperance, and so on). Given the suggestion in the <em>Apology</em>, that
+          the soul has virtue just in case it has wisdom and thus has the competency involved in
+          living a good life, it follows that having the virtues of character is 
+          sufficient for living a good life. 
+       </p>
+       
+       <p>
+         The good life is human life at its best. 
+         It is not obvious that the activities in life at its best are the same as 
+         the activities in a life with wisdom and the virtues of character. 
+       </p>
+       
+       <hr style="width:10%">
+
+      <br>
+      
+      <p>
+      &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D191d"><em>Laches</em> 191d</a>
+      
+      <br><br>
+      
+       I wanted to have your view not only of brave men-at-arms, but also of courage in 
+       cavalry and in the entire warrior class; and of the courageous not only in war but in 
+       the perils of the sea, and all who in disease and poverty, or again in public affairs, 
+       are courageous; and further, all who are not merely courageous against pain or fear, 
+       but doughty fighters against desires and pleasures, 
+       whether standing their ground or 
+       turning back upon the foe—for I take it, Laches, there are courageous people in all 
+       these kinds.
+      
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+        To the question what is courage, Laches says that
+       "anyone who is willing to stay at his post and face the enemy, and 
+       does not run away, you may be sure, is courageous" 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLach.%3Asection%3D190e">190e</a>).
+       Socrates explains to him that he is asking what courage is in general. This is the point Socrates
+       makes to Euthyphro when he says that he is asking about the "one form."
+       </p>
+       <hr style="width:10%">
+      
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DHipp.+Maj.%3Asection%3D287c"><em>Hippias Major</em> 287c</a>
+
+        <br><br>
+
+         <label for="soc_readings_2-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-8" class="margin-toggle" />
+        <span class="marginnote">
+          Hippias is a Sophist.
+          
+          <br><br>
+          
+          "Is justice something, Protagoras, or not a thing at all? I think it is"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Asection%3D330c"><em>Protagoras</em> 330c</a>).
+          
+          <br><br>
+          
+          &nbsp;&nbsp;"Suppose he questioned us further. 
+          'Do you also say there is a thing called piety?' We would say we do, right? <br>
+          &nbsp;&nbsp;Right. <br>
+          &nbsp;&nbsp;'Do you say this too is a thing?' We would say we do, would we not?<br>
+           &nbsp;&nbsp;Yes, Socrates"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Asection%3D330d"><em>Protagoras</em> 330d</a>).
+          
+          
+          <br><br>
+          &nbsp;&nbsp;"There is, I take it, something you call body and something you call soul? <br>
+          &nbsp;&nbsp;Yes, of course"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D463e"><em>Gorgias</em> 463e</a>).
+          
+          
+          <br><br>
+          
+          &nbsp;&nbsp;"Callicles, there is something, I suppose, that you call knowledge?<br>
+          &nbsp;&nbsp; Yes, Socrates"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D495c"><em>Gorgias</em> 495c)</a>.
+        </span>
+        
+        &nbsp;&nbsp;[H]e would say, 'Stranger from Elis, is it not by justice that the just are
+        just?' So answer, Hippias, as though he were asking the question.<br>
+        &nbsp;&nbsp;I shall answer that it is by justice.<br>
+        &nbsp;&nbsp;'And this is something, justice (ἔστι τι τοῦτο, ἡ δικαιοσύνη)?'<br>
+        &nbsp;&nbsp;Certainly.<br>
+        &nbsp;&nbsp;'Then, too, by wisdom the wise are wise and by the good all things are good, are
+        they not?'<br>
+        &nbsp;&nbsp;Of course.<br>
+        &nbsp;&nbsp;'And justice, wisdom, and so forth are something; for the just, wise, and so
+        forth would not be such by them, if they were not something.'<br>
+        &nbsp;&nbsp;To be sure, they are something.<br>
+        &nbsp;&nbsp;'Then are not all beautiful things beautiful by the beautiful?'<br>
+        &nbsp;&nbsp;Yes, by the beautiful.<br>
+        &nbsp;&nbsp;By the beautiful, which is something?'<br>
+        &nbsp;&nbsp;Yes, for what alternative is there?<br>
+        &nbsp;&nbsp;'Tell me, then, stranger,' he will say, 'what is this, the beautiful 
+        (τί ἐστι τοῦτο τὸ καλόν)?'.
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       This again is the idea we saw in the <em>Euthyphro</em> 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DEuthyph.%3Asection%3D5c">5c</a>).
+       Plato, in the <em>Phaedo</em>, seems to understand the idea in terms of
+       what has come to be known as his Theory of Forms.
+       </p>
+       <hr style="width:10%">
+
+      <br>
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DMeno%3Asection%3D71e"><em>Meno</em> 71e</a>
+
+        <br><br>
+
+        <label for="soc_readings_2-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-9" class="margin-toggle" />
+        <span class="marginnote">
+            </span>
+        &nbsp;&nbsp;Why, there is no difficulty, Socrates, in telling [you what virtue is]. First
+        of all, if you take the virtue of a man, it is easily stated that a man's virtue
+        is this--that he be competent to manage the affairs of his city, and to manage
+        them so as to benefit his friends and harm his enemies, and to take care to
+        avoid suffering harm himself. Or take a woman's virtue: there is no difficulty
+        in describing it as the duty of ordering the house well, looking after the
+        property indoors, and obeying her husband. And the child has another virtue--one
+        for the female, and one for the male; and there is another for elderly men--one,
+        if you like, for freemen, and yet another for slaves. And there are very many
+        other virtues besides, so that one cannot be at a loss to explain what virtue
+        is; for it is according to each activity and age that every one of us, in
+        whatever we do, has his virtue; and the same, I take it, Socrates, will hold
+        also of vice.<br>
+        &nbsp;&nbsp;I seem to be in a most lucky way, Meno; for in seeking one virtue I have
+        discovered a whole swarm of virtues there in your keeping. Now, Meno, to follow
+        this figure of a swarm, suppose I should ask you what is the real nature
+        (οὐσίας) of the bee, and you replied that there are many different kinds of
+        bees, and I rejoined: Do you say it is by being bees that they are of many and
+        various kinds and differ from each other, or does their difference lie not in
+        that, but in something else--for example, in their beauty or size or some other
+        quality? Tell me, what would be your answer to this question?<br>
+        &nbsp;&nbsp;Why, this--that they do not differ, as bees, the one from the other.<br>
+        &nbsp;&nbsp;And if I went on to say: Well now, there is this that I want you to tell me,
+        Meno: what do you say this is by which they do not differ, but are all alike?
+        You could find me an answer, I presume?<br>
+        &nbsp;&nbsp;I could. <br>
+        &nbsp;&nbsp;And likewise also with the virtues, however many and various they may be, they
+        all have one common character whereby they are virtues, and on which one would
+        of course be wise to keep an eye when one is giving a definitive answer to the
+        question of what virtue really is. You take my meaning, do you not?<br>
+        &nbsp;&nbsp;My impression is that I do; but still I do not yet grasp the meaning of the
+        question as I could wish.<br>
+        &nbsp;&nbsp;Is it only in the case of virtue, do you think, Meno, that one can say there is
+        one kind belonging to a man, another to a woman, and so on with the rest, or is
+        it just the same, too, in the case of health and size and strength? Do you
+        consider that there is one health for a man, and another for a woman? Or,
+        wherever we find health, is it of the same character universally, in a man or in
+        anyone else?<br>
+        &nbsp;&nbsp;I think that health is the same, both in man and in woman.<br>
+        &nbsp;&nbsp;Then is it not so with size and strength also? If a woman is strong,
+        she will be strong by reason of the same form and the same strength; by 'the same'
+        I mean that strength does not differ as strength, whether it be in a man or in a woman.
+        Or do you think there is any difference?<br>
+        &nbsp;&nbsp;I do not. <br>
+        &nbsp;&nbsp;And will virtue, as virtue, differ at all whether it be in a child or
+        in an elderly person, in a woman or in a man?<br>
+        &nbsp;&nbsp;I feel somehow, Socrates, that here we cease to be on the same ground as in
+        those other cases.<br>
+        <!--
+      &nbsp;&nbsp;Why? Were you not saying that a man's virtue is to manage a state well, and a woman's a house?<br>
+      &nbsp;&nbsp;I was.<br>
+      &nbsp;&nbsp;And is it possible to manage a state well, or a house, or anything at
+      all, if you do not manage it temperately and justly? <br>
+      &nbsp;&nbsp;Surely not.<br>
+      &nbsp;&nbsp;Then whoever manages temperately and justly will manage with temperance and justice?<br>
+      &nbsp;&nbsp;That must be.<br>
+      &nbsp;&nbsp;Then both the woman and the man require the same qualities of justice and temperance,
+      if they are to be good.<br>
+      &nbsp;&nbsp;Evidently.<br>
+       &nbsp;&nbsp;And what of a child or an old man? Can they ever hope to be good if they are intemperate and unjust?<br>
+       &nbsp;&nbsp;Surely not.<br>
+      &nbsp;&nbsp;Only if they are temperate and just?<br>
+       &nbsp;&nbsp;Yes. <br>
+       &nbsp;&nbsp;So all mankind are good in the same way; for they
+       become good when they acquire the same qualities.<br>
+       &nbsp;&nbsp;So it seems.<br>
+       &nbsp;&nbsp;And I presume, if they had not the same virtue, they would not be good in the same way.<br>
+       &nbsp;&nbsp;No, indeed."
+       -->
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       Meno has trouble understanding what Socrates is asking for when he asks for a definition.
+    
+       </p>
+       <hr style="width:10%">
+
+      <br>
+
+      <!--
+
+       <p>
+       &bull;  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D336d"><em>Republic</em> I.336d</a>
+
+       <br> <br>
+        "[D]o you yourself answer, Socrates, and tell us what you say the just is.
+       And don't you be telling me that it is that which ought to be, or the beneficial
+       or the profitable or the gainful or the advantageous, but express clearly
+       and precisely whatever you say. For I won't take from you any such drivel as that."
+        </p>
+
+        <br>
+
+        -->
+
+      <p>
+        &bull; <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D354a"><em>Republic</em> I.354a</a>
+
+        <br><br>
+
+        <label for="soc_readings_2-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="soc_readings_2-10" class="margin-toggle" />
+        <span class="marginnote">
+            
+        </span>
+        I have not dined well, however--by my own fault, not yours, Thrasymachus.
+        But just as gluttons snatch at every dish that is handed along and taste it
+        before they have properly enjoyed the preceding, so I, before finding the
+        first object of our inquiry--what justice is--let go of that and set out to
+        consider something about it, namely whether it is vice and ignorance or
+        wisdom and virtue; and again, when later the view was sprung upon us that
+        injustice is more profitable than justice I could not refrain from turning
+        to that from the other topic. So that for me the present outcome of the
+        discussion is that I know nothing. For if I don't know what the just is, I
+        shall hardly know whether it is a virtue or not, and whether its possessor
+        is or is not happy.
+      </p>
+      
+       <hr style="width:10%">
+       <h3>Notes on the Text</h3>
+       
+       <p>
+       The <em>Republic</em> is one of Plato's greatest dialogues. Unlike the 
+       <em>Euthyphro</em> and  early dialogues generally, it does not end without
+       an answer to the question under consideration.
+       In Books II-X, Socrates argues that
+       justice is a virtue and that the just are happier than the unjust.
+       </p>
+       
+
+      <br><br><br>
+
+      <p class="hr">
+        <br>
+        <a href="soc_readings.html#selected_passages"><img class="right" src="goback.gif" alt="go back"></a>
+        <a href="soc_readings.html#selected_passages"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes take their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      
+      <br>
+
+      <p class="hr"></p>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../lastLine.js"></script>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

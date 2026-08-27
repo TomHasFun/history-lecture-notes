@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Ethics | The Good Life</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <h1>The End of Our Actions</h1>
+    <p class="subtitle">The Good Life and Happiness</p>
+
+    <section>
+
+      <p>
+        <label for="101-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-1" class="margin-toggle">
+        <span class="marginnote">
+          The Aristotelian corpus contains two works on ethics: the <em>Nicomachean
+          Ethics</em> and <em>Eudemian Ethics</em>. The titles seem to refer to
+          Aristotle's friend (Eudemus of Rhodes) and son (Nicomachus). The
+          relationship between the works
+          is uncertain. Books IV, V, and VI of the <em>Eudemian Ethics</em>
+          are identical to Books V, VI, and VII of the <em>Nicomachean Ethics</em>. 
+          It is traditionally thought that Aristotle wrote the
+          <em>Eudemian Ethics</em> first.
+
+          <br><br><br>
+
+          An Outline of the <em>Nicomachean Ethics</em>:<br><br>
+
+          <em>NE</em> I.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1095a">1095a</a>-I.1096a. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The best good    <br>
+          <em>NE</em> I.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1097b%3Abekker%20line%3D20">1097b</a>-I.1098a. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The argument from function    <br>
+          <em>NE</em> I.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1102a%3Abekker+line%3D1">1102a</a>-II.1109b. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Virtue and the soul    <br>
+          <em>NE</em> III.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3Dpos%3D33%3Abekker%20line%3D30">1109b</a>-1115a. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Necessary conditions for virtue      <br>
+          <em>NE</em> III.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1115a%3Abekker%20line%3D1">1115a</a>-IV.1128b. &nbsp;&nbsp; Virtues of character    <br>
+          <em>NE</em> V.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1129a%3Abekker+line%3D3">1129a</a>-1138b. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Justice      <br>
+          <em>NE</em> VI.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abook%3D6%3Achapter%3D1%3Asection%3D1">1138b</a>-1145a. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Virtues of thought      <br>
+          <em>NE</em> VII.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abook%3D7%3Achapter%3D1%3Asection%3D1">1145a</a>-1154b. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Continence, pleasure    <br>
+          <em>NE</em> VIII.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abook%3D8%3Achapter%3D1%3Asection%3D1">1155a</a>-IX.1172a. &nbsp;Friendship    <br>
+          <em>NE</em> X.<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abook%3D10%3Achapter%3D1%3Asection%3D1">1172a</a>-1181b. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pleasure, happiness, legislation
+       
+         <br><br><br>
+       
+          "[The science of politics] ... ordains which  sciences are to exist in
+          states, and what branches of knowledge the different classes of the citizens
+          are to learn, and up to what point they are to learn them.... 
+          As the rest of the
+          sciences are employed by this one, and as it  lays down laws for
+          what people shall do and  refrain from doing, the end of
+          this science must include the ends of all the others and so will be the human
+          good"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1094a%3Abekker%20line%3D20"><em>Nicomachean Ethics</em> I.1.1094a</a>).
+   
+
+          "As far as the name [of the human good at which politics aims] goes, we may
+          almost say that the great majority of mankind are agreed about this;
+          for both the multitude and persons of refinement speak of it as
+          happiness, and conceive of living well and
+          doing well  as the same thing as being happy. But what
+          constitutes happiness is a matter of dispute; and the popular account
+          of it is not the same as that given by the philosophers"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1095a%3Abekker+line%3D1"><em>Nicomachean Ethics</em> I.2.1095a</a>).
+
+          <br><br>
+
+          "To say that the best good is happiness will probably appear a truism; we still
+          require a more explicit account of what this good is and thus what constitutes
+          happiness. Perhaps we may arrive at this account by first ascertaining the function
+          (ἔργον) of man"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1097b%3Abekker%20line%3D20"><em>Nicomachean Ethics</em> I.6.1097b</a>).
+    
+
+          "Life seems common even to plants, but we are seeking what is special to man.
+          So let us exclude the life of nutrition and growth. Next there would be a life
+          of perception, but this also seems common to the horse, the ox, and every
+          animal. The remaining possibility is a life of action of the [part of the
+          soul] having reason  (πρακτική τις τοῦ λόγον ἔχοντος)"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1097b%3Abekker%20line%3D20"><em>Nicomachean Ethics</em> I.6.1097b</a>).
+       
+       
+        </span>
+        The subject of Aristotle's inquiry in his <em>Nicomachean Ethics</em> is 
+        what we are trying to do when we act. He thinks we have an end distinct from
+        our immediate goals. He calls this end the "best good." 
+      </p>
+      
+      <p>
+      Some reflection on our lives may help make his idea a little clearer.
+      </p>
+      
+      <p>
+      Every day we do many things. If we list them and ask ourselves why we do them, we might say
+      that we do some 
+      for the sake of others and that we do others just because we like doing them. In addition to these answers,
+      Aristotle thinks that we can say that we do them because we are trying
+      to live a life of a certain sort.
+      </p>
+      
+      <p>
+      To the question of what life we are trying to live, we can give different answers. We might, for example, say that 
+      we are trying to fill our life with pleasure. Aristotle, though, at this point in the <em>Nicomachean Ethics</em>,
+       is not interested in these answers. 
+      He is only trying to establish that we have some end in living the way we do, and he describes this end
+      abstractly by saying that there is a "best good" we are trying to achieve in living our lives.
+      </p>
+      
+      <p>
+      Aristotle's interest in this best good is practical.
+      He thinks that this best good is the same for each of us insofar as each of us a human being. He
+      thinks that if we knew what this best good is, then we might do different things because we might
+      believe that doing these things would better help us achieve this best good.
+      </p>
+
+      <p>
+        "Suppose that the things achievable by action have some end that we wish for
+        because of itself and because of which we wish for the other things, and that we not choose
+        everyting because of something else--for if we do, it will go on without limit, so 
+        that desire will prove to be empty and futile. Clearly this end will be the good, that is
+        to say the best good (τἀγαθὸν καὶ τὸ ἄριστον).
+        
+        Then does knowledge of this good carry great weight for our way of life, and would it make
+        us better able, like archers who have a target to aim at, to hit the right mark? If so,
+        we should try to grasp, in outline at any rate, what the good is"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1094a"><em>Nicomachean Ethics</em> I.2.1094a</a>).
+      </p>
+      
+     
+	   
+	  
+      
+      <h2>How Aristotle Proceeds</h2>
+
+      <p>
+        Aristotle says that "the contemplative" life is the one he will "examine"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1096a"><em>Nicomachean Ethics</em> I.5.1096a</a>).
+       </p>
+	   
+	   <p>
+	   What he means in saying this is not completely clear. 
+	   </p>
+	   
+	   <p>
+	   Given, though, 
+        that he is working with  Plato in the background, it seems that
+        Aristotle's intention  is to examine the human lives that achieve 
+        the best
+        good to determine whether the life of contemplation is among them.
+		</p>
+		
+		<p>
+		Aristotle accomplishes this by thinking about what it is for a human life to have or achieve the best good.
+		</p>
+		
+		<p>
+		 
+
+      <h2>The Human Function</h2>
+
+      <p>
+        
+		
+        Aristotle's first step in this thinking is to identify the best good with "happiness" (εὐδαιμονία). 
+        </p>
+        
+        <p>
+        It is
+        generally agreed, Aristotle thinks, that the best good is happiness.   There are various goods 
+        someone can make part of his life.
+        He can, for example, arrange things in his life so that he makes lots of money, 
+        but Aristotle thinks that most people believe that  happiness
+        is the good  it benefits them most to achieve.
+      </p>
+
+      <p>
+        This  agreement  Aristotle cites
+         does not take us very far forward in the inquiry. It takes us to the conclusion that
+         </p>
+         
+         <p class="subcontent">
+         &bull; a human life that has the best good is a life in which the human being living it is happy
+         </p>
+         
+         <p>
+        As himself Aristotle notes, this is as far as the general agreement takes us because there is no such agreement  
+        about what happiness is and hence how a human being is living when he is "happy" (εὐδαίμων).
+        </p>
+        
+        <p>
+        <label for="101-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-2" class="margin-toggle">
+        <span class="marginnote">
+          &nbsp;&nbsp;"The soul, has it a function (ἔργον) which you couldn't accomplish with anything else in the world,
+        as for example, to manage things, rule, deliberation, and the like, is there anything else than soul
+        to which you could rightly assign these and say that they were its peculiar work?<br>
+        &nbsp;&nbsp;Nothing else, Socrates"
+             (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D350d"><em>Republic</em> I.350d</a>).
+      
+
+            </span>
+        To  move the inquiry over this impasse, Aristotle turns to the 
+         idea we saw in the <em>Republic</em>: that we can understand what happiness is
+        if know what the   "function"  of  a human being is.
+         Aristotle argues that this function is
+        </p>
+        
+        <p class="subcontent">
+        &bull; "action of the part of the soul
+        having reason"
+      </p>
+
+      <p>
+     He thinks that this is the function because if we ask what life an adult human being 
+     lives, our answer will be open to counterexample unless we say that this life consists in "action 
+     of the part of the soul having reason." 
+      </p>
+	  
+	  <p>
+	  Whether Aristotle is right depends on what "action 
+     of the part of the soul having reason" is. We will need to think about this, 
+     but we put this off for the moment so we can get a more complete look at Aristotle's argument.
+	  </p>
+      
+      <h2>The Argument from Function</h2>
+      
+      <p>
+      The human function defines the possible lives  a human being can live. 
+	  These lives (including the lives that have the best good) 
+	  are each  some life  or other of "action of the part of the soul having reason." 
+      </p>
+      
+      <p>
+      
+      If Aristotle is right that there is a human function and that it is what he thinks it is, then  
+      he has made progress in his investigation of the human lives that have the best good.
+      He now knows that 
+      </p>
+      
+      <p class="subcontent">
+      &bull; a human life that has the best good is a 
+       life of "action of the part of the soul having reason"
+      </p>
+      
+      <p>
+     Since functions can be performed well or badly, Aristotle can argues that 
+     </p>
+     
+     <p class="subcontent">
+     &bull;  a human life that has the best good is a life of performing
+      the human function  well 
+     
+       
+		</p>
+		
+		<p>
+		  <label for="101-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-3" class="margin-toggle">
+        <span class="marginnote">
+      
+          "Do the carpenter and the leather worker have their functions and actions, but has a human
+          being no function? Is he by nature idle, without any function? Or, just as eye, hand, foot, 
+          and, in general, every [bodily] part has it function, may we likewise ascribe to a human being
+          some function apart from all of these" (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1097b%3Abekker%20line%3D20"><em>Nicomachean Ethics</em> I.7.1097b</a>)?
+    
+          <br><br>
+          
+          The Greek word ἔργον translated
+          as "function" here also means "work." So the carpenter has a work he has been trained to
+          do, and this work explains the actions he takes in certain circumstances.
+          
+          <br><br>
+          We might think, similarly, that nature gives the eye a work that explains the changes
+          it undergoes in certain circumstances and that a good eye (like a good carpenter) is
+          an eye that does this work well.
+          
+          <br><br>
+          This way of thinking, though, is not forced on us, and we might think it is a mistake
+          to anthropomorphize nature and the eye in this way.
+    
+     </span>
+       In his argument to establish this conclusion, Aristotle does not set out his premises explicitly.
+       This makes interpretation uncertain, but a natural way to get to his conclusion is to rely on the following two premises:
+      </p>
+
+      <p class="subcontent">
+        &bull; a human life that has the best good is a life of a good human being<br>
+        &bull; a good human being is a human being who performs the human function well 
+      </p>
+      
+      <p>
+      Neither of these premises is obviously true. In fact, both are probably false. Consider the second premise.
+      </p>
+      
+
+      <p>
+        For artifacts, it is plausible to think that a good <em>x</em> is one that functions well. 
+        A good knife is one that cuts well and has the other properties we want
+        in a knife, but it is less clear that we think this way about human beings.
+        </p>
+        
+        <p>
+        We might question the first premise too. All that seems true is what Aristotle has said is 
+        generally agreed: that a human life that has 
+        the best good is a life is a life in which the human being living it is happy.
+        </p>
+        
+        <p>
+        It is possible to think more about this, but our interest is historical.
+      We need to know  
+      </p>
+
+      <p class="subcontent">
+        &bull;   what "action of the part of the soul having reason" is <br>
+         &bull;  what it is for a human being to perform  this "action" well 
+      </p>
+      
+      <p>
+       We need to have Aristotle's answers to these questions in order to understand  why he concludes
+       what he does about whether the human lives that achieve the best good  include the life of contemplation. 
+      </p>
+
+
+
+      <h2>Function and Virtue</h2>
+
+      <p>
+       <label for="101-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-4" class="margin-toggle">
+        <span class="marginnote">
+
+
+          "If we declare that the function of man is a certain life, and that
+          this is an activity (ἐνέργειαν) and action of the soul with reason, and that the good of man is to do this well and
+          beautifully, and that if a function is completed well when it is completed  in
+          accordance with its proper virtue, then it follows that the
+          good of man is the activity of his soul in conformity with virtue, or if there
+          are several virtues, then in conformity with the best and most complete (τελειοτάτην). 
+          Moreover, to be happy takes a complete
+          lifetime; for one swallow does not make spring, nor does one fine day; and
+          similarly one day or a brief period does not make a man blessed and happy"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1098a%3Abekker+line%3D1"><em>Nicomachean Ethics</em> I.6.1098a</a>).
+
+          <br><br>
+          
+           The noun ἐνέργεια is formed from ἐν ("in") and ἔργον ("function" or "work"). A
+        standard translation is 'activity.'
+        
+        <br><br>
+        
+         τελειοτάτην is a superlative form of the adjective 
+        <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dte%2Fleios">τέλειος</a>.
+        The first  meaning of τέλειος in 
+        the intermediate Liddell-Scott Greek dictionary  is "having reached its end, finished, complete." 
+        
+        <br><br>
+       
+        
+        The translator
+        in the Perseus Digital Library translates τελειοτάτην in the above passage in Aristotle as "most perfect."
+        </span>
+        
+        Things perform their
+        function well only if they have their proper virtue or virtues. Good knives
+        have the virtue of being sharp, balanced, and so on. Without these properties, knives do not cut well.
+        </p>
+        
+        <p>
+        So, since he has argued that the human life achieving the best good is a life of performing "action of 
+        the part of the soul having reason" well, Aristotle
+        concludes that "the good of man" is
+      </p>
+
+      <p class="subcontent">
+        &bull; "the activity of the soul in conformity with virtue, <br> or if there are several 
+        virtues, in conformity with the best and most complete."
+      </p>
+
+      <p>
+        The "activity of the soul" is "action of the part of the soul having
+        reason." When someone has the virtue or virtues proper to this "activity and action," 
+		he 
+        achieves the best good  if his action is not impeded. 
+        </p>
+        
+       
+        
+        <p>
+        To understand how Aristotle thinks this achievement occurs, 
+        we need to know how he understands 
+      </p>
+
+      <p class="subcontent">
+        &bull; "the part of the soul having reason"       
+      </p>
+      
+      <p>
+       and what he thinks 
+      </p>
+      
+       <p class="subcontent">
+        &bull; the virtues proper to this part of the soul are
+       
+      </p>
+      
+      <p>
+       We can get the answer to this first question by considering how Aristotle thinks about the parts of the soul.
+      </p>
+      
+      
+      <p>
+      It also helps to remember how the question of the parts of the soul arises in the <em>Republic</em>. In Book I,
+      Socrates gets Thrasymachus to agree that justice is the virtue of the soul. In Book II, Socrates considers
+      what justice is in a city and in a human being.  He argues that justice in a city
+      is each of the parts of the city doing is own job, and because he thinks it follows that the soul has parts,
+      he identifies these parts and the jobs they do in the soul.
+      </p>
+      
+      <p>
+       Aristotle is not following this line of thought in the <em>Nicomachean Ethics</em>. 
+       </p>
+       
+       <p>
+       He begins with the parts
+       of the soul and then goes on to identify their virtues.
+      </p>
+      
+
+      <h2>The Parts of the Soul</h2>
+
+      <p>
+          <label for="101-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-5" class="margin-toggle">
+        <span class="marginnote">
+        
+        "We have discussed this sufficiently in our popular discourses (ἐξωτερικοῖς λόγοις),
+         and we should use this discussion. We have said that one part
+         is without reason (ἄλογον) and that one has reason (λόγον ἔχον)"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1102a%3Abekker%20line%3D20"><em>Nicomachean Ethics</em> I.13.1102a</a>).
+        
+        <br><br>
+        
+          The human soul = <br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. part having reason<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.a. part with reason<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.a.1. part with reason about what cannot be otherwise<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.a.2. part with reason about what can be otherwise<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.b. part with reason as its controller<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1.b.1. spirit)<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1.b.2. appetite)<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. part not having reason
+        
+        <br><br>
+        Aristotle gives roughly the argument Socrates gives in the <em>Republic</em>.
+        <br><br>
+        "Another nature in the soul would also seem to be without reason though in a way to share 
+        in it.
+        For in the continent and the incontinent we praise their reason, i.e., the part 
+         that has reason, because it exhorts them correctly and towards what is best; but 
+        they evidently also have in them another part that is by nature something besides reason, 
+        conflicting and struggling with reason"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1102b%3Abekker%20line%3D1"><em>Nicomachean Ethics</em> I.13.1102b</a>).
+        
+         
+        </span>
+          
+        For what the parts of the soul are, Aristotle accepts a version of the Tripartite Theory from the <em>Republic</em>. 
+        He says 
+         that "the part of the soul having reason" consists in two parts:
+      </p>
+     
+      <p class="subcontent">
+        &bull; a part with reason    <br>
+        &bull; a part with reason  as its controller
+      </p>
+
+      <p>
+        Further, as we will see in the next lecture,  he thinks the 
+        "part with    reason" itself consists in two parts:
+         
+      </p>
+
+      <p class="subcontent">
+        &bull; a part that reasons about what cannot be otherwise    <br>
+        &bull; a part that reasons about what can be otherwise
+      </p>
+      
+      <p>
+      Aristotle, however, 
+      at this point in the   <em>Nicomachean Ethics</em>, does not introduce these two 
+      parts of "the part of the soul having reason" because he is trying to prevent details from obscuring the argument.
+      </p>
+
+      <p>
+         Further, although he seems to accept that the part with reason as its controller
+         divides into spirit and appetite as Plato makes Socrates argue 
+        in the <em>Republic</em>, Aristotle does not make this division in the <em>Nicomachean Ethics</em>. 
+        </p>
+        
+       <p>
+       The reason, it seems, is that here too Aristotle is trying to prevent details from obscuring the argument.
+       </p>
+      
+      
+      
+     
+
+      <h2>Virtues of Thought and Character</h2>
+      
+      <p>
+      Aristotle needs to identify the virtues of the part of the soul with reason and the part with reason as its controller.
+      </p>
+
+      <p>
+        First, though, he divides the virtues into two kinds: virtues of "thought"
+        and virtues of "character."
+      </p>
+
+      <p>
+        "The part that has reason
+        will have two parts, one that has authority in itself, and one that listens as
+        to a father. The distinction between virtues also reflects this difference. We
+        say that some are virtues of thought (διανοητικὰς) and others are virtues of
+        character (ἠθικάς)"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1103a%3Abekker+line%3D1"><em>Nicomachean Ethics</em> I.13.1103a</a>).
+    
+            <label for="101-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-6" class="margin-toggle">
+        <span class="marginnote">
+         The adjective ἠθικάς is a genitive form of ἠθικἠ. 
+         <br><br>
+         ἠθικἠ transliterates 
+       as "ēthikē" and is the root the  word 'ethical.'
+       </span>
+       </p>
+      
+    
+	    
+	    <p>
+	    If we recall the following passage from the <em>Republic</em>, we can begin to see what Aristotle has in mind.
+	    </p>
+       
+       <p>
+        &nbsp;&nbsp;"Then, wouldn't these two parts also do the finest job of guarding the whole soul
+        and the body against external enemies--reason by planning, spirit by fighting,
+        following its leader, and carrying out the leader's decision through its
+        courage?<br>
+        &nbsp;&nbsp;Yes, Socrates, that is true.<br>
+        &nbsp;&nbsp;And it is because of the spirited part, I suppose, that we call a single individual
+        courageous, namely,
+        when it preserves through pains and pleasures the declarations of reason about what is to be feared
+        and what isn't.<br>
+        &nbsp;&nbsp;That is right.<br>
+        &nbsp;&nbsp;And we'll call him wise because of that small part of himself that rules in him and makes those declarations
+        and has within it the knowledge of what is advantageous for each part and for the whole soul, which is the
+        community of all three parts.<br>
+        &nbsp;&nbsp;Absolutely, Socrates"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D4%3Asection%3D442b"><em>Republic</em> IV.442b</a>). 
+        </p>
+       
+       <p>
+       Socrates argues that someone is 
+       courageous just in case two things are true. In situations
+       that can inspire fear because we are likely to experience pain, reason has correct desires because know it
+       knows what is beneficial. Spirit
+       sides with reason against the desires in appetite to seek pleasure and avoid pain.
+       </p>
+       
+       <p>
+       Aristotle, though, unlike Socrates in the <em>Republic</em>, has a made a point to 
+       divide "the part of the soul having reason" into two parts. So we can expect Aristotle
+       to make use of this division in his analysis.
+       </p>
+       
+	    <label for="101-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-7" class="margin-toggle">
+        <span class="marginnote">
+			</span>
+         
+      
+
+      <h2>One Virtue is the Best</h2>
+
+      
+      
+      <p>
+         Aristotle thinks he has shown that
+       </p>
+       
+       <p class="subcontent">
+       &bull; the human life achieving the best good is a life of 
+       activity of the soul in conformity <br> with virtue, or if there are several virtues, 
+        in conformity with the best and most complete
+       </p>
+	   
+	    <p>
+        Aristotle  assumes that there are virtues of character and virtues of thought. 
+        So in the conditional in what Aristotle thinks
+        he has shown, the antecedent  
+         "there are several virtues" is true. 
+        </p>
+		  
+       <p>      
+         Hence, for Aristotle, it follows that 
+       </p>
+       
+       <p class="subcontent">
+       &bull; the human life achieving the best good is a life of 
+       activity of the soul in conformity <br> with  the best and most complete virtue
+       </p>
+       
+       <p>
+       The issue for us at this point, then, is
+         to identify the virtue Aristotle thinks is "the best and most complete."
+         
+         </p>
+       
+      
+      
+          
+       
+       <p>
+       In Book X of <em>Nicomachean Ethics</em>, there is a hint about what Aristotle thinks this virtue is.
+	   He refers
+        to what he calls the "best virtue" and says that the "activity in accordance
+        with" this  virtue is "complete happiness."
+      </p>
+
+      <p>
+        <label for="101-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-8" class="margin-toggle">
+        <span class="marginnote">
+      
+        
+        </span>
+        "If happiness is activity in accordance with virtue, then it is
+        reasonable that it should be activity in accordance with the best virtue; and this is the
+        virtue of the best part of us. Whether the best part of us is intellect, or whatever
+          else seems in accordance with nature to rule and lead us  and to think what is noble and
+      
+       divine, this itself being divine or as being the divinest part of us, the
+          activity of it in accordance with its fitting
+        virtue will be complete happiness;
+        and that is an activity of contemplation (θεωρητική), as we have said" 
+        <label for="101-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-9" class="margin-toggle">
+        <span class="marginnote">
+          
+		  
+      
+        
+         The "as we have said" here is puzzling. 
+        
+         The <em>Nicomachean
+        Ethics</em>, as we now have it, contains no such previous statement.
+        
+        <br><br>
+        
+        It is also puzzling why Aristotle's remarks are not in parallel with his earlier
+        remark that "the good of man is the activity of his soul in conformity with virtue, 
+        or if there are several virtues, then in conformity with the best and most complete"
+         (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1098a%3Abekker+line%3D1"><em>Nicomachean Ethics</em> I.6.1098a</a>).
+
+        <br><br>
+        
+        We can rewrite the passage so that it does not have these problems:
+        
+        <br><br>
+        
+        "If happiness is activity in accordance with virtue, then it is reasonable 
+        it should be activity in accordance with the best [and most complete] virtue; 
+        and this is the virtue of the best part of us. 
+        Whether the best part of us is intellect, or whatever else seems in accordance with nature to rule and lead us and 
+        to think what is noble and divine, this itself being divine or as being the divinest part of us, 
+        the activity of it in accordance with its fitting virtue [= the one that is best and most complete] 
+        will be complete happiness; and that is an activity of contemplation."
+        
+        <br><br>
+        
+        "seems in accordance with nature to rule and lead us and to think what is noble and divine 
+        (κατὰ φύσιν δοκεῖ ἄρχειν καὶ ἡγεῖσθαι καὶ ἔννοιαν ἔχειν περὶ καλῶν καὶ θείων)"
+        
+        <br><br>
+            
+          "The business (ἔργον) of that
+          which is most divine is to think and to be sensible"
+          (Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-parts_animals/1937/pb_LCL323.367.xml"><em>Parts of Animals</em> IV.686a</a>).
+        
+        
+       
+        </span>
+         
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker%20page%3D1177a%3Abekker%20line%3D1"><em>Nicomachean Ethics</em> X.7.1177a</a>).
+      </p>
+
+      
+       
+       
+
+      <p>
+       
+        Aristotle does not explicitly say what this "best virtue" is.  This makes our identification
+         uncertain, but it seems likely that he thinks that
+        this "best virtue" is the virtue of thought he calls "wisdom" (σοφία). 
+      </p>
+
+     
+
+      <h2>The Search for More Answers</h2>
+
+      <p>
+       If Aristotle does think that the "best virtue" is "wisdom," this itself does not tell us very clearly what  
+        goes on in the 
+         life of "activity" or "action of the part of the soul having reason" in 
+         accordance with this virtue. 
+      </p>
+      
+       <p>
+         The "best part of us" is "the part of the soul having reason." 
+		 This is the part that
+		 "in accordance with nature," "rule[s] and lead[s] us and ... think[s] what is noble and divine." 
+		 When we perform these two activities well (the activities of ruling and thinking), Aristotle thinks
+		 that our life is one of "complete happiness."
+		 </p>
+		 
+		 <p>
+		 To know why Aristotle thinks this is true, we need to understand
+		 </p>
+
+     
+	  
+	  
+	  <p class="subcontent">
+	  &bull; why Aristotle thinks wisdom is the best virtue<br>
+        &bull; what Aristotle thinks is true of a human being when he is wise
+      </p>
+
+      <p>
+        In addition, we need to know 
+        </p>
+        
+        <p class="subcontent">
+        &bull; what virtue he thinks is the second best virtue<br>
+        &bull; what he thinks is true of someone who has this second best virtue<br>
+        &bull; why he thinks this virtue brings "incomplete" happiness
+        
+      </p>
+    
+      <p>
+        I try to state and explain Aristotle's  answers to these questions in the next two lectures.
+        </p>
+        
+        <p>
+       First, though, to solidify our understanding of what he is talking about and what he thinks he has shown, 
+       it is worth thinking a little about what seems right and not right 
+       in Aristotle's discussion so far.
+      </p>
+      
+      <p>
+      He thinks it reasonable to understand ourselves as trying to achieve something by living the 
+      way we do. If we ask what this is, he thinks we can give the general answer that we 
+      are trying to live a life in which we are happy.
+      
+      He thinks that we can get some insight into what this life is 
+      if we think about the kind of beings we are. 
+      
+      He thinks that because human is the kind we are, we act in distinctively human way in the circumstances we face.
+      </p>
+      
+      <p>
+      This is plausible enough.
+      </p>
+      
+      <p>
+       He thinks too that
+      we can understand our actions in these circumstances as instances of "action of the part of the soul having reason,"
+      that we can do this well or badly, and that
+      doing it well is what contributes to our happiness.
+     </p>
+     
+     <p>
+     This is much less plausible.
+     </p>
+     
+     <p>
+     We can see what Aristotle is doing. He   is trying to select from the set of human behaviors those
+     that contribute to our happiness, but we may wonder whether this is the right way to accomplish this.
+     </p>
+     
+     <p>
+     The next lectures may confirm this impression as we see the human behaviors Aristotle selects.
+     </p>
+      
+  
+      <br> <br> 
+
+      <hr style="width:10%">
+      <p class="small">Perseus Digital Library:
+
+        <br><br>
+
+        Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DEuthyd.%3Asection%3D271a"><em>Euthydemus</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D327a"><em>Republic</em></a>
+
+        <br>
+
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0054"><em>Nicomachean Ethics</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0050"><em>Eudemian Ethics</em></a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>:
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)ne/rgeia">ἐνέργεια</a>, energeia, noun, "activity"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)%2Frgon">ἔργον</a>, ergon, noun, "work"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Deu%29daimoni%2Fa">εὐδαιμονία</a>, eudaimonia, noun, "happiness"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dh%29qiko%2Fs">ἠθική</a>, ēthikē, adjective, "moral"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dmaka%2Frios">μακάριος</a>
+        (derivative of
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dma%2Fkar">μάκαρ</a>, epitaph of the gods in Homer,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D1%3Acard%3D312"><em>Iliad</em> I.339</a>), makarios, adjective, "blessed"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=sofi/a">σοφία</a>, sophia, noun, "wisdom"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*s111%3Aentry+group%3D54%3Aentry%3Dsofo%2Fs">σοφός</a>, sophos, adjective, "wise"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dte%2Fleios">τέλειος</a>, teleios, adjective, "having reached its end, finished, complete"
+
+        <br>
+
+        τελειοτάτην, teleiotatēn, adjective, superlative of τέλειος
+
+        <br><br>
+
+        Arizona State University Library.    Loeb Classical Library:
+
+        <br>
+
+        Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL323/1937/volume.xml"><em>Parts of Animals</em></a>
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small">
+        "Aristotle thinks objects have a function. We can readily understand what he
+        means in the case of artifacts: they are constructed the way they are
+        constructed to fulfill a certain task or to exhibit a certain kind of
+        behavior. Fulfilling this task or exhibiting this behavior is their function;
+         <label for="101-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="101-10" class="margin-toggle">
+        <span class="marginnote">
+        I am not sure about the bracketed additions I have made to Frede's text.
+       </span>
+        and if they do exhibit this behavior, we say they are functioning [well]. Aristotle,
+        like Plato before him, extends the notion of function to natural objects,
+        especially to living things. If a living thing is functioning [well], it will behave
+        in a certain, characteristic way; to behave in this way is its function. In
+        addition, Aristotle thinks that the capacity of an object to behave in this
+        characteristic way depends on its organization, structure, and disposition,
+        indeed, he thinks that it is just this disposition or organization that
+        enables the object to behave the way it does. Now, for Aristotle, the form is
+        this disposition or organization, while the matter is what is thus disposed or
+        organized"
+        (Michael Frede, "Individuals in Aristotle," 65-66.
+        <em>Essays in Ancient Philosophy</em>, 49-71. University of Minnesota Press, 1987).
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter102.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter93.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Parmenides | Reason and Experience</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+  
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H50027VPHR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-H50027VPHR');
+</script>
+
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>REASON AND EXPERIENCE</h1>
+    <p class="subtitle">Against the conception of reality in the Milesian inquirers into nature</p>
+
+    <section>
+
+      <p>
+        <label for="22-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-0" class="margin-toggle">
+        <span class="marginnote">
+         
+        In a story Plato (429-347 BCE) repeats,
+        the historical Parmenides visited Athens when Socrates was
+        young and Parmenides  was about sixty-five
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DParm.%3Asection%3D127b"><em>Parmenides</em> 127b</a>).
+        Athens executed
+        Socrates in 399 BCE when he was seventy. If Socrates was twenty when
+        Parmenides visited Athens,  Parmenides was born in about 515 BCE.
+       
+       <br><br>
+     
+        Diogenes Laertius says that Parmenides flourished in the 69th Olympiad (500 - 504 BCE)
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D3"><em>Lives the Philosophers</em> IX.3</a>). This implies
+         he was born in about 540 BCE.
+      
+        <br><br>
+        
+        <img class="myImg" src="elea.gif" alt="Map of the Ancient World">
+        Elea was a Greek city in Magna Graecia.
+          
+        <br><br>
+          
+        Strabo (Greek geography and historian, first century BCE to first century CE) reports that (what is now) southern Italy had been a place of Greek colonization since
+        the time of the Trojan war
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0198%3Abook%3D6%3Achapter%3D1%3Asection%3D2"><em>Geography</em> VI.1.2</a>).
+
+        </span>
+      </p>
+
+      <p>
+        Parmenides of Elea is one of the first philosophers in the new philosophical tradition.
+      <p>
+      
+      <p>
+      The city of Elea was founded by Greek refugees from Phocaea. Phocaea was a city located north of Ionia.
+      Herodotus reports that the Phocaeans were the first Greeks to make long sea-voyages
+      (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+1.163.1&redirect=true"><em>Histories</em> I.163.1</a>), that
+      when Cyrus the Great defeated Croesus (the king of Lydia), the Phocaeans abandoned their city rather than submit to Persian rule
+      (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D1%3Achapter%3D164%3Asection%3D3"><em>Histories</em> I.164.3</a>),
+      and that some of the Phocaeans made their  home in Elea
+      (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D1%3Achapter%3D167%3Asection%3D3"><em>Histories</em> I.167.3</a>).
+      </p>
+
+      <p>
+        The connection between Parmenides and Thales and the Milesian inquirers is uncertain, but it may
+        have run through Xenophanes. He was from Colophon (a city in Ionia about fifty miles north of Miletus), and
+        Diogenes Laertius reports that Xenophanes was born in about 570 BCE, that he
+        was banished from his native city    and resettled in Elea
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D2"><em>Lives the Philosophers</em> IX.2</a>), and that
+        he was Parmenides's teacher
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D3"><em>Lives the Philosophers</em> IX.3</a>).
+          
+        <label for="22-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-1" class="margin-toggle">
+        <span class="marginnote">
+            
+      <br><br>
+        The Milesians published their inquiries in prose.  
+        The earliest fragment is   DK 12 (Anaximander) A 9 + B 1; 
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/anaximander-doctrine/2016/pb_LCL525.283.xml">D 6</a>.
+      
+        </span>
+      </p>
+      
+       
+      <p>
+        Parmenides (in what survives of his writing) does not mention
+       any of his predecessors by name.
+      </p>
+
+      <h2>Reason shows that Reality does not Change</h2>  
+
+      <p>
+        Parmenides is challenging to understand. 
+      </p>
+        
+      <p>
+        The first problem is that he writes in hexameter verse, not prose. 
+      </p>
+        
+      <p>
+        (In this, he follows in the older tradition of 
+      didactic epic we see in Hesiod's <em>Theogony</em> and <em>Works and Days</em>.
+       This shows that prose was not yet the medium of higher education.)
+      </p>
+              
+       <p>
+        The second problem is that he argues
+        for a paradoxical conclusion: that reality is changeless.
+       </p>
+      
+       <p>
+       This is not the conception of reality we have seen in Thales and the Milesian inquirers.
+       </p>
+        
+       <p>
+        Anaximenes identified air as the nature of reality and explained
+        that drops of water and other objects
+        we experience come into and go out of existence in terms of changes in this  nature.
+       </p>
+        
+       <p>
+        This explanation implies that reality is not changeless. Drops of water  come into existence in the sky, fall
+        to the earth as rain, and disappear in the heat of the sun. 
+       </p>
+        
+      
+      <h2>Nothing Comes into or Goes out of Existence</h2>
+     
+      
+      <p>
+       <label for="22-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-3" class="margin-toggle">
+        <span class="marginnote">
+        
+          In hexameter verse, a metrical line has six feet. A foot is two long syllables
+        or a long and two short syllables.
+      
+      	   <br><br><br><br><br>
+		   
+		   Parmenides thinks that "mortals," in their confusion about "is" and "is not," wrongly believe
+		   in the reality of change.
+		   <br><br>
+		  
+		   
+          "But also from this one, which mortals who know nothing<br>
+          Invent, two-headed! For the
+          helplessness in their <br>
+          Breast directs their wandering thought. They go along,<br>
+          Deaf and likewise blind, stupefied, tribes without judgment<br>
+          Who
+          suppose that this is and is not is the same <br>
+          And not the same, and that for
+          all the path is backward-turning" (DK 28 B 6; 
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.41.xml">D 6</a>).
+
+         <br><br>
+
+          "This mortals have established, convinced that they are true, <br>
+          That they are born
+          and are destroyed, are and are not, <br>
+          Change their place and bright
+          color" (DK 28 B 8; 
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.49.xml">D 8</a>).
+        </span>
+     In his poem, Parmenides argues that nothing can come into or go out of existence.
+      
+     The translation that follows preserves the metrical lines in Parmenides's hexameter verse.
+      </p>
+
+      <p>
+        
+        "One, continuous. For what birth could you seek for it? <br>
+        How, from what could it have grown? Not from what is not—I shall not allow <br>
+        You to say nor to think this: for it cannot be said nor thought<br>
+        That is not; and what need could have impelled it<br>
+        To grow later rather than sooner, if it had nothing for its beginning<br>
+        So it is
+        necessary that it either be completely or not at all. <br>
+        An neither will any force of belief ever affirm that out of what is not<br>
+        Something is born beside itself. That is why Justice<br>
+        Has not, loosening its fetters, allowed it either to be born or to be
+        destroyed,<br>
+        But holds it fast. The decision on these matters depends upon this:<br>
+        Is or is not (ἔστιν ἢ οὐκ ἔστιν) Well, it has been decided, as is necessary, <br>
+        To abandon the
+        one [is not] as unthinkable, unnameable (for this is not <br>
+        The true road), and thereby that
+        the other [is], by consequence, exists and is real.<br>
+        How then could what is exist afterward? And how could it be born?<br>
+        For if it was born, it is not, not any more than if it is going to be someday.<br>
+        In this way birth is
+        extinguished, and unknowable destruction"
+        (DK 28 B 8; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.45.xml">D 8</a>).
+      </p>
+
+      <h2>An Analysis of Parmenides's Argument</h2>
+
+      <p>
+        The arguments for the conclusions that "birth is extinguished" and
+      "unknowable [is] destruction"
+       proceed by the method known (in Latin) as
+        <em>reductio ad absurdum</em>. 
+        <label for="22-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-4" class="margin-toggle">
+        <span class="marginnote">
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=reductio"><em>reductio</em></a>, "a leading"
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=ad"><em>ad</em></a>, "to"
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dabsurdus"><em>absurdum</em></a>, "absurdity"
+
+          <br><br>
+
+          In a <em>reductio ad absurdum</em> proof, we make an assumption and show that we can derive an
+          absurdity. This  permits us to discharge the assumption and to assert its
+          negation.
+
+          <br><br>
+          
+          Here is the form in the Gentzen style of natural deduction:
+          
+          <br><br>
+
+          
+          &nbsp;&nbsp;&nbsp; [assumption]&sup1;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; absurdity<br>
+          ----------------- &not;Introduction, 1<br>
+          &nbsp;&nbsp; &not; assumption
+
+         
+         
+        </span>
+      </p>
+      
+      <p>
+      This means that Parmenides's two arguments have the following form:
+      </p>
+
+      <p class="subcontent"> 
+        Assume that some object <em>o</em> comes into existence.<br> It
+        follows from this assumption that "is not" is true of <em>o</em> before
+        it comes into existence.<br> This consequence, however, is absurd: "is
+        not" cannot be true of anything. <br> Hence, contrary to the assumption,
+        no object <em>o</em> comes into existence.
+      
+	    <br><br>
+	  
+        Assume that some object <em>o</em> goes out of existence.
+
+        <br>
+
+        It follows from this assumption that "is not" is true of <em>o</em> after it
+        goes out of existence.
+
+        <br>
+
+        This consequence, however, is absurd: "is not" cannot be true of anything.
+
+        <br>
+        Hence, contrary to the assumption, no object <em>o</em> goes out of existence.
+      </p>
+
+      <p>
+      
+       
+        In these two arguments, thinking that something
+        "is not" is supposed to be absurd because thinking this is supposed to require us to do something impossible.
+        </p>
+        
+       <p>
+       Why does it require us to do?
+       </p>
+        
+        <p>
+        Parmenides's idea seems to be that we must
+       
+        be in contact with something to think about it and that we cannot be in contact with 
+        
+        <label for="22-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-5" class="margin-toggle">
+        <span class="marginnote">
+        
+          "For it is the same, to think and to be"
+          (DK 28 B 3; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.39.xml">D 6</a>).
+
+        
+        <br><br>
+        
+      
+      "[T]hey suppose that thought  is sense-perception" 
+
+      (Aristotle, <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D4%3Asection%3D1009b"><em>Metaphysics</em>.4.1009b</a>).
+       
+        </span>
+         what "is not" because what it does not exist.
+        
+         
+
+      
+      </p>
+
+      <h2>The New Philosophical Tradition</h2>
+
+      <p>
+       
+        We can see that Parmenides is doing something interesting. 
+        </p>
+        
+        <p>
+        He frames his argument in terms of
+        "the only roads of investigation for thought" to take. 
+        From these starting-points, he argues that
+        "birth is extinguished, and destruction is unknowable."
+      </p>
+
+      <p>
+        "What are the only roads of investigation for thought: <br>
+        The one, that is, and
+        that it is not possible that is not, <br>
+        Is the path of persuasion,
+        for it accompanies truth. <br>
+        The other, that is not, and that it is necessary
+        that is not— <br>
+        I show you that it is a path that cannot be inquired into at
+        all.<br>
+         For you could not know that which is not (for this is impracticable).<br>
+         Nor could you show it"
+        (DK 28 <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.39.xml">B 2</a>).
+      </p>
+      
+     <p> 
+     
+     This attempt to limit the weight of tradition 
+        marks the new discipline of philosophy.  
+     </p>
+
+      <h3>Two Forms of Thinking: Reason and Experience</h3>
+
+      <p>
+        Why do we believe that things
+        come into and go out of existence?
+       </p>
+       
+       <p>
+       Parmenides has an explanation.
+       </p>
+       
+       <p>
+        He thinks that although we should form our beliefs about
+        existence in terms of "reason," the much more common way for us to think
+        about things is in terms of "experience." Reason reveals the truth, but
+        the habit of relying on experience is ingrained in human beings.
+      </p>
+
+      <p>
+         "But as for you, keep your thought away from this road of investigation <br>
+         And do not let much-experienced habit  force you down onto this 
+		road <br>
+		To wield an aimless eye and an
+        echoing ear <br>
+        And tongue. No, judge by reason  (κρῖναι δὲ λόγῳ) the much-disputed
+        
+        refutation  
+        <br>
+        Spoken by me"
+         (DK 28 B 7; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/parmenides-doctrine/2016/pb_LCL528.43.xml">D 8</a>).
+     
+         <label for="22-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="22-6" class="margin-toggle">
+        <span class="marginnote">
+        <!--
+          "In these verses Parmenides means ... that [the road] they travel is that of
+          investigation according to philosophical reason (τὸν φιλόσοφον λόγον)"
+          (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.61.xml"><em>Against the Logicians</em> I.112</a>).
+
+          <br><br>
+         -->
+         
+          The Greek word translated here as "refutation" is  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)%2Flegxos2">ἔλεγχος</a>.
+          It means more generally "argument of disproof." 
+          <br><br>
+          
+           Parmenides says that his refutation is "much disputed." 
+           
+           <br><br>
+           What does he mean?
+           
+           <br><br>
+           "Mortals" believe in "birth" and "destruction." This is their "experience," 
+            but if they use "reason" to "judge," Parmenides 
+		     thinks they will see that he is right and that their "experience" has given them false beliefs.
+		  
+		    <br><br>
+		    
+          Socrates will rely on the ἔλεγχος in his love of wisdom. 
+          
+          <br><br> 
+          
+          "While I
+          have breath I shall never give up the love of wisdom 
+           or stop
+          exhorting you, charging any of you I happen to meet in my accustomed manner:
+          'You are the best of men, being an Athenian, citizen of a city honored for
+          wisdom and power beyond all others. Are you not ashamed to care for money, and
+          reputation, and public honor, while having no thought or concern for wisdom
+          and truth and the perfection of your soul?' If some one of you disputes this,
+          and says he does care, I shall not immediately dismiss him and go away but
+          shall question, examine, and cross-examine (ἐλέγξω) him, and if he does not
+          seem to me to possess virtue, and yet says he does, I shall rebuke him for
+          counting of more importance things which by comparison are worthless"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D29d"><em>Apology</em> 29d</a>).
+
+         
+		   </span>
+       
+	  
+	  </p>
+
+      <p>
+     
+       To convince us that reality is changeless, Parmenides uses premises and reasoning in his arguments that 
+       belong to the kind of thinking he calls "reason."
+      </p>
+      
+      <p>
+      Parmenides does not explain what "reason" is. 
+      </p>
+      
+      <p>
+      He assumes that "reason" includes the thinking in his "refutation," but
+      otherwise he does not explain what this thinking is or what the thinking 
+      he calls "experience" is.
+      </p>
+
+      <h2>The Mistake the Milesians Make</h2>
+
+      <p>
+        It is against the background of the distinction between the thinking that
+        constitutes "reason" and "experience" that we can understand Parmenides to criticize 
+        the Milesian inquirers.
+        </p>
+        
+        <p>
+        These inquirers use reason in their attempt to get beyond the traditional
+        stories involving the gods, but they also
+        rely on "habit born of much experience." 
+      </p>
+
+      <p>
+        Anaximenes relies on reason and experience in his thinking.
+        </p>
+        
+        <p>
+        He relies on reason to get beyond the traditional stories involving the gods. He thinks that air is the nature of reality.
+        It does not come into or go out of
+        existence. 
+      </p>
+        
+        <p>
+       Anaximenes, however, also relies on his experience  for the belief that when it is
+        raining, water droplets come into existence in the sky and go out of existence when they fall to the
+        ground. He
+        
+        conceives of these droplets of water as portions of
+        air in a condensed state and explains that these droplets come into and go out
+        existence with changes in the state of air.
+      </p>
+
+      <p>
+        If Parmenides is right, Anaximenes is wrong.  
+      Drops of water do not come into and go out of existence. This only the way reality appears
+      to those who rely on experience.
+      </p>
+      
+      <!--
+    <p>
+      Many in the subsequent philosophical tradition thought Parmenides's conclusions were plausible. 
+      This is true of the 5th century atomists, Leucippus and Democritus. Their views are
+      the subject of the next lecture.
+      </p>
+      
+      -->
+
+     
+      <br> <br> <br>
+
+      <hr style="width:10%">
+      <p class="small"><a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>
+
+        <br> <br>
+
+        Henry George Liddell, Robert Scott,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dai)sqa%2Fnomai">αἰσθάνομαι</a>, aisthanomai, verb, "to perceive, apprehend by the senses"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D54%3Aentry%3Dai%29%2Fsqhma">αἴσθημα</a>, aisthēma, noun, "that which is perceived"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dai)%2Fsqhsis">αἴσθησις</a>, aisthēsis, noun, "sense-perception"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D54%3Aentry%3Dai%29sqhto%2Fs">αἰσθητός</a>, aisthētos, adjective, "sensible, perceptible"
+        (opposed to 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dnohto%2Fs">νοητός</a>, "thinkable")
+
+        <br><br>
+
+        -μα is added (Smyth, 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007:id=s841">841</a>)
+        to verbal stems to form neuter nouns denoting the result of an action.
+
+        <br>
+
+        αἰσθάνομαι "perceive" → αἴσθημα "that which is perceived" &nbsp; &nbsp; <a href="http://www.perseus.tufts.edu/hopper/morph?l=noe%2Fw&la=greek&can=noe%2Fw0&prior=no/hma#lexicon">νοέω</a> "think" → <a
+          href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=no/hma">νόημα</a>
+        "that which is thought"
+
+        <br><br>
+
+        -τός is added (Smyth, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007:id=s472">472</a>) to verbal stems to form verbal adjectives (adjectives derived from verbs) that
+        express possibility (or have the meaning of a perfect passive participle).
+
+        <br>
+
+        αἰσθάνομαι "perceive" → αἰσθητός "perceivable" &nbsp; &nbsp; νοέω think → νοητός "thinkable"
+
+        <br><br>
+        <!-- <a href=
+      "http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)llofrone%2Fw">
+      ἀλλοφρονέω</a>, allophroneō, verb, "think of other things"
+       <br>-->
+       
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Ddo%2Fca%5E">δόξα</a>, doxa, noun, "belief" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=opinio">opinio</a> in Latin)<br>
+       
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)%2Flegxos2">ἔλεγχος</a>, élenchos, noun, "argument of disproof" or "refutation"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*e%3Aentry+group%3D74%3Aentry%3De%29le%2Fgxw">ἐλέγχω</a>, elenchō, verb, "treat a speech with contempt, cross-examine, question"
+
+        <br><br>
+
+        "I shall... cross-examine (ἐλέγξω) him..."
+        (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D29d"><em>Apology</em> 29d</a>).
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De%29mpeiri%2Fa">εμπειρία</a>, empeiria, noun, "experience"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De%29pisth%2Fmh">ἐπιστήμη</a>, epistēmē, noun, "knowledge"   <br>
+        <a href="">κρίνω</a>, krinō, verb, "separate, distinguish, discriminate"   <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkri%2Fsis">κρίσις</a>, krisis, noun, "separating, distinguishing, judgment" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0060:entry=iudicium">iudicium</a> in Latin)   <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkritiko%2Fs">κριτικός</a>, kritikos, adjective, "ability to discern"
+
+        <br> <br>
+
+        Aristotle thinks that all animals have the capacity to "discriminate," that in
+        non-human animals and children this capacity takes the form of perception and
+        to some extent experience, and that in adults it also occurs in the form of
+        reason.
+
+        <br><br>
+
+        "[All animals] have an innate power of discrimination (κριτικήν),
+        which we call perception" (Aristotle,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-posterior_analytics/1960/pb_LCL391.257.xml"><em>Posterior Analytics</em> II.99b</a>).
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dlo%2Fgos">λόγος</a>, logos, noun, "reason"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3D*peiqw%2F">Πειθώ</a>, Peithō, name, the goddess "Persuasion"   <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3D*peiqw%2F">πειθώ</a>, peithō, noun, name of Πειθώ, "the faculty of persuasion, winning eloquence, persuasiveness"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=pei/qw">πείθω</a>, peithō, verb, "persuade"     <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dpolu%2Fpeiros">πολύπειρος</a>, polypeiros, adjective, "much-experienced"   <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfro%2Fnhsis">φρόνησις</a>, phronēsis, noun, "sensibleness, the ability to behave sensibly"
+
+        <br><br>
+
+        Arizona State University Library. Loeb Classical Library:
+
+        <br>
+
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL528/2016/volume.xml"><em>Early Greek Philosophy</em>, Volume V: <em>Western Greek Thinkers</em>, Part 2</a>,
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter23.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter21.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=PHI%20328">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+ 
+  <meta charset="utf-8"/>
+
+  <meta name="generator" content="Bluefish 2.2.12" >
+
+  <title>The Stoics</title>
+  
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="">
+
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+
+<article>
+
+    
+    <h1>THE STOICS</h1>
+    <p class="subtitle">Impression, Assent, Cognitive Impression, Cognition, Knowledge</p>
+    
+    <section>
+    
+    <p>
+    The writings of the early Stoics (Zeno, Cleanthes, and Chrysippus) have been almost completely lost.
+    What is known about these philosophers depends on subsequent writers.
+    </p>
+    
+    <p>We know from Cicero that Zeno made some "new pronouncements" in epistemology. These pronouncements 
+    introduce a conception of knowledge that takes it inspiration from Socrates.
+    </p>
+    
+    <br>
+    <h2>Cicero on the Stoic Epistemology</h2>
+    <br>
+  
+   
+    <p>
+    <label for="hellen_readings_2-0" class="margin-toggle">&#8853;</label>
+    <input type="checkbox" id="hellen_readings_2-0" class="margin-toggle"/>
+    <span class="marginnote">
+    
+    
+    
+     
+    
+     
+    
+    
+       
+    
+    "Now the part which deals with canons or criteria 
+     
+    they admit as a means for the 
+    discovery of truth, since in the course of it they explain the different kinds of impressions 
+    
+    that we have. And similarly the part about definitions is accepted as a means of recognizing 
+    truth, inasmuch as things are apprehended  by means of general notions (&#7952;&nu;&nu;&omicron;&iota;&#8182;&nu;)"
+    (Diogenes Laertius,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.153.xml">1.42</a>).
+    
+    <br><br>
+    
+    "An impression  is an imprint on the soul: the name having been appropriately 
+    borrowed from the imprint made by the seal upon the wax. Of impressions, 
+    some are cognitive  and some are not-cognitive. 
+    The former, which they say is the criterion  of 
+    reality, is defined as that which proceeds from a real object, agrees with that object itself, 
+    and has been imprinted seal-fashion and stamped upon the mind: the latter, or non-cognitive, 
+    that which does not proceed from any real object, or, if it does, fails to agree with the reality 
+    itself, not being clear or distinct (μὴ τρανῆ μηδὲ ἔκτυπον)" 
+      (Diogenes Laertius,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.155.xml">1.45-46</a>).
+    
+    
+    <br><br>
+    "Irrefutability is strength in argument so as not to be brought over by it to the opposite side. 
+    Earnestness is a habit of referring impressions  to right reason. 
+    Knowledge  itself they define either as secure cognition  
+    or as a habit or state which in 
+    reception of impressions cannot be shaken by argument. Without the study of dialectic (διαλεκτικῆς), 
+    they say, the wise man cannot guard himself in argument so as never to fall; for it enables 
+    him to distinguish between truth and falsehood, and to discriminate what is merely plausible and 
+    what is ambiguously expressed, and without it he cannot methodically put questions and give answers"
+        (Diogenes Laertius,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.157.xml">1.47</a>). 
+    
+  
+    
+    <br><br>
+    "The Stoics agree to put in the forefront the doctrine of impression and sensation, 
+    inasmuch as the criterion  by which the truth of things is tested is generically an impression, 
+    and again the theory of assent (συγκαταθέσεως) and that of cognition (καταλήψεως) 
+    and thought (νοήσεως), 
+    which precedes all the rest, 
+    cannot be stated apart from impression. For impression comes first; then thought, which is 
+    capable of expressing itself, puts into the form of a proposition that which the subject 
+    receives from an impression" 
+     (Diogenes Laertius,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.159.xml">1.49</a>). 
+    
+    <br><br>
+     "The criterion of truth  they declare to be the cognitive impression, 
+    i.e. that which 
+    comes from a real object--according to Chrysippus in the twelfth book of his <em>Physics</em>.... 
+    In the first book of his <em>Exposition of Doctrine</em>, he contradicts himself and 
+    declares that sensation and preconception (αἴσθησιν καὶ πρόληψιν) are the only standards, 
+    preconception being a 
+    general notion (ἔννοια) which comes by the gift of nature"
+      (Diogenes Laertius, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.163.xml">1.54</a>). 
+   
+    
+    </span>
+   
+      
+      
+      
+    <!--
+    <p>
+    "...knowledge  or perception 
+    or (if we wish to give a literal translation) 
+    'mental grasp,' 
+    the Stoic term κατάληψιν..."
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.489.xml"><em>Academica</em> II.17</a>).   
+   
+     "[A]cts of cognition (<em>cognitiones</em>) (which we may term comprehensions or perceptions
+      (<em>comprehensiones vel perceptiones</em>), or, 
+      if these words are distasteful or obscure, καταλήψεις)..."
+      (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.235.xml"><em>On Ends</em> III.17</a>).
+      </p>
+      
+      -->
+     
+      <p>In these remarks, Varo is the speaker. He is setting out Zeno's place in the history of philosophy. For this, he
+      relies on  Antiochus of Ascalon. 
+      Vara says that Zeno thought there are impressions
+      to which we can give or withhold assent. It is rational to assent to some of these impression. The impressions
+      to which it is rational to assent are   "cognitive" impressions. 
+      
+      Some cognitive impressions (like some impressions generally) are impressions human beings get through 
+      their senses. Others humans get through thinking.
+      
+      Assent to a cognitive impression
+      results in the attitude of "cognition." A cognitive impression can only have a true proposition as its content. So
+      all cognitions are true. Cognitions grasp reality, but the grasp is not so strong that it no rational means 
+      can force one to let it go. So not all cognitions are "knowledge." Some cognitions are "opinions."
+      </p>
+      
+      <p>
+      "Zeno proposed a
+      new psychological theory: to form a belief of any kind is to give one’s
+      assent to one’s occurrent thought or ‘impression’ (phantasia) about the
+      matter. Second, he claimed that some of our perceptual impressions
+      are ‘cataleptic’ (katalêptikê), i.e., self-warranting in such a way that assenting 
+      to them constitutes an apprehension or grasp (katalêpsis) of
+      their objects. And, third, he argued that we ought to restrict our assent
+      to just cataleptic impressions, i.e., that it is irrational to assent to
+      inadequately warranted, noncataleptic impressions, that is, to form
+      (true or false) ‘opinions’. Since there are cataleptic impressions, restricting our 
+      assent to them allows us to attain secure and stable
+      knowledge, because our beliefs will then be constituted entirely by apprehensions 
+      ultimately warranted by perception"
+      (Charles Brittain, <em>On Academic Scepticism</em>, xx).
+      </p>
+      
+      
+     <br>
+     
+    <p>
+    <b>2.</b>
+    "Next [in the process that results in reason in human beings] follows the rest of the series linking on a chain of larger percepts, for instance the 
+    following, which embrace as it were a fully completed grasp of the objects: 'If it is a human 
+    being, it is a rational mortal animal.' From this class of percept are imprinted upon us our 
+    notions of things, without which all understanding and all investigation and discussion are 
+    impossible. But if false notions existed (I understood you to employ 'notions' to render [the Greek] ἐννοίας [which in Greek 
+    means "notion or conception"]—well, 
+    if there were these false notions or notions imprinted on the mind by impressions of a kind that could 
+    not be distinguished from false ones, how pray could we act on them? how moreover could we see what is consistent 
+    with any given fact and what inconsistent"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.495.xml"><em>Academica</em> II.21-22</a>)?
+    </p>
+    
+    <p>
+    Lucullus is the speaker. He is giving the Stoic explanation of the acquisition of reason.
+    </p>
+    
+    <p>
+    As human beings mature, their sense-impressions give rise to simple concepts. 
+    Children have the same kind of sense-impressions as animals, but in children, as they mature,
+    these impressions give rise to certain concepts or "preconceptions"  of colors, 
+    shapes, and other simple perceptual features. More complex concepts arise naturally from 
+    these simple concepts. 
+    Preconceptions are "conceptions" (ἔννοιαι) that arise naturally, without 
+    instruction and attention.
+    </p>
+    
+    <p>
+    Having reason for the Stoics is a matter of having preconceptions and the basic truths about 
+    the world that these conceptions embody. The preconceptions form the basis for the recognition 
+    of consequence and incompatibility and thus for the ability to make inferences. Given, say, a 
+    preconception of a human being, the adult is in a position to make various inferences. Because 
+    it is part of the notion of a human being that there is a relation of consequence between being 
+    human and being mortal, the adult can infer of the human beings he sees that they are mortal.
+    </p>
+    
+     
+    <br>
+    
+     
+    <p>
+    <b>3.</b>
+    "[T]here must be a first principle established for wisdom to follow when she embarks on any action, 
+    and this first principle must be consistent with nature; for otherwise appetition (our chosen 
+    equivalent for the term  ὁρμήν [which in Greek means "impulse"]), by which we are impelled to action and seek to get an object  
+    presented to our vision, cannot be set in motion; but the thing that sets it in motion must first 
+    of all be seen, and must be believed in, which cannot take place if an object seen will be 
+    indistinguishable from a false one; but how can the mind be moved to appetition if it does not 
+    perceive whether the object seen is consistent with nature or foreign to it? And moreover if it 
+    has not struck the mind what its function is, it will never do anything at all, never be driven 
+    towards any object, never make a movement; whereas if it is at some time to do something, what 
+    strikes it must seem to it to be true"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.499.xml"><em>Academica</em> II.24-25</a>).
+    </p>
+    
+      <p>
+    Lucullus is the speaker. He is giving the Stoic epistemology from the point of view of Antiochus of Ascalon. 
+    He is arguing that a necessary condition for wisdom is the existence of cognitive impressions. The argument is not 
+    completely clear, but it seems to proceed as follows. Wisdom is a 
+    matter of acting correctly. Action requires "impulse," and impulse requires assent. To act correctly requires
+    knowledge, and knowledge is possible only if there are cognitive impressions.
+    </p>
+    
+    <br>
+    
+    <p>
+    <b>4.</b>
+    "[T]he amount of craftsmanship that nature has employed in the construction first of every animal, 
+    then most of all in man,—the power possessed by the senses, the way in which we are first struck 
+    by the sense-presentations, next follows appetition  imparted by their impact, and then we direct 
+    the senses to perceive the objects. For the mind itself, which is the source of the sensations 
+    and even is itself sensation, has a natural force which it directs to the things by which it is 
+    moved. Accordingly some sense-presentations it seizes on so as to make use of them at once, others 
+    it as it were stores away, these being the source of memory, while all the rest it unites into 
+    systems by their mutual resemblances, and from these are formed the concepts of objects which the 
+    Greeks term sometimes ἐννοίας and sometimes προλήψεις. When thereto there has been added reason 
+    and logical proof and an innumerable multitude of facts, then comes the clear perception of all 
+    these things, and also this same reason having been by these stages made complete finally 
+    attains to wisdom. Since therefore the mind of man is supremely well adapted for the knowledge 
+    of things and for consistency of life, it embraces information very readily, and your κατάληψιν, 
+    which as I said we will express by a literal translation as ‘grasp,’ is loved by the mind both for 
+    itself (for nothing is dearer to the mind than the light of truth) and also for the sake of its 
+    utility. Hence the mind employs the senses, and also creates the sciences as a second set of senses, 
+    and strengthens the structure of philosophy itself to the point where it may produce virtue, the sole 
+    source of the ordering of the whole of life"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.507.xml"><em>Academica</em> II.30-31</a>).
+    </p>
+    
+     <p>Lucullus is the speaker. He is setting out the Stoic epistemology. The Stoics think
+     nature arranges things so that human beings can acquire the knowledge they 
+     need to live good lives.
+     </p>
+    
+   
+    <br>
+   
+    
+    
+    <p>
+    <b>5.</b>
+    "[L]et us say a few words on the subject of ‘assent’ or approval (termed in Greek συγκατάθεσιν)—not 
+    that it is not a wide topic, but the foundations have been laid a little time back. For while 
+    we were explaining the power residing in the senses, it was at the same time disclosed that many 
+    things are grasped and perceived by the senses, which cannot happen without the act of assent"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.515.xml"><em>Academica</em> II.37</a>). 
+    </p>
+    
+    <p>Lucullus is the speaker. He is setting out the Stoic epistemology. He reiterates that 
+    a cognition (a grasp of reality) is not possible without assent (to a cognitive impression).
+    </p>
+
+    <br>
+    
+    <p>
+    <b>6.</b>
+    "[T]he mind must necessarily yield to clear impressions: since just as no animal can 
+    refrain from seeking to get a thing that is presented to its view as suited to its nature 
+    (the Greeks term it οἰκεῖον), so the mind cannot refrain from giving approval to a clear object 
+    when presented to it"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.515.xml"><em>Academica</em> II.38</a>).
+    </p>
+    
+    <p>Lucullus is the speaker. He is setting out the Stoic epistemology. His point is that nature in its providence sees to it that 
+    human beings assent to cognitive impressions. Nature constructs human beings so that they assent to "clear" impressions, 
+    and cognitive impressions are "clear."
+    </p>
+    <br>
+    
+    <p>
+    <b>7.</b>
+    "Zeno used 
+    to demonstrate by gesture: for he would display his hand in front of one with the 
+    fingers stretched out and say 'An impression is like this'; next he closed his fingers 
+    a little and said, 'An act of assent is like this'; then he pressed his fingers closely together 
+    and made a fist, and said that that was comprehension [or cognition] (and from this illustration he gave to that 
+    process the actual name of κατάληψιν, which it had not had before); but then he used to apply his 
+    left hand to his right fist and squeeze it tightly and forcibly, and then say that such was knowledge, 
+    which was within the power of nobody save the wise man—but who is a wise man or ever has been even 
+    they themselves do not usually say"
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.653.xml"><em>Academica</em> II.145</a>).    
+    </p>    
+    
+    <p>Cicero is the speaker. He speaks from the Academic point of view. He repeats the metaphor 
+    Varro uses in <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml?result=1&amp;rskey=PKT9ZM"><em>Academica</em> I.40-42</a>.
+    He makes explicit that only a "wise man" (a sage) has "knowledge" and indicates that 
+    the Stoics thought do not think they themselves are wise.
+   
+    
+    <br> <br> <br><br>
+    
+     
+
+      
+      <p class="hr">
+      <br>
+      <a class="two" href="syll.html"><img class="right" src=
+      "../goback.gif" alt="go bacsk"></a> <a class="two" href=
+      "syll.html"><img class="left" src="../goback.gif" alt=
+      "go back"></a>
+
+      <div id="copyright">
+        <h5><a href="syll.html">Syllabus</a><br>
+        
+        <br>
+        <br>
+        <br>
+       
+        <a href=
+        "mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>
+        are welcome!</h5>
+      </div>
+      
+      
+      <br>
+
+      <p class="hr"></p>
+      
+      <h4 id="last_line"></h4>
+   
+   
+      <script src="../lastLine.js"></script>
+
+
+      
+    </section>
+  </article>
+</body>
+</html>

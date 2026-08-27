@@ -1,0 +1,572 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>The Tradition goes to Athens</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9XYYTZGE94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9XYYTZGE94');
+</script>
+
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>THE TRADITION GOES TO ATHENS</h1>
+    <p class="subtitle">A defense of the inquiry into nature in the 5th century Atomists</p>
+
+    <section>
+
+      <p>
+        <label for="23-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="23-1" class="margin-toggle">
+        <span class="marginnote">
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D2%3Achapter%3D3">Anaxagoras</a> of Clazomenae,
+          5th century BCE. 
+          
+          <br><br>
+          
+          Clazomenae is a city in Ionia.
+
+          <br><br>
+
+          "Do you think you are accusing Anaxagoras, my dear Meletus, and do you so
+          despise these gentlemen [in the jury] and think they are so unversed in letters as not to
+          know, that the books of Anaxagoras the Clazomenian are full of such
+          utterances? And forsooth 
+          the youth learn these doctrines from me, which they
+          can buy sometimes (if the price is high) for a drachma in the orchestra [a place in Athens
+          for dramatic and musical contests] and laugh at Socrates, if he pretends they are his
+          own"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D26d"><em>Apology</em> 26d</a>).
+
+          <br><br>
+          
+          'forsooth' derisively expresses disbelief.
+          The Loeb translator uses it to translate δὴ καὶ in "καὶ δὴ καὶ the youth...." 
+          These words are difficult to translate  because they do not have much lexical meaning. 
+          In spoken English, the point would be expressed
+           by stress and change in pitch.
+          <!--
+          Smyth,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0007%3Asmythp%3D2890">2890</a>.
+          -->
+          
+          <br><br>
+
+          A "drachma" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Ddraxmh%2F">δραχμή</a>) was the daily wage of
+          a hoplite (Thucydides, <a href="http://www.perseus.tufts.edu/hopper/text.jsp?doc=Perseus%3Atext%3A1999.01.0247%3Abook%3D7%3Achapter%3D27"><em>History of the Peloponnesian War</em> VII.27</a>).
+
+          <br><br>
+
+          A "hoplite" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=o(pli/ths">ὁπλίτης</a>) is a foot soldier who carries a pike and a shield. The name comes from the
+          "shield" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Do(%2Fplon">ὅπλον</a>).
+
+          <br><br>
+
+          <img src="Hoplite_chigi.jpg" class="myImg" alt="The Chigi vase">
+          The Chigi vase (650 BCE), found in an Etruscan tomb at Monte Aguzzo.
+          National Etruscan Museum, Villa Giulia.
+
+          <br><br><br><br>
+
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D8%3Achapter%3D2">Empedocles</a>, 5th century BCE.<br>
+           He writes in verse, as did Xenophanes and Parmenides.
+           
+          <br><br>
+          Empedocles came from Acragas in
+          Sicily.
+          
+
+          <br><br>
+
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D6">Leucippus</a>, 5th century BCE.
+          <br>
+          He is an obscure figure whose life is unknown.
+        
+          <br><br>
+
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D9%3Achapter%3D7">Democritus</a>, 5th to 4th century BCE. 
+          <br>
+          He seems to have outlived Socrates.
+          
+          <br><br>
+            
+          Democritus came from 
+          Abdera
+          on the coast of Thrace. The Greeks of Teos (a city in Ionia) settled there to escape Persian rule
+          (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=168&highlight=abdera"><em>Histories</em> 1.168</a>).
+         
+         
+        
+          
+        </span>
+        Anaxagoras, Empedocles, Leucippus, and Democritus 
+        take the nature of reality to consist in a
+        plurality of objects, not one object, as the Milesian inquirers thought.
+        This new ontology  provides a means to defend the inquiry into
+        nature against the threat Parmenides posed.
+      </p>
+
+      <p>
+        This development in the philosophical tradition shows that it was maturing. 
+        </p>
+        
+        <p>
+        The philosophical tradition  arose out of the
+        external demand for a new kind of explanation, one that did not depend on the myths about the gods. Now it
+        has become established enough that new positions developed in response to challenges from within the tradition.
+      </p>
+
+      <h2>Leucippus and Democritus</h2>
+      
+     
+
+      <p>
+        According to Leucippus and Democritus, atoms and void are the nature of things.
+      </p>
+
+      <p>
+        About drops of rain and the objects we take ourselves to know on the basis of our experience,  
+        Leucippus and Democritus may had have different views. The evidence for what Leucippus thought
+        is more uncertain, but Democritus seems to have thought that these objects are 
+        nothing more than how the atoms in the void appear to humans beings.
+        </p>
+        
+        <p>
+        Democritus seems to have thought that our belief in the existence of these objects is a
+        product of our sense-experience, that this sense-experience is a "bastard" form of
+        judgment, that this form of judgment does not provide us with knowledge, that these 
+        objects are the way arrangements of atoms in the void
+        appear to human beings, and that only the "legitimate" judgment of reason
+        provides human beings with knowledge of what exists.
+      </p>
+      
+       <h2>The Atoms Move in the Void</h2>
+
+      <p>
+        Democritus's ontology is not consistent with everything Parmenides says. 
+     
+       Parmenides argued that reality is changeless, but the atoms can change their locations in the void.
+        </p>
+        
+        <p>
+        What the atoms cannot do, though, is come 
+        into or goes out of existence. 
+        </p>
+        
+        <p>
+       They do become closer or further apart as they move aimlessly through
+        the void, but these transient arrangements are not themselves objects. So when the atoms are changing
+        their locations in this way, nothing is coming into or going out of existence.
+      </p>
+      
+      <p>
+       An example helps make this a little easier to understand. 
+       </p>
+       
+       <p>
+       An ice cube is frozen water
+        in the shape of a cube. When an ice cube melts, does something go out of existence? We might think
+		 the answer is that nothing does and that
+       all that really happens is the water takes on a new shape and temperature. Further, from
+       the Democritean point of view, the water itself is an arrangement of atoms in the void. So
+       when the ice cube melts, all that really happens is that the atoms move to different locations in the void.
+      </p>
+      
+      <p>
+     In thinking about this example, though, we need to keep in mind that Democritus does not
+     think that the atoms move through the void in a deterministic way. He is trying to preserve the 
+     traditional Greek idea that regularity is the behavior of a mind or intellect. 
+      </p>
+     
+       <h2>Bastard and Legitimate Thinking</h2>
+       
+      <p>
+        <label for="23-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="23-2" class="margin-toggle">
+        <span class="marginnote">
+          <br>
+          "Democritus sometimes does away with what appears to the senses, and says that
+          none of these appears according to the truth but only according to opinion.
+          The truth in real things is that there are atoms and void. By custom, he
+          says, sweet, bitter, hot, cold, color; but in reality, atoms and void" (Sextus
+          Empiricus,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.75.xml"><em>Against the Logicians</em> I.135</a>).
+
+          <br><br>
+
+          "He says that there are two kinds of knowing, one through the senses and one
+          through the intellect. Of these he calls the one through the intellect
+          'legitimate,' attesting its trustworthiness for the judgment of truth, and that
+          through the senses he names 'bastard,' denying it inerrancy in the
+          discrimination of what is true. To quote his words: 'Of knowing there are two
+          forms, one legitimate, one bastard. To the bastard belong  sight,
+          hearing, smell, taste, touch. The other is legitimate and separate from that'"
+          (Sextus Empiricus,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.77.xml"><em>Against the Logicians</em> I.138</a>; DK 68 B 11; 
+          <a href="">D 20</a>).
+
+           <br><br>
+
+          Sextus Empiricus lived in the 2nd or 3rd century CE. He is the primary source
+          for Democritus's epistemology. 
+		  
+		  <br><br>
+          
+         "The starting-points of the whole are atoms and the void, everything
+          else is the object of convention. ... Nothing comes into being from
+          what does not exist nor is it destroyed into what does not exist. And the atoms
+          are unlimited in magnitude and number and they move in the whole, whirling
+          around"
+          (Diogenes Laertius, <em>Lives of the Philosophers</em> IX.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_ix_chapter_7_democritus/1925/pb_LCL185.453.xml">44</a>).
+          
+		  <br><br>
+		  
+		   Diogenes Laertius (3rd century CE). 
+		   
+		    <br><br>
+         
+          His <em>Lives of the
+         Philosophers</em> (in ten books arranged in lines of succession) is a handbook
+         in the doxographical tradition.
+		 <br><br>
+          Information about the
+          Ancient philosophers was transmitted in antiquity through handbooks.
+          Later  authors relied on them, and these handbooks themselves
+          were compiled drawing on earlier handbooks of their kind.
+         
+          <br><br>
+
+          "The Greeks do not conceive correctly of coming to be or being
+          destroyed. No thing comes to be or is destroyed; but rather,
+          out of things, there is mixing and separation. And so, to speak
+          correctly, they would have to call coming to be mixing and being destroyed
+         separating"
+          (Anaxagoras DK 59 B 17; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/anaxagoras-doctrine/2016/pb_LCL529.63.xml">D 15</a>. Simplicius, <em>Commentary on Aristotle’s</em> Physics).
+
+          <br><br>
+
+          "Of nothing is there birth, among all mortal things, nor is there an ending
+          coming from baleful death, But only mixture and exchange of things mixed
+          exist, and ‘birth’ is a name given by mortals"
+          (Empedocles, DK 31 B 8; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/empedocles-doctrine/2016/pb_LCL528.397.xml">D 53</a>. Pseudo-Plutarch, <a
+            href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0404%3Abook%3D1%3Achapter%3D30"><em>De Placita Philosophorum</em> 1.30.1</a>).
+
+          <br><br>
+
+          Pseudo-Plutarch is the conventional name of the unknown author of works that
+          were falsely attributed to Plutarch. 
+          
+          <br><br>
+          
+          <em>De Placita Philosophorum</em> is a handbook. 
+          
+          
+          <!--
+          <br><br>
+          <em>De Placita
+          Philosophorum</em> (Περὶ τῶν ἀρεσκόντων φιλοσόφοις φυσικῶν δογμάτων, <em>On
+          the physical doctrines held by the philosophers</em>) abridges a longer work
+          that is sometimes attributed
+           to the otherwise unknown doxographer Aëtius (first to second century CE).
+           -->
+        </span>
+        Parmenides urges his readers to "judge 
+        by reason" and "not let [the] habit born from much
+        experience  compel" belief  in terms of a
+       "sightless eye and sounding ear and tongue."
+      </p>
+      
+      <p>
+        Democritus works within this tradition. 
+      </p>
+      
+      <p> 
+      He identifies "experience" with the beliefs
+     we form with our senses, and  he identifies "reason" with thinking  separate from the senses and that can correct the
+     thinking the senses produce.  
+      </p>
+      
+      <p>
+      It is not easy to see what Democritus means.
+      </p>
+      
+      <p>
+      Maybe, though, his idea is something like the following.
+      </p>
+
+      <p>
+       Human beings are constructed in such a way that when, for example, we get beliefs by looking,  
+       we believe that what we see is something that came into and will eventually go
+      out of existence. Because this "bastard" way of thinking is perfectly adequate for living our lives, 
+      we get in the habit of placing great confidence in thinking that we know how reality is.
+      Reason, however, if we would only listen to it, shows that our belief about reality is false.
+       </p>
+      
+     
+
+      <h2>A Defense of the Inquiry into Nature</h2>
+
+      <p>
+        Democritus's ontology and epistemology provides a means to defend the inquiry into nature.
+      </p>
+
+      <p>
+        Thales and the Milesian inquirers  may follow a "backward-turning"
+        method, just as Parmenides suggests. They may think drops of water  exist in terms of
+        changes in the nature of reality, but Democritus  shows that this ontology is not essential to the
+        inquiry into nature. The inquiry into nature is consistent with thinking 
+        that the drops of water and other objects experience suggests 
+        exist are nothing more than how reality appears to those 
+        who rely for the truth on experience rather than what he calls the "legitimate" judgment of
+        reason.
+      </p>
+
+      
+        
+        <p>
+        The inquiry into nature, on this interpretation, 
+        does not work the way  the Milesian inquirers seem to have thought. This inquiry does not show
+        how drops of water and other objects of experience come into and go out of existence in terms
+        a single underlying nature.
+        Instead, it relies on "reason" to show how the appearance of
+        objects coming into and going out of existence 
+        are really only changes in the locations of the atoms in the void.
+          </p>
+          
+        <p>
+        Democritus makes this point about our ordinary conception of reality quite generally.
+        </p>
+        
+        <p>
+        "By custom,
+        sweet, bitter, hot, cold, color, but in reality, atoms and void" (DK 68 B 9; 
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/atomists-doctrine/2016/pb_LCL530.75.xml">D 14</a>).
+      </p>
+
+      <h2>The Inquiry into Nature goes to Athens</h2>
+
+      <p>
+        Soon the inquiry into nature became fashionable in certain
+        intellectual circles in Athens.
+        </p>
+        
+        <p>
+        Aristophanes makes fun of
+        this new way of thinking in his comedy the <em>Clouds</em>. This play was
+        performed in 423 BCE as part of an annual festival in Athens to honor the god
+        Dionysus, so the ideas must have been known in Athens well before the play 
+        was performed.
+      </p>
+      
+      <p>
+      Diogenes Laertius reports that Anaxagoras brought these ideas to Athens. 
+     </p>
+    
+      
+      <p>
+       Diogenes Laertius also reports that Socrates studied with Anaxagoras's student, Archelaus. 
+      </p>
+
+      <p>
+        
+        "Archelaus, the son of Apollodorus, or as some say of Midon, was a citizen
+        of Athens or of Miletus, and a pupil of Anaxagoras, who first brought
+        the interest in wisdom about nature from Ionia  to Athens. Archelaus was the teacher of Socrates. 
+        He was called a physicist because with him natural philosophy
+        came to an end, as soon as Socrates had introduced ethics. It would seem,
+        though, that Archelaus himself also treated of ethics, for he has discussed
+        laws and the fine and justice; Socrates took the subject from him and developed it
+        to such an extant that he was regarded as its inventor" 
+        (Diogenes Laertius,
+        <label for="23-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="23-3" class="margin-toggle">
+        <span class="marginnote">
+         
+         
+        </span>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D2%3Achapter%3D4"><em>Lives of the Philosophers</em> II.16</a>
+        = DK A 1).
+      </p>
+      
+       <p>
+        It is unclear that Archelaus was ever Socrates' teacher. We have no other such reports.
+        </p>
+        
+        <p>
+        We see, though, in this report, that the philosophical tradition was changing. The focus now was more
+        on ethical matters, and Socrates discussed these matters in a way that captured the attention of both his 
+        contemporaries and the subsequent
+         philosophical tradition. 
+		 
+      </p>
+      
+      <p>
+      What Socrates did is something we will try to understand in the next several lectures.
+      </p>
+
+      <br><br><br>
+
+      <hr style="width:10%">
+      <p class="small"><a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da%29%2Ftomos">ἄτομος</a>,
+        (ἀ + <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dte%2Fmnw1">τέμνω</a>),  atomos, adjective, "uncut"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dh)qiko%2Fs">ἠθικός</a>, ēthikos, adjective, "ethics"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dno%2Fos">νόος</a>, noos, noun, "intellect"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Dnomi%2Fzw">νομίζω</a>, nomizō, verb, "to hold as a custom, use customarily"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dno%2Fmos2">νόμος</a>, nomos, noun, "that which is in habitual practice, custom"
+
+        <br><br>
+
+        Arizona State University Library. Loeb Classical Library:
+
+        <br>
+
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL528/2016/volume.xml"><em>Early Greek Philosophy</em>, Volume V: <em>Western Greek Thinkers</em>, Part 2</a> <br>
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL529/2016/volume.xml"><em>Early Greek Philosophy</em>, Volume VI: <em>Later Ionian and Athenian Thinkers</em>, Part 1</a> <br>
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL530/2016/volume.xml"><em>Early Greek Philosophy</em>, Volume VII: <em>Later Ionian and Athenian Thinkers</em>, Part 2 </a>  <br>
+        Sextus Empiricus, 
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL291/1935/volume.xml"> <em>Against the Logicians</em></a>
+
+        <!--Aristotle, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL288/1957/volume.xml"> <em>On the Soul</em></a> -->
+       
+        <br><br>
+
+        <hr style="width:10%">
+
+        <p class="small">
+        "[O]nce a discipline of philosophy was established, it naturally came to
+        respond to two different sets of needs or demands: the external ones, 
+        [like the desire for a new kind of explanation,] which
+        originally gave rise to the practice of philosophy, and also internal demands
+        as to what counted as acceptable or good practice in terms of the discipline.
+        Both demands or needs wold ensure that the discipline would change over time.
+        As the culture evolved, the external needs would change, and with it the
+        discipline, to the extent that it continued to be responsive to them. And the
+        internal demands would also force change. New answers would raise new
+        questions, and the answers to these questions could force a revision of the
+        answer to the original ones"
+        (Michael Frede, "The Philosopher," 3. <em>Greek thought</em>: <em>A Guide to Classical Knowledge</em>, 3-16.
+        Harvard University Press, 2000).
+  
+        
+        <br><br>
+
+        "Democritus' thought is preserved highly selectively, and there is not
+         <label for="23-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="23-4" class="margin-toggle">
+        <span class="marginnote">
+          "Democritus says medicine cures the illnesses of the body, but
+          wisdom frees the soul from sufferings" (Clement of Alexandria, 
+          <a href="http://www.newadvent.org/fathers/02091.htm"><em>Pedagogue</em> 1.2</a>).
+         
+          <br><br>
+          
+          Clement of Alexandria (first to second century CE) was a Greek Christian
+          theologian and head of the catechetical school of Alexandria 
+          (the city in Egypt Alexander the Great founded in 331 BCE).
+        </span>
+        much evidence concerning his views on the soul. But given that he thought
+        of philosophy as providing therapy for the afflictions of the soul,
+       
+        it would seem that he ... had a substantive notion of the soul integrating
+        perception, though, belief, and desire in some systematic way. And so we, finally,
+        come at least fairly close to a notion of reason, as we find from Socrates onwards"
+        (Michael Frede, "Introduction," 21-22.  <em>Rationality in Greek Thought</em>, 1-28.
+        Oxford University Press, 1996).
+      </p>
+      
+      
+      
+      <p class="small">
+        <label for="23-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="23-5" class="margin-toggle">
+        <span class="marginnote">
+         
+          <br><br>
+          
+          Michael Frede's <em>A Free Will</em> is a posthumously published version of 
+          lectures he delivered Berkeley in 1997/98. In 2007, before he released these lectures for
+          publication, Frede  was attending a triennial colloquium on Hellenistic philosophy in Delphi and 
+          died while swimming in a cove east of
+          Itea on the Gulf of Corinth in Greece. 
+        </span>
+        "[I]t is perfectly clear that Democritus has no idea of [laws of nature]. He is concerned,
+        rather, to resist the idea that the apparent regularity in the behavior of
+        objects be understood as the result of their being designed to behave in this
+        fashion; for in Greek thought regularity of behavior as a rule is associated
+        with design by an intellect. The planets are taken to be supremely intelligent,
+        if not wise, because they move with an extreme degree of regularity. If an
+        object is not intelligent but displays regularity in behavior, it is readily
+        thought to do so by design of an intelligent agent. Democritus's point is that
+        the apparent regularity of the world is not a work of design, say, by an
+        Anaxagorean cosmic intellect but a surface phenomenon produced by the aimless,
+        random motion of the atoms"
+        (Michael Frede, <em>A Free Will. Origins of the Notion in Ancient Thought</em>, 13.
+        University of California Press, 2011).
+        
+        
+      </p>
+      
+      
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="soc_readings.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter22.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a>    <br>
+          <a href="syllabus.html">Home</a>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011. <br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"> </p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

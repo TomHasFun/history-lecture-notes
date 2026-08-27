@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8"/>
+
+  <meta name="generator" content="Bluefish 2.2.12" >
+
+  <title>Aristotelian Astrophysics</title>
+  
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content=
+  "Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+
+  <meta name="author" content="Thomas A. Blackson" >
+</head>
+
+<body>
+
+<article>
+
+
+      <div id="myModal" class="modal">
+       <span class="close">&times;</span>
+       <img class="modal-content" id="img01" src="?" alt="?">
+       <div id="caption"></div>
+      </div>
+
+      <h1>Aristotelian Astrophysics</h1>
+
+
+      <p class="subtitle">The Heavenly Spheres, the Unmoved Movers, the Stars and Planets</p>
+      
+      <section>
+   
+      
+      <br>
+      
+      <p>
+       <label for="aristotle_astophysics-0" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="aristotle_astophysics-0" class="margin-toggle"/>
+      <span class="marginnote">
+      
+      Aristotle builds on the work of <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D8%3Achapter%3D8">Eudoxus of Cnidus</a>  
+      and Callippus of Cyzicus (Greek mathematicians and astronomers, 4th century BCE). 
+      <br><br>
+      Eudoxus was among the greatest of the Greek classical mathematicians, perhaps second only
+      to Archimedes.
+      <br><br>
+      Systems of epicycles
+      (developed by Hipparchus in the 2nd century BCE and by Ptolemy in the 2nd Century CE) replace
+      the homocentric theories in astronomy.
+      
+      </span>
+      Aristotle understands heavenly motion in terms of homocentric spheres. 
+      </p>
+      
+      <h2>The Homocentric Spheres</h2>
+      
+      <p>  
+      
+      <label for="aristotle_astophysics-1" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="aristotle_astophysics-1" class="margin-toggle"/>
+      <span class="marginnote">
+      <br><br>
+      The stars and the planets are eternal sensible substances. Unlike human beings and 
+      the sublunary sensible substances, the stars and the planets do not come into or go out of being.
+      
+      <br><br>
+      
+      "[T]here are three kinds of substance. One is sensible (and may be either eternal [the heavenly bodies] 
+      or perishable; the latter, e.g. plants and animals, is universally recognized).... Another is immutable..."
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1069a"><em>Metaphysics</em> XII.1069a</a>).
+      
+      </span>
+      
+      The first unmoved mover causes the first  sphere (the first heaven) to rotate and, in 
+      so doing, causes the stars in this heaven to rotate. It is the stars rotating that we see.
+      </p>
+      
+      <p>
+      The spheres in heaven are nested. How Aristotle understood  this 
+      nesting is difficult to grasp, but we can undestand 
+      the case in which one sphere is nested within another.
+      </p>
+      
+      <p>
+      The outer sphere rotates.
+      The inner sphere is attached to it. This causes the inner sphere
+      rotates along with the outer sphere, 
+      but the inner sphere also rotates on its own. (The demonstrations in the side notes
+      make this a clearer.)
+     
+      
+       <label for="aristotle_astophysics-3" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="aristotle_astophysics-3" class="margin-toggle"/>
+      <span class="marginnote">
+      
+      <br><br><br>
+      
+      "As regards the number of these motions, we have now reached a question which must 
+      be investigated by the aid of that branch of mathematical science which is most akin to 
+      philosophy, i.e. astronomy; for this has as its object a substance which is sensible but eternal.... 
+      That there are more spatial motions than there are bodies which move in space is 
+      obvious to those who have even a moderate grasp of the subject, since each of the non-fixed 
+      stars has more than one spatial motion"
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1073b"><em>Metaphysics</em> XII.1073b</a>).      
+      
+      <br><br>    <br>  
+      
+       <img src="retrograde.gif"  alt="">
+       <br>
+        Heliocentric (Copernican) Retrograde Motion 
+       <br>
+      
+      <video width="175" height="175" controls muted>
+       <source src="homocentric_sound.mp4" type="video/mp4">     
+       </video> 
+       <br>
+        Two Nested Spheres, Rotations Applied Sequentially
+       
+       <br>
+       
+        <video width="175" height="175" controls muted>
+       <source src="retrograde_bw.mp4" type="video/mp4">     
+       </video> 
+       <br>
+       Three Nested Spheres, Hippopede Drift West to East
+      
+     
+       </span>
+       
+      If this rotation of the inner
+       sphere  is in the opposite direction of the outer sphere, a point rotating on the inner
+       sphere traces a "hippopede"
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Di%28ppope%2Fdh)">ἱπποπέδη</a>).
+       </p>
+       
+       <p>
+       It is possible, then, to use nested spheres to 
+       model the retrograde motion relative to the fixed stars that the planets (the wandering stars) appear 
+       to follow from our point of view on earth.
+      </p>
+      
+      <h2>The Unmoved Movers</h2>
+      
+      <p>
+      Aristotle seems to think that there are multiple unmoved movers. 
+      </p>
+      
+      <p>We can begin to understand this if we think about
+      the motion of the first heaven. Aristotle's view
+      seems to be that the first heaven moves and that the
+      stars move with it. The first heaven is moved by the first unmoved mover, and 
+      it moves the stars because it itself is moved.
+      </p>
+      
+      <p>
+      The first heaven in this way causes the rotation the stars, but it also moves a sphere within the first heaven. 
+      Aristotle thinks that
+      the spheres are concentrically nested in a way that accounts for the motion of not only the 
+      stars but also the planets.
+      In this homocentric model, to account for these retrograde motions, one or more
+      spheres rotate within an outer sphere. If the outer sphere ultimately gets its motion from  
+      the first heaven, it remains to explain the motion of the inner spheres. Aristotle's view, it seems,
+      is that there are unmoved movers for these spheres.
+      </p>
+      
+      <p>
+      "We must not disregard the question whether we should hold that there is one 
+      substance of this kind or more than one, and if more than one, how many
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1073a"><em>Metaphysics</em> XII.1073a</a>).
+      <br><br>
+      "The first principle and primary reality is immovable, both essentially and accidentally, 
+      but it excites the primary form of motion, which is one and eternal. Now since that which is 
+      moved must be moved by something, and the prime mover (τὸ πρῶτον κινοῦν) must be essentially immovable, and 
+      eternal motion must be excited by something eternal, and one motion by some one thing; 
+      and since we can see that besides the simple spatial motion of the universe (which we hold 
+      to be excited by the primary immovable substance) there are other spatial motions—those of 
+      the planets—which are eternal...  then each of these spatial 
+      motions must also be excited by a substance which is essentially immovable and eternal. ...
+      Thus it is clear that the movers are substances, and that one of them is first and another 
+      second and so on in the same order as the spatial motions of the heavenly bodies"
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1073a"><em>Metaphysics</em> XII.1073a</a>).
+      </p>
+      
+      <p>
+      
+      <label for="aristotle_astophysics-4" class="margin-toggle">&#8853;</label>
+      <input type="checkbox" id="aristotle_astophysics-4" class="margin-toggle"/>
+      <span class="marginnote">
+      <br><br>
+      "A tradition has been handed down by the ancient thinkers of very early times, 
+      and bequeathed to posterity in the form of a myth, to the effect that these heavenly bodies 
+      are gods, and that the divine pervades the whole of nature.The rest of their tradition has 
+      been added later in a mythological form to influence the vulgar and as a constitutional and 
+      utilitarian expedient; they say that these gods are human in shape or are like certain other 
+      animals, and make other statements consequent upon and similar to those which we have 
+      mentioned. Now if we separate these statements and accept only the first, that they supposed the 
+      primary substances to be gods (ὅτι θεοὺς ᾤοντο τὰς πρώτας οὐσίας εἶναι), we must regard it 
+      as an inspired saying.... [and that it is to this extent that] the views of our forefathers and of the earliest thinkers 
+      are intelligible to us"
+      (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1074b"><em>Metaphysics</em> XII.1074b</a>).
+      <br><br>
+      
+      "[W]e are inclined to think of the stars as mere bodies or units, occurring in a certain order 
+      but completely lifeless; whereas we ought to think of them as partaking of life and initiative. 
+      Once we do this, the events will no longer seem surprising. It is reasonable for that which is 
+      in the best state to possess the good without taking action, for that which is nearest to the best 
+      to obtain it by means of little, or a single, action, and for those things which are farther from 
+      it to need more..."
+      (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-heavens/1939/pb_LCL338.207.xml"><em>One the Heavens</em> II.12.292a</a>).
+       
+       <br><br>
+       "[M]an is superior to the other animals, but ...
+       there exist other things far more divine (θειότερα) in their nature than man, for instance, 
+       to mention the most visible, the things of which the celestial system (κόσμος) is composed"
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1141a%3Abekker+line%3D20"><em>Nicomachean Ethics</em> VI.7.1141a</a>). 
+      
+      
+      </span>
+      Aristotle thinks these unmoved movers are gods. They are intelligent beings whose 
+      existence is one of eternal bliss. Further, it seems to be Aristotle's view that the spheres rotate
+      because it is in this way that their existence is like the perfect existence these unmoved movers enjoy.
+      </p>
+      
+      <h2>Many Questions Remain</h2>
+     
+      <p>
+      This leaves questions Aristotle does not address or whose answers are not very clear.
+      </p>
+      
+      <p>
+      One thing, though, is certain: we no longer share a basic part of Aristotle's perspective. When 
+      he looks to the heavens, he sees  motions that embody the existence the gods enjoy.
+      
+    </p>
+      
+     
+       
+     
+      
+         
+      <br>
+      <br>
+           
+      <br>
+      <br>
+           
+      <br>
+      <br>
+      <p class="small">Perseus Digital Library 
+      <br><br>
+        Aristotle,
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>
+      
+       <br><br>
+      Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+      <br>
+     
+      </p>
+      
+      <br>
+      
+      <hr style="width:10%">
+      
+      <p class="small">
+      
+
+      "In [<em>Metaphysics</em>] Λ  7 Aristotle clearly envisages that the being which is moved is a being which has desires,
+      and hence a soul, and a being which has thoughts and hence a rational soul or an intellect.   
+      It clearly plays some role in Aristotle's argument that we have to distinguish among desires
+      quite generally (ὄρεξις)  specific forms of desire, namely rational desire (βούλησις) 
+      and non-rational desire (ἐπιθυμία), as we can see in [<em>Metaphysics</em>] 1072a27-8.
+      The suggestion is (cf.  1072b29-30) that, at least in the cases we are interested in, the desire which explains
+      the motion is rational desire which has its origin in thought. It is because the object of thought
+      is seen to be attractive that a rational desire is felt for it. To put the matter admittedly 
+      prejudicially, a desire to move is generated by a thought. Now one can imagine a notion of desire, 
+      and in particular of rational desire, such an intellect desires or wants to do what it does anyway,
+      namely think. This is why the immaterial intellects enjoy a life of eternal bliss: they enjoy in an
+      unimpeded way what they like doing and are good at doing, namely thinking. But I take it that the notion
+      of desire involved here is the notion of an appetite for something which motivates an agent to do
+      something to attain a goal. It is a desire for something which one does not already have and which
+      one only attains by doing something. The immaterial intellects have all along attained their goal in 
+      all along thought whatever it is they have to think. Their desire is not a desire for something which they
+      do not already have. It is rather a desire that is already fulfilled. It is their unqualified satisfaction
+      with what they already have. A desire which motivates something in the sense of making it move or change
+      by contrast is a desire for something which it does not yet have, which it will only attain by 
+      changing in a certain way. This means that the beings that are moved in this way by their desire are 
+      not the unchanging immaterial intellects. It also strongly suggests that the immaterial intellects are not just the rational souls
+      or intellects of the moving spheres. For the rational souls of the spheres not only have thoughts and 
+      desires like the immaterial intellects, they also, unlike the immaterial intellects, have triggered
+      by their thoughts desires in the sense characterized above, desires which can only be satisfied if the 
+      spheres change place in the appropriate way, that is to say, 
+      if the desire produces the appropriate motion. Now this yields an unsatisfactory complex picture
+      of stars, animate and intelligent spheres, and disembodies intellects, which raises further questions
+      one does not know how even to begin to answer"
+       (Michael Frede, "Introduction," 38-39. <em>Aristotle's</em> Metaphysics <em>Lambda</em>, 1-52). 
+
+      
+      </p>
+      
+      <br>
+      <br>
+   
+
+      
+      <p class="hr">
+      <br>
+      <a class="two" href="chapter83.html"><img class="right" src=
+      "goback.gif" alt="go back"></a> <a class="two" href=
+      "chapter83.html"><img class="left" src="goback.gif" alt=
+      "go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5><a href="toc.html">Table of Contents</a><br>
+        <a href="syllabus.html">Home</a><br>
+        <br>
+        <br>
+        <br>
+        These lecture notes took their start from <a href=
+        "book.html"><em>Ancient Greek Philosophy: From the
+        Presocratics to the Hellenistic Philosophers</em></a>,
+        Blackwell 2011.<br>
+        <a href=
+        "mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>
+        are welcome!</h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+
+
+        <script src="../lastLine.js"></script>
+        <h4 id="last_line">&nbsp;</h4>
+        
+        <script src="../zoomMultipleImages.js"></script>
+        
+        
+        
+    </section>
+  </article>
+</body>
+</html>

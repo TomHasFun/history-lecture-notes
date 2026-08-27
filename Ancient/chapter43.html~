@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <title>Against the Sophists and Rhetors | The Power of Rhetoric</title>
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <h1>THE POWER OF RHETORIC</h1>
+    <p class="subtitle">Socrates against Gorgias, Polus, and Callicles</p>
+
+    <section>
+
+      <p>
+        <label for="43-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-1" class="margin-toggle">
+        <span class="marginnote">
+          The dramatic date of the <em>Gorgias</em> is uncertain.
+          Socrates says that "last year, when I was elected a member of the Council...
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D473e"><em>Gorgias</em> 473e</a>).
+          This places it in 405 BCE, but Callicles says "the great Pericles, who has
+          died recently...
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D503c"><em>Gorgias</em> 503c</a>).
+          This places the conversation about two decades earlier. Pericles died in 429
+          BCE in the plague that took Athens.
+
+          <br><br>
+
+          Gorgias (who was born in Leontini, a Greek colony in Sicily) was in Athens in
+          427 BCE. His fellow citizens sent him there as part of an embassy to seek
+          protection from Syracuse
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DHipp.%20Maj.%3Asection%3D282b"><em>Hippias Major</em> 282b</a>,
+          Thucydides,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0105%3Abook%3D3%3Achapter%3D86"><em>History of the Peloponnesian War</em> III.86</a>.
+		  
+		 
+		  See also 
+          Diodorus Siculus  (a first century BCE Greek historian),
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Diod.%2012.53&lang=original"><em>Library</em> XII.53</a>).
+
+          
+          <br><br>
+
+          The plague struck in 430 BCE, when Athens under siege by Sparta in the
+          Peloponnesian War. In the next three years, it wiped out upward to a third of
+          the population. Thucydides (historian and Athenian general) gives an
+          eye-witness account
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0105%3Abook%3D2%3Achapter%3D47"><em>History of the Peloponnesian War</em> II.47</a>.)
+
+          <br><br>
+
+          Socrates was not in Athens when the plauge struck. In 432 BCE, when he was almost forty years old,
+          he had been
+          posted at the battle of Potidaea as a hoplite or footsoldier
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DSym.%3Asection%3D219e"><em>Symposium</em> 219e</a>).
+          A long siege reduced the Potidaeans to cannibalism before they surrendered 
+          (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0105%3Abook%3D2%3Achapter%3D70"><em>History of the Peloponnesian War</em> II.70</a>).
+           
+          The army returned to Athens in 429 BCE.    On the way home, it 
+          suffered heavy losses including the loss of all of its generals in battle near Spartolus
+           (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0105%3Abook%3D2%3Achapter%3D79"><em>History of the Peloponnesian War</em> II.79</a>).
+          In this battle, Socrates distinguished himself for valor. 
+          Alcibiades was wounded in the battle and would have been killed, but Socrates saved both his life and his armor 
+          (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DSym.%3Asection%3D220d"><em>Symposium</em> 220d</a>). 
+          Alcibiades also praises Socrates for his valor in the battle of Delium in 424 under Laches
+          (a general with whom Socrates discusses courage in the <em>Laches</em>).
+      
+          
+
+          <br><br>
+
+          "We arrived yesterday evening with the army from Potidaea, and I sought with
+          delight, after an absence of some time, my customary way of life.  
+          I went into the wrestling-school of Taureas [a professional trainer], opposite
+          the Queen's shrine, and there I came upon quite a number of people.... When
+          [they heard enough about the battle], I in my turn began to inquire about
+          affairs at home, how the love of wisdom  was doing at present, and whether
+          any of the rising young men had distinguished themselves for wisdom or beauty
+          or both"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DCharm.%3Asection%3D153a"><em>Charmides</em> 153a</a>,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DCharm.%3Asection%3D153d">153d</a>).
+        </span>
+        The <em>Gorgias</em>, like the <em>Protagoras</em>, is named after an important
+        figure associated with the Sophists and the new education that had become fashionable in 5th century BCE
+        Athens.
+      </p>
+
+      <p>
+        In the <em>Gorgias</em>, Socrates breaks from his role in the early dialogues as  questioner in the dialectic.
+        He still sometimes plays this role, but he now also sometimes
+          says what he thinks and 
+        argues for his views. This suggests that the <em>Gorgias</em> is 
+        a late early dialogue and that we are getting close to Plato's middle 
+        dialogues.
+      </p>
+
+      <h2>A Life in the Love of Wisdom is Better</h2>
+
+      <p>
+        In the <em>Gorgias</em>, the question is about which life is better. The orators
+        think it is their life of using rhetorical persuasion. Socrates thinks that it is
+        his life in the love of wisdom.
+      </p>
+        
+  
+      <p>
+        "For you see, Callicles, our discussion is about this, and there is nothing even
+        a man of little intelligence  would take more seriously: the issue of how
+        to live one's life. The life you are recommending involves the manly activities
+        of addressing the assembled people, rhetorical training, and the kind of
+        political involvement you and your sort are engaged in. But the question is
+        whether this is the correct way to live, or whether it is my life in the love of
+        wisdom (φιλοσοφία), and what the difference between them is"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D500c"><em>Gorgias</em> 500c</a>).
+       
+       <!--
+        Cf. <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D344d"><em>Republic</em> I.344d</a>.
+       -->
+      </p>
+      
+       
+      
+       <p>
+       In answer to this question, Socrates argues  that 
+        rhetorical persuasion  is blind.
+        It may allow the orator to get what he happens to desire, but it
+        does not provide  "wisdom and truth and the best
+        state of the soul." 
+      </p>
+	  
+	 
+
+      <h2>Socrates Refutes Gorgias, Polus, and Callicles</h2>
+
+      <p>
+        In the <em>Gorgias</em>, Socrates' interlocutors are Gorgias, Polus, and Callicles. He takes them in
+        turn.
+      </p>
+
+      <p>
+        The dialogue opens with Callicles telling Socrates that he just missed hearing
+        Gorgias. Socrates says in reply that he does not want a "display" from Gorgias, but that he would like
+        "to find out from the man the power of his art (ἡ δύναμις τῆς τέχνης), and what he professes and
+        teaches"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D447c"><em>Gorigas</em> 447c</a>).
+      </p>
+      
+      <p>
+        This is what we should expect from Socrates. To know whether the life in rhetoric Gorgias and the orators sell is the good
+        life, it is necessary to know what power skill in rhetoric gives to someone who possesses it.
+      </p>
+
+      <h3>Gorgias (447a-461b)</h3>
+
+      <p>
+       
+        <!--
+          &nbsp;&nbsp;"I think now, Gorgias, you have come very near to showing us the art of rhetoric
+          as you conceive it, and if I at all take your meaning, you say that rhetoric is
+          a producer of persuasion, and has therein
+          its whole business and main consummation. Or can you tell us of any other
+          function it can have beyond that of effecting persuasion in the minds of an
+          audience? <br>
+          &nbsp;&nbsp;None at all, Socrates; your definition seems to me satisfactory"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452e"><em>Gorgias</em> 452e</a>).
+         -->
+          
+
+        
+          <label for="43-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-2" class="margin-toggle">
+        <span class="marginnote">
+           Socrates stresses the importance of being right about the good life.
+		   <br><br>
+		   He tells Gorgias that  "no bad for a man is as great 
+        as false belief about the things we are discussing right now" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D458a"><em>Gorgias</em> 458a</a>).
+        <br><br>
+		He tells Polus that "the matters in dispute between us are not at all 
+        insignificant ones" because they are about "recognizing or failing 
+        to recognize who is happy and who is not" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D472c"><em>Gorgias</em> 472c</a>).
+        <br><br>
+		He tells Callicles that he should not  "jest" with him 
+        because their discussion is about "what course of life is best" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D500c"><em>Gorgias</em> 500c</a>).
+        
+        <br><br>
+        
+        The same idea appears in the <em>Republic</em>. "It appears even now that the just are happier 
+        from what has already been said. But all the same we must examine it more carefully. For it is no ordinary
+         matter that we are discussing, but the way we ought to live"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D352d"><em>Republic</em> I.352d</a>).
+         </span>
+         
+         Gorgias's answer to Socrates' question takes some time to come out.
+         </p>
+         
+         
+         <p>
+         He first says that the power of rhetoric is concerned with 
+        "the greatest of human concerns and the best" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D451d"><em>Gorgias</em> 451d</a>).
+        Socrates points out that lots of people say that they provide the "greatest good for mankind"
+        and that to make progress, Gorgias should say what this "greatest good" is that he takes himself to 
+        teach his students
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452a"><em>Gorgias</em> 452a</a>, <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452d">452d</a>). In reply, Gorgias says
+        that what he teaches "is the source of freedom for mankind 
+        itself and at the same time it is for each person the source  of rule over others in one’s own city" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452d"><em>Gorgias</em> 452d</a>).
+        </p>
+        
+        <p>
+       This string of answers confusingly straddles two views about the relation of rhetoric to 
+        "greatest of human concerns." The concern itself is to live the good life. This is the life it most 
+       benefits a human being to live. 
+       </p>
+
+       <p>
+       On one reading of Gorgias’s answers, rhetoric is a power to do what is 
+       most beneficial given that one in fact knows what this good is. Rhetoric enables one to enlist others 
+       in the city to make this good happen. 
+       </p>
+       
+       <p>
+       On another reading of Gorgias's answers, there is no such proviso.  Exercising the power of rhetoric simply is
+        living the good life. The "power to persuade by speeches" 
+   (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452e"><em>Gorgias</em> 452e</a>) provides
+	
+		is a power to "rule 
+       over others," and the life of ruling over others is the most beneficial life. The good life
+       is a life of acting as one sees fit.
+		
+		
+        </p>
+        
+        <p> 
+         The first view may be what Gorgias really believes, but the second increasingly becomes the focus.
+		<!--This line of thought is what Polus has in mind when he tries to 
+        get Socrates to agree that orators "have the greatest power 
+         in their cities" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D466b"><em>Gorgias</em> 466b</a>). The same is true for Callicles 
+        when he tells Socrates that "a man cannot be εὐδαίμων or happy if he is enslaved 
+        to anyone at all" (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D491e"><em>Gorgias</em> 491e</a>).
+        -->
+		</p>
+      
+      <p>
+       <label for="43-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-3" class="margin-toggle">
+        <span class="marginnote">
+		<br><br>
+         &nbsp;&nbsp;If someone asked you, is there a false and 
+         a true conviction (πίστις  ψευδὴς καὶ ἀληθής),
+         you would say so I am sure.<br>
+         &nbsp;&nbsp;Yes.<br>
+         &nbsp;&nbsp;Is there a true and a false knowledge (ἐπιστήμη)?<br>
+         &nbsp;&nbsp;Not at all.<br>
+         &nbsp;&nbsp;So it is clear that they are not the same.<br>
+         &nbsp;&nbsp;But surely both those who have learned and those who are convinced have
+         come to be persuaded?<br>
+         &nbsp;&nbsp;That is right.<br>
+         &nbsp;&nbsp;Would you like us to posit two types of persuasion, one providing conviction 
+         without knowledge, the other providing knowledge?<br>
+         &nbsp;&nbsp;Yes I would.<br>
+         &nbsp;&nbsp;Now which kind of persuasion is it that rhetoric creates in law courts or
+          any public meeting on matters of right and wrong? The one that results in being
+          convinced without knowledge or the one that results in knowledge?<br>
+          &nbsp;&nbsp;It is obvious, surely, Socrates, the one that results in conviction.<br>
+          &nbsp;&nbsp;Thus rhetoric, it seems, is a producer of persuasion for belief, not for instruction
+          in the matter of right and wrong.<br>
+          &nbsp;&nbsp;Yes, Socrates"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D454d"><em>Gorgias</em> 454d</a>).
+        </span>
+      
+         Socrates gets Gorgias to agree that rhetoric produces the kind of persuasion that results in
+        belief but not knowledge. The rhetor is not trying to teach those in whom he produces belief. He is trying
+        to get his targets to believe something as part of an effort to get something from them that he himself wants.
+     
+	  Gorgias brags that rhetoric is so powerful that it gives the rhetor the ability to make others his slaves 
+	  (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452e"><em>Gorgias</em> 452e</a>).
+
+	  </p>
+
+      <p>
+        This raises the possibility that Gorgias's students sometimes uses the power he
+        teachers them for bad ends.
+		</p>
+		
+		<p>
+         As  is true for teachers of other skills, Gorgias thinks that 
+         the teacher of rhetoric is not to blame if this happens
+        
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D456d"><em>Gorgias</em> 456d</a>).
+        This suggests that he is thinking of the first view but does not distinguish it from the second view because
+        he thinks that what is good is what everyone ordinarily thinks it is.
+      
+        Gorgias tells Socrates that if a student happens not to have this knowledge,  
+        he teaches him as part of teaching him rhetoric
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D459c"><em>Gorgias</em> 459c</a>).
+          </p>
+          
+          <p>
+        Socrates takes this as an opportunity to force Gorgias into contradiction. He gets him to admit  
+        that someone who has this knowledge he says he teaches will always acts rightly
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D460b"><em>Gorgias</em> 460b</a>)
+        and hence will never act for bad ends.
+        </p>
+        
+        <p>
+        When Socrates points out that Gorgias has contradicted himself, Gorgias does not reply
+         (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D460e"><em>Gorgias</em> 460e</a>).  
+         </p>
+		 
+		 <p>
+		 The reader, though, is left to conclude that Gorgias should withdraw his previous assertion
+         that he teaches his students what is right and wrong if they happen not already to know it and thus should admit that
+         skill in rhetoric is not enough to live
+        the good life because it does not include knowledge of what is good and what is bad.
+      
+      </p>
+
+      <h3>Polus (461b-481b)</h3>
+
+      <p>
+        <label for="43-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-4" class="margin-toggle">
+        <span class="marginnote">
+
+          
+          &nbsp;&nbsp;"So answer me this, Socrates:
+          since you think that Gorgias is at a loss about rhetoric, what is your own account of it?<br>
+          &nbsp;&nbsp;Are you asking what art (τέχνην) I call it?<br>
+          &nbsp;&nbsp;Yes.<br>
+          &nbsp;&nbsp;None at all, I consider, if you would have the  truth"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D462b"><em>Gorgias</em> 462b</a>).
+        </span>
+        Polus jumps in to take his turn with Socrates when he sees that Gorgias has contradicted himself
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D461b"><em>Gorgias</em> 461b</a>).
+      </p>
+      
+       <p> 
+       About the power of rhetoric, Polus seems to endorse the second reading of 
+       Gorgias' answer to Socrates. He believes that the good life is the life of acting as one sees fit and that 
+       rhetoric is the power to live this life
+        </p>
+		
+		<p>
+		Socrates restricts Polus to dialectic, not speeches, but allows him to ask
+        or answer the questions. Polus decides to ask the questions and tries to turn the tables on
+        Socrates by forcing him to say what the power of rhetoric is.
+      </p>
+
+      <p>
+        <label for="43-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-5" class="margin-toggle">
+        <span class="marginnote">
+          <br>
+          &nbsp;&nbsp;"But what, Socrates, do you consider rhetoric to be?<br>
+          &nbsp;&nbsp;A thing which you say—in the treatise which I read of late—'made art.'<br>
+          &nbsp;&nbsp;What thing do you mean?<br>
+          &nbsp;&nbsp;I mean a certain experience.<br>
+          &nbsp;&nbsp;Then do you take rhetoric to be experience?<br>
+          &nbsp;&nbsp;I do.<br>
+          &nbsp;&nbsp;Experience for what?<br>
+          &nbsp;&nbsp;Of producing a kind of gratification and pleasure"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D462b"><em>Gorgias</em> 462b</a>).
+          <br><br>
+
+          "Rhetoric seems to me to be a pursuit that is not a matter of art, but belongs to a
+          soul given to make guesses, that is bold, and
+          that has a natural bent for clever dealing with mankind, and I sum up its
+          substance in the name flattery. This practice, as I view it, has many
+          branches, and one of them is cookery; which appears indeed to be an art but,
+          by my account of it, is not an art but experience and routine (ἐμπειρία καὶ
+          τριβή). I call rhetoric another branch of it..."
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D463a"><em>Gorgias</em> 463a</a>).
+
+           <br><br>
+
+           "Flattery, is what I call it, and I say that this sort of thing is a disgrace,
+           Polus—for here I address you—because it guesses   at the pleasant and ignores the
+           best; and I say it is not an art,
+            but experience, 
+           since it has no account  to give of the nature of whatever things 
+           it applies by which it applies them, and so cannot tell the cause of 
+           any of them. I refuse to give the name of art to anything  without 
+           such an account"
+           (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D464e"><em>Gorgias</em> 464e</a>).
+            
+           <br><br>
+           
+           "If the soul were not in command of the body, but the latter had charge of 
+           itself, and so cookery and medicine were not surveyed and distinguished by the soul, 
+           but the body itself were the judge, forming its own estimate of them by the 
+           gratifications they gave it, we should have a fine instance of what Anaxagoras [a Presocratic and rough contemporary with Socrates]
+           described, my dear Polus,—for you are versed in these matters: everything would 
+           be jumbled together, without distinction as between medicinal and healthful and 
+           tasty concoctions" 
+           (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D465c"><em>Gorgias</em> 465c</a>).
+           
+           <br><br>
+           
+           "I was saying, Callicles, that cookery seems to me not an art but experience, 
+           unlike medicine, which, I argued, is an art. It has investigated the nature 
+           of the object it serves the cause of what it does, and has some account to give 
+           of each of these things. The other, the one concerned with pleasure, to which 
+           the whole of its service is entirely devoted, proceeds toward its object quite 
+           inexpertly, without having investigated at all either the nature of pleasure or 
+           its cause. It does so altogether irrationally--with no discrimination, relying on 
+           routine and experience  for merely preserving a memory of what 
+           customarily happens; and that is how it supplies its pleasures"
+           (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D500e"><em>Gorgias</em> 500e</a>).
+        
+         
+       </span>
+      
+       
+        Socrates, in his new role as the respondent, says that rhetoric is not an "art" (τέχνη). 
+	     </p>
+	     
+	     <p>
+		   He says that rhetoric is 
+         a practice or "routine" the orator has picked up in "experience" through
+        observation and memory, that
+        it produces "gratification and pleasure," and that it is a kind
+        of "flattery."
+        </p>
+        
+        <p>
+        This is a little confusing to understand. 
+        </p>
+        
+        <p>
+        When Socrates says that rhetoric is 
+		 a matter of "experience," we can begin to see what he means. He is saying it is something
+		 the rhetor learns by noticing what different speeches cause people to do.
+		 </p>
+		 
+		 <p>
+		 His characterization 
+		 of rhetoric as something that produces "gratification and pleasure" is more puzzling.
+        </p>
+		
+		<p>
+        Gorgias had said that "rhetoric is a producer of persuasion" 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D452e"><em>Gorgias</em> 452e</a>),
+        and this indeed seems to be what it aims to produce. So what does Socrates mean
+        when it says that it is a producer of "gratification and pleasure"?
+        </p>
+        
+        <p>
+        There are three main possibilities. On the first, 
+        the orator's ultimate aim is his own
+         "gratification and pleasure." 
+        He uses speeches to persuade someone to believe something as part of an effort to  
+        get something he himself desires. 
+         On the second,
+        in order to make someone believe what he wants him to believe,
+         he takes advantage of the tendency in people to believe what gives them
+         "gratification and pleasure." 
+          On the third,  the orator does both.
+        </p>
+      
+   
+      
+      <p>
+       Plato seems to have Socrates characterize rhetoric this way
+       because he is thinking of the conception of rhetoric the historical Gorgias promoted. In one of his speeches, he had said that 
+	   "incantations ... by means of speeches are bringers of pleasure and removers of pain” and that 
+        the "incantation, when it is conjoined with the opinion of the soul, beguiles it, persuades it" 
+       (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/gorgias-doctrine/2016/pb_LCL531.175.xml"><em>Helen</em> 10</a>).
+        This characterization sounds enough like what Socrates says that Polus does not object
+        when Socrates tells him that rhetoric is a producer of "gratification and pleasure."
+	  </p>
+	  
+	  <p>
+	   Instead, what bothers Polus is Socrates' claim that orators are flatters. 
+	   </p>
+	   
+	   <p>
+       Polus thinks
+       that rhetoric gives the orator "great power" 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D466b"><em>Gorgias</em> 466b</a>).
+       He is convinced that orators have this power because, through the use of speech to persuade, they can, "like tyrants, put to death anyone they want and 
+       confiscate the property and banish from their cities anyone they see fit" 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D466c"><em>Gorgias</em> 466c</a>). 
+       </p>
+       
+       <p>
+       Socrates now returns to his role as questioner.
+       </p>
+       
+       <p>
+       Socrates asks Polus whether doing what one sees fit and doing what is good coincide
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D467a"><em>Gorgias</em> 467a</a>). 
+       Socrates thinks and takes Polus to think too that for them to coincide, 
+       it must be true that "acting as one sees fit coincides with acting beneficially" 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D470a"><em>Gorgias</em> 470a</a>).  
+       Polus's reason for thinking that these two do coincide comes from 
+       popular opinion. He thinks it is common knowledge that the tyrant Archelaus 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D470d"><em>Gorgias</em> 470d</a>)
+       and the King of Persia 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D470e"><em>Gorgias</em> 479e</a>)
+       are happy and that what makes them happy is that they do whatever they see fit.
+      </p>
+      
+      <p>
+       Socrates agrees that sometimes it is better to do the things
+       tyrants do, and he asks Polus where he "draws the line" 
+       (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D470b"><em>Gorgias</em> 470b</a>).
+       This unsettles Polus enough that he tells Socrates to answer the question himself. 
+	   </p>
+	   
+	   <p>
+	   Socrates says 
+       that we should do what is most beneficial and thus what contributes most to the 
+        goodness of our life and that
+        we do this when we act "rightly" and fail to do it when we act "wrongly"
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D470c"><em>Gorgias</em> 470c</a>).
+        </p>
+        
+        <p>
+         In saying this, Socrates highlights the contention that had begun to become clear in the discussion with Gorgias. 
+        </p>
+        
+        <p>
+         The good life is the life it most
+         benefits us to live. What is not immediately clear, though, is what benefits us most.  
+		 The orators think
+         it is doing what one sees fit. So, because they think that they have the power to use speeches to do
+         what they see fit, they think that rhetoric is the power to live the good life. They think that rhetoric
+		 gives us the power that had previously only been available to rulers such as the tyrant Archelaus  and the King of Persia.
+         </p>
+		 
+		 <!--
+		 <p class="subcontent">
+		 1. The good life is the most beneficial life.<br>
+		 2. The most beneficial life is the life of doing what one sees fit.<br>
+		 3. Rhetoric is the power to do whatever one sees fit.<br>
+		 ----<br>
+		 4. Rhetoric is the power to live the good life.
+		 </p>
+ 
+       -->
+       
+          <p>
+		  Socrates thinks that this a mistake. He allows that rhetoric may be the power to do whatever one sees fit, and of course
+		 he does not deny that the good life is the most beneficial life.
+		 What he denies is Gorgias's suggestion, now even clearer in Polus, that doing what 
+         one sees fit is the same as the same as doing what is beneficial.
+        </p>
+        
+        <p>
+       Polus is convinced that Socrates is wrong, but he cannot defend his view in  questioning. 
+       </p>
+	   
+	   <p>
+	   Socrates gets
+       Polus to see, or at least not to deny, that his own beliefs commit him to two counterexamples to 
+       what he has said. He forces him to the conclusions
+       that someone who thinks it fit to do rather than suffer wrong does worse and that the same is true
+	   of someone who thinks it is fit to avoid rather than to pay what is due 
+       (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D474b"><em>Gorgias</em> 474b</a>).  
+       Given these counterexamples, it is not true that "acting as one sees fit coincides with acting beneficially."   
+       
+      </p>
+
+      <h3>Callicles (481b-527e)</h3>
+
+      <p>
+        Callicles jumps into the conversation
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D481b"><em>Gorgias</em> 481b</a>)
+        now that Socrates has refuted Polus.
+      </p>
+
+      <p>
+        <!---
+        The discussion initially is about whether justice is better than injustice.
+        Socrates had forced Polus to agree that justice is better
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D479e"><em>Gorgias</em> 479e</a>).
+        -->
+        
+        Callicles thinks that Socrates trades on what acting rightly  is. Callicles thinks that Socrates is correct that
+		the most beneficial life is the life of acting rightly,
+		but he thinks that there is what "custom" (νόμος)
+        says acting rightly is and  that there is what acting rightly really is. This is what "nature" (φύσις) says 
+		it is
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D482e"><em>Gorgias</em> 482e</a>). 
+        </p>
+        
+        <p>
+        Callicles thinks that if we are thinking about acting rightly from the point of view
+		of "custom," we will think that it is not the same as
+		doing what one sees fit. 
+       
+        Callicles insists, though, that
+         <label for="43-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-6" class="margin-toggle">
+        <span class="marginnote">
+           &nbsp;&nbsp;"Now tell me, Callicles, do you say the desires are not to be chastened if a man
+        would be such as he ought to be, but he should let them be as great as possible
+        and provide them with satisfaction from some source or other, and this is virtue?<br>
+        &nbsp;&nbsp;Yes, Socrates, I say that"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D492d"><em>Gorgias</em> 492d</a>).
+    
+        </span>
+        "nature" says what acting rightly really is and that "nature" says that it is doing what one sees fit. 
+        Callicles 		thinks that this is how we should live. We should do what we see fit,  
+        and the
+        good man has the
+        virtue to do this. He does not let the
+        “contracts of men that [determine custom and] go against nature” prevent him from doing what he sees fit 
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D492c"><em>Gorgias</em> 492c</a>).     
+        </p>
+         
+      <p>
+        Socrates forces Callicles to see that he has reason to abandon
+        this conception of what acting rightly is. 
+		</p>
+		
+		<p>
+		The argument, though, can be a little confusing to follow.
+		</p>
+		
+		<p>
+		Socrates points out that Callicles must 
+		think that someone who thinks it fit to pursue base pleasures lives the good life because
+		he is acting as he sees fit and thus must be  
+		living the most beneficial life  
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D494e"><em>Gorgias</em> 494e</a>).
+      </p>
+   
+      <p>
+        Callicles at first tries to accept that pleasure is the good, but 
+        Socrates eventually makes him see that this is inconsistent with other beliefs he does not want to abandon
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D499c"><em>Gorgias</em> 499c</a>).
+       
+        <label for="43-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-7" class="margin-toggle">
+        <span class="marginnote">
+          <br>
+
+          &nbsp;&nbsp;"Polus and I, if you recollect, decided
+          [<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D468c"><em>Gorgias</em> 468c</a>]
+          that everything we do should be for the sake of what is good. Do you agree with
+          us in this view—that the good is the end of all our actions, and it is for its
+          sake that all other things should be done, and not it for theirs? Do you add
+          your vote to ours, and make a third?<br>
+          &nbsp;&nbsp;I do.<br>
+          &nbsp;&nbsp;Then it is for the sake of what is good that we should do everything, including
+          what is pleasant, not the good for the sake of the pleasant.<br>
+          &nbsp;&nbsp;Certainly.<br>
+          &nbsp;&nbsp;Now is it in every man's power to pick out which sort of pleasant things are
+          good and which bad, or is professional skill (τεχνικοῦ) required in each
+          case?<br>
+          &nbsp;&nbsp;Professional skill"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D499e"><em>Gorgias</em> 499e</a>).
+        </span>
+        So Callicles admits that good is not the same as pleasant and that it
+        takes an expert to tell which pleasures are good
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D500a"><em>Gorgias</em> 500a</a>).
+        </p>
+        
+      <p>
+	  Now Callicles has lost to Socrates in the dialectic.
+	  </p>
+
+      <p>
+        Since the use of rhetoric to persuade does not include
+        this knowledge about what is good and what is bad, it follows that power in rhetoric is not the same as the competency involved in 
+        living the good life.
+      </p>
+
+      <p>
+        This leaves the question of whether the love of wisdom provides the competency
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D500c"><em>Gorgias</em> 500c</a>).
+      </p>
+
+      
+
+      <h2>The Good and Proper Order</h2>
+
+      <p>
+        To answer this question about the competency, it is necessary to know what life the good life is.
+      </p>
+      
+       <p>
+        To say what this life is,
+        Socrates needs to say more than 
+         that the most beneficial life is the life of acting rightly. 
+		
+         Saying only this much leaves open what is and is not acting rightly in particular circumstances. Socrates does not think
+         it is acting in conformance with the laws and customs that happen to be 
+         in enforce in a city, but this does not tell us what particular acts are right  and thus 
+         what life the good and most beneficial life is.
+        </p>
+
+      
+        <p>
+        This is a now familiar problem, but the <em>Gorgias</em> hints at the beginning of a solution.
+        </p>
+       
+        
+        <p>
+        Socrates says that something is
+        good just in case it has the proper order and that for human beings the proper
+        order is a certain organization of the soul. He does not specify this order
+        in detail, but he suggests that it requires
+        "reason"  to be the dominant power 
+        and that a human being whose soul has the proper order is "blessed and happy."
+      </p>
+
+      <p>
+        &nbsp;&nbsp;"[W]e and everything that is good, are good by the presence of some virtue? In my
+        view, it must be so Callicles. And the virtue of each thing, whether of an
+        implement or of a body, or again of a soul or any live creature, does not arrive
+        most properly by accident, but by an organization or correctness or art. Is that so?<br>
+        &nbsp;&nbsp;I agree.<br>
+        &nbsp;&nbsp;Hence it is a certain order (κόσμος) proper to each thing that by its possession
+        in each makes it good. ... So a soul which has its own proper order is better
+        than one that does not have this order. ... And the one with the proper order is
+        temperate. ... So the temperate soul is good. ... And further, the temperate man
+        will do what is fitting as regards both gods and men. ... And again, when he
+        does what is fitting as regards men, his actions will be just, and [when he does
+        what is fitting] as regards the gods, [his actions will be] pious. ... And
+        surely he must be brave also. ... [I]t follows, then, that the temperate man, as
+        shown in our exposition, being just and brave and pious, is the perfection of a
+        good man (ἀγαθὸν ἄνδρα εἶναι τελέως), and that the good man does well and
+        beautifully whatever he does and that he  who [in this way] does well is blessed
+        and happy (μακάριόν τε καὶ εὐδαίμονα), while the wicked man who does badly is
+        wretched. And this must be the man who is in an opposite case to the
+        temperate,—the licentious man whom you were commending, Callicles"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D506d"><em>Gorgias</em> 506d</a>).
+      </p>
+
+      <!--
+      <p>
+      "[I]t is by the possession of justice and temperance that the happy are
+      happy and by that of vice the wretched are wretched; or if this is true, we must
+      investigate its consequences. Those former results, Callicles, must all follow,
+      on which you asked me if I was speaking in earnest when I said that a man must accuse
+      himself or his son or his comrade if he do any wrong, and that this is what rhetoric
+      must be used for; and what you supposed Polus to be conceding from shame is after all true—that
+      to do wrong is worse, in the same degree as it is baser, than to suffer it, and
+      that whoever means to be the right sort of rhetorician must really be just
+      and well-informed of the ways of justice, which again Polus said that Gorgias
+      was only shamed into admitting"
+      (<a class="two" href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D508a"><em>Gorgias</em> 508a-c</a>).
+      </p>
+      -->
+
+      <h2>From the <em>Gorgias</em> to the <em>Phaedo</em> and the <em>Republic</em></h2>
+
+      
+      <!--
+      <p>
+        Socrates does not explain how a human being comes to possess the proper "order"
+        in his soul, whatever exactly this order is, but the suggestion is that once a
+        human being has this order in his soul, he recognizes and acts for the sake of
+        what is good in the circumstances. In a soul with the proper order, "reason" is
+        in control in the soul. In "reason," there is knowledge of what is good
+        and what is bad. A human being with this knowledge knows what to do. Further,
+        because his soul has the proper order, he acts on the basis of this knowledge and hence
+        "does well whatever he does." In this way, because he "does well," he is
+        "blessed and happy."
+      </p>
+      -->
+
+      <p>
+        Socrates' explanation of the "blessed and happy" life in terms of the proper order
+        of the soul is brief and not very clear, but it suggests a new way to think about  his view that
+      </p>
+
+      <p class="subcontent">
+        &bull; living the good life is a matter of exercising a certain competency <br>
+        &bull; the competency consists in controlling oneself so that one lives this life <br>
+        &bull; someone controls himself in this way just in case his soul has virtue<br>
+        &bull; no one is born with this competency and thus with virtue
+      </p>
+
+      <p>
+        In the <em>Gorgias</em>, Plato makes Socrates suggest that
+      </p>
+
+      <p class="subcontent">
+        &bull; virtue comes to the soul when it receives its proper order<br>
+      </p>
+
+      <p>
+        So now it seems that Plato is working with and considering the idea that the soul has parts.
+         
+      </p>
+
+      <p>
+        Plato explains this idea in the <em>Republic</em>. In this dialogue,
+        Socrates abandons the intellectualist theory of the soul and  desire in the
+        <em>Protagoras</em>. In the place of this theory, he argues for what
+        commentators call the Tripartite Theory of the Soul. 
+        Now the soul is not only reason, as the historical Socrates seemed to think. In the
+        <em>Republic</em>, reason is one of three parts of the soul. 
+        There is a proper order for these three parts of the soul, and Plato makes
+        Socrates describe in great detail the  process whose aim is to instill this
+        proper order and thus virtue into the soul.
+      </p>
+      
+      <p>
+       The emphasis on the need of "organization or correctness or art" for the soul to receive
+       its proper order also suggests that left on its own the soul acquires some improper order that
+       the love of wisdom must correct. 
+	   </p>
+	   
+	   <p>
+	   We will see  this idea in the <em>Phaedo</em> where Socrates explains what the lover of
+	   wisdom discovers about himself.
+      </p>
+      
+     
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small"><a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>
+
+        <br><br>
+
+        Plato's,
+        <a href="http://www.perseus.tufts.edu/hopper/text;jsessionid=2D9AF8B0D3CA790D8A477A9BC4CB879C?doc=Perseus%3atext%3a1999.01.0178%3atext%3dGorg."><em>Gorgias</em></a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)mpeiri/a">ἐμπειρία</a>, empeiria, noun, "experience"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=ko/smos">κόσμος</a>, kosmos, noun, "order"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=te/xnh">τέχνη</a>, technē, noun, "art"
+
+             <label for="43-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="43-8" class="margin-toggle">
+        <span class="marginnote">
+        
+      "If arithmetic and the sciences of measurement and weighing were taken away from all arts,
+      what was left of any of them would be, so to speak, pretty worthless.
+      It would be to conjecture  and to drill the perceptions by
+      practice (τριβῇ) and experience (ἐμπειρίᾳ), with the additional use of the powers of guessing,
+      which are commonly called arts and acquire their efficacy by practice and toil"
+      (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DPhileb.%3Asection%3D55e"><em>Philebus</em> 55e</a>).
+    
+    <br><br>
+          "There are physicians, we say, and others are their assistants, but
+          we call the latter also physicians. These, whether they be free-born or
+          slaves, acquire their art  under the direction of their masters, by
+          observation and trial and not by the study of nature—which is
+          the way in which the free-born doctors have learnt the art themselves and in
+          which they instruct their own disciples. ... [Each of these assistants]
+          prescribes what he deems right  from experience, just as
+          though he had exact knowledge, and with the assurance of the stubborn..."
+          (Plato,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D4%3Apage%3D720"><em>Laws</em> IV.720a</a>).
+          <br><br>
+		  See also <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D9%3Apage%3D857"><em>Laws</em> IX.857c</a>.
+         
+        </span>
+        
+        
+      </p>
+	  
+	  <br><br>
+
+      <hr style="width:10%">
+      <p class="small">
+
+     
+        "It seems that, at the end of the fifth and in the course of the fourth century [BCE],
+        some authors had taken the view that certain important bodies of technical
+        knowledge or expertise were mere matters of experience and that perhaps all
+        knowledge was of this kind. Plato in the <em>Gorgias</em> makes Socrates
+        criticize Polus' claim that rhetoric is the highest of all human arts, the
+        master discipline
+        [(<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D448c"><em>Gorgias</em> 448c</a>)], by arguing
+        that rhetoric, at least as Gorgias and Polus conceive of it, is merely a matter
+        of experience and knack or practice (τριβη) and not an art (τεχνη). But there is
+        good reason to believe that Polus himself did in fact hold the view that
+        rhetorical knowledge is a matter of experience (Ar. <em>Met</em> [Aristotle,
+        <em>Metaphysics</em>] 981a4), and it is certainly no accident that two terms
+        Plato here uses to discredit Gorgianic rhetoric, namely εμπειρια 'experience'
+        and τριβη 'knack' or 'practice,' are both terms later Empiricists used in a
+        positive sense"
+        (Michael Frede, "Introduction," xxiii-xxiv. <em>Galen. Three Treatises on the Nature of Science</em>, ix-xxxiv.
+        Hackett Publishing Company, 1985).
+      </p>
+
+        <br><br><br><br><br>
+
+      <p class="hr">
+        <br>
+        <a href="plato_readings.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter42.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+
+    </section>
+  </article>
+</body>
+</html>

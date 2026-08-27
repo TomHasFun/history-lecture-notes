@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Ancient Greek Philosophy | Introduction</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>Ancient Greek Philosophy</h1>
+    <p class="subtitle">From the Presocratics to the Hellenistic Philosophers</p>
+
+    <section>
+
+      <h2>The Period of Study</h2>
+
+      <p>
+        Ancient philosophy begins in 585 BCE with Thales of Miletus and ends in 529 CE. 
+	  </p>
+	  
+	  <p>
+	   585 BCE is the year a solar eclipse occurred that Thales predicated.
+	     529 CE is the year the Christian Emperor Justinian moved against heresies and tried to
+        support the orthodox faith by prohibiting pagans from acting as teachers on
+        any subject. 
+		</p>
+		
+		<p>
+		One way to divide Ancient philosophy into parts for study is to recognize three subperiods:
+      </p>
+
+      <ul>
+        <li>Presocratic Period</li>
+        <li>Period of Schools</li>
+        <li>Period of Scholarship and Syncreticism</li>
+      </ul>
+
+      <p>
+        This course is limited to the developments in the first two periods.
+        <label for="1-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="1-0" class="margin-toggle">
+        <span class="marginnote">
+        <!--
+          The Hellenistic philosophers take their time from the time in which they
+          lived, the Hellenistic Age, the period from the death of Alexander
+          the Great in 323 until the end of the Roman Republic in 27 BCE.-->
+        </span>
+       </p>
+      
+	   
+	  
+
+      <p>
+      There is not attempt to consider the secondary literature,
+      but in the end sections of the lecture notes, I do sometimes include excerpts
+      from the work of
+      <a href="https://www.britac.ac.uk/sites/default/files/08%20Frede%201820.pdf">Michael Frede</a>
+      (1940-2007) because his research has shaped my understanding of Ancient philosophy.
+      Ancient
+      philosophy.
+      </p>
+
+      <h2>The Language in the Period</h2>
+
+      <p>
+        <label for="1-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="1-1" class="margin-toggle">
+        <span class="marginnote">
+          "These Phoenicians who came with Cadmus and of whom the Gephyraeans were a
+          part brought with them to Hellas, among many other kinds of learning, the
+          alphabet, which had been unknown before this, I think, to the Greeks. As time
+          went on the sound and the form of the letters were changed. At this time the
+          Greeks who were settled around them were for the most part Ionians, and after
+          being taught the letters by the Phoenicians, they used them with a few changes
+          of form. In so doing, they gave to these characters the name Phoenician
+          (Φοινικήια), as was quite fair seeing that
+          the Phoenicians had brought them into Greece" (Herodotus, 
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D5%3Achapter%3D58%3Asection%3D1"><em>Histories</em> 5.58.2</a>).
+
+          <br><br>
+
+           The Phoenician
+          city of Byblos (now in Lebanon) was the center of the papyrus
+          trade.
+
+          The city takes it name from the Greek for "papyrus" (the plant, <em>Cyperus Papyrus</em>),
+
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=bu/blos">βύβλος</a>. This word
+           also means "roll of
+          papyrus."  
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=bibli/on">βιβλίον</a> 
+          ("book") is a diminutive of βύβλος. 
+          
+           τὰ Βιβλία is "the Bible."
+          
+          
+          (The word 'paper' comes from
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=pa/puros">πάπυρος</a>,
+          which also means "papyrus.")
+
+          <br><br>
+
+          
+
+        
+
+          "Do you think you are accusing Anaxagoras, my dear Meletus, and do you so despise
+          these gentlemen and think they are so unversed in letters as not to know, that the
+          books (βιβλία) of Anaxagoras the Clazomenian are full of such utterances"
+          (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D26d"><em>Apology</em> 26d</a>)?
+
+          <br><br>
+
+          “Then one day I heard a man reading from a book (βιβλίου), as he said, by Anaxagoras..."
+          (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo%3Asection%3D97b"><em>Phaedo</em> 97b</a>).
+
+          <br><br>
+
+          "And they produce a bushel of books (βίβλων) of Musaeus and Orpheus..."
+          (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D2%3Asection%3D364e"><em>Republic</em> II.364e</a>).
+
+          <br><br>
+
+          "Here is the book (βιβλίον)..."
+          (Plato, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D143b"><em>Theaetetus</em> 143b</a>).
+
+          <br><br>
+
+          The city of Byblos is is listed by UNESCO as a World Heritage Site. It is one
+          of the world's oldest cites. It has existed from about
+          5000 BCE.
+
+          <br><br><br>
+           Map of Greek dialects<br>
+          <img src="greek_dialects.png" class="myImg" alt="Map of Greek Dialects">
+        </span>
+
+      <p>
+        The Greek language belongs to the Indo-European family of languages. The family
+        consists in the languages spoken in the geographical area. Greek belongs to
+        the Hellenic subgroup. The earliest Hellenic dialect for which there is
+        surviving evidence is Mycenaean Greek. It dates to about 1450 BCE and is
+        preserved in inscriptions in what is called Linear B. Literacy was lost in
+        about the 12th century BCE when the Mycenaean civilization collapsed. 
+        Early in the 8th century BCE, the Greeks relearned how to write. This time, however,
+        instead of using the Linear B script the Mycenaeans used, they adopted the
+        letters the Phoenicians used.
+      </p>
+
+      <p>
+        Homer's the <em>Iliad</em> and <em>Odyssey</em> were written
+        in the new Greek alphabet in about  the 8th century BCE. (They had been transmitted orally.) These poems
+        tell stories that are something like memories of life in the Mycenaean
+        world before the Greek Dark Ages (about the 12th to 8th century BCE). As such,
+        they are a mixture of fact and fiction. 
+        </p>
+        
+        <p>
+        The <em>Iliad</em> is set in the final
+        year of the Trojan War in which the Achaeans (who
+        belonged to the Mycenaean civilization that dominated Greece before the Dark Ages) fought the
+        Trojans and lay siege to their capital city, Troy (in what is now Turkey). 
+        
+        </p>
+        
+        <p>
+        The <em>Odyssey</em> follows Odysseus home after Troy
+        falls in the tenth year of the siege.
+      </p>
+
+      <p>
+        The language from Homer  to Plato (4th century BCE) constitutes
+        Classical Greek. Ionic and Attic are its most important forms. Ionic was
+        spoken along the west coast of Asia Minor. The earliest prose writers wrote in
+        Ionic. This, for example, is the dialect of Thales, the
+        medical writer Hippocrates, and the historian Herodotus. Attic is a subform of
+        Ionic Greek. It is the dialect of Athens in the time of Socrates in the 5th
+        century BCE.
+      </p>
+
+      <p>
+        Attic Greek is the dialect most widely used to teach ancient Greek in  schools today.
+         The cultural importance
+        of ancient Athens  to subsequent civilization contributed to the survival of works in
+        the Attic dialect. The playwrights Aeschylus,
+        Euripides, Sophocles, and Aristophanes wrote in this dialect. So did the historians Thucydides and
+        Xenophon, the philosophers Plato and Aristotle, and the orators Lysias,
+        Isocrates, and Demosthenes.
+      </p>
+
+      <p>
+        The dialects were first the languages of  parts of the Greek world,
+        but some of them became the languages of certain forms of writing. 
+		The <em>Iliad</em> and the <em>Odyssey</em> are a mixture of Ionic
+        and Aeolic. This mixed dialect became the language of poetry written in
+        hexameters. Hesiod, for example, a Boeotian, used this mixed dialect for his hexameter
+        poetry. 
+        
+        The influence of Thales of Miletus and the early Ionic prose writers caused later prose
+        writers to use the Ionic dialect. Doric became the language of choral lyric
+        poetry. The Athenian tragedians used it in the choral portions of their
+        tragedies, while the language of the rest of the plays remained Attic.
+        
+      </p>
+
+      <p>
+        Attic Greek
+        evolved into  Koine Greek.
+        <label for="1-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="1-2" class="margin-toggle">
+        <span class="marginnote">
+
+          <br><br>
+
+          Philip II established the Attic dialect as the official language of Macedon (in
+          northern Greece). Alexander the Great (Philip's son) took this language with him
+          in his conquests that spread Hellenism through out the ancient world. The Attic
+          dialect, in this way, became the basis for Koine Greek, which was the dominant
+          form after the 3rd century BCE.
+
+          <br><br>
+
+          Philip II of Macedon, 382-336 BCE.
+
+          <br><br>
+
+          Alexander III of Macedon, 356-323 BCE.
+        </span>
+        This was the "common"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkoino%2Fs">κοινή</a>),
+        everyday form of the language of the people during the
+        Hellenistic Age. It is also the language in which the New Testament of the Christian
+        Bible was written. and it is the language into which the Old Testament was translated from older
+        Hebrew and Aramaic manuscripts.
+      </p>
+
+      <p>
+        For academic research in the history of Ancient philosophy, it is necessary to
+        know some ancient Greek. To do well in this course, this knowledge is not
+        necessary. In the lectures, I do  mention Greek words and phrases
+        and talk about their meanings. Some of these words sound like and
+        have etymological connections to English words, and these connections as well as the
+        meanings of the Greek words themselves are often interesting.
+      </p>
+
+      <h2>The History of Philosophy </h2>
+
+      <p>
+        The history of Ancient philosophy and philosophy are different disciplines.
+        Whereas the discipline of philosophy aims to solve philosophical problems, the history of Ancient
+        philosophy does not. It is a ἱστορία or "inquiry" that attempts to explain what caused the Ancient
+        philosophical tradition and why it developed the way it did.
+      </p>
+
+      <p>
+        Although the history of Ancient philosophy and philosophy are different disciplines, the history
+        of philosophy cannot proceed without knowledge of philosophy. 
+        We want to understand what motivated the Ancient philosophers to think that their thoughts were true, and 
+        this means that we must know some philosophy.
+         In part, this is why historians of philosophy study
+        philosophy. They want to understand  the history of philosophy.
+		</p>
+		
+		
+      
+       <h3>The Texts are the Primary Evidence</h3>
+
+      <p>
+        <label for="1-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="1-3" class="margin-toggle">
+        <span class="marginnote">
+          After the Roman General Sulla sacked Athens  in 88 BCE as part of the First Mithridatic
+          War, philosophers had to rely more on the texts themselves for continuity with their
+          traditions. This resulted in an effort to produce canonical editions and
+          commentaries. Much of this work began to go out of circulation in about the
+          third century CE.
+
+          <br><br>
+
+          Lucius Cornelius Sulla Felix, 138-178 BCE.
+
+          <br><br>
+
+          The First Mithridatic War was a conflict between Rome and the Kingdom of
+          Pontus (ruled by Mithridates VI). 
+          
+          <br><br>
+          
+         Athens had ceased to be
+          independent in the 4th century.
+        </span>
+        </p>
+        
+        <p>
+        It is not easy to figure out what
+        the Ancient philosophers thought.
+        </p>
+        
+        <p>
+        Only some of the texts about the Ancients and their world  have survived, and some survived in a form that makes
+        them unreliable.
+        Further, in some cases, most notably for Socrates, we are completely dependent on what others
+        have written for what the philosopher thought. 
+      </p>
+      
+      <p>
+      Despite these obstacles, we have a fair idea of what some of  the more central Ancient 
+      philosophers thought. Often what we are missing are details that might not have existed.
+      </p>
+      
+      <p>
+      An example helps to make this idea a little clearer.
+      </p>
+      
+      <p>
+      Socrates did not record his thoughts, but others wrote about him. Plato was one of these
+      authors. In his <em>Apology</em>, Plato has 
+      the character Socrates defend himself against charges that were brought against
+      the historical Socrates. 
+      <label for="1-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="1-4" class="margin-toggle">
+        <span class="marginnote">
+     The city of Athens executed Socrates in 399 BCE.   
+        </span>
+      
+      In this defense, the character says that he will not give up φιλοσοφία 
+      even if this will cost him his life.
+      </p>
+      
+      <p>
+      From Plato's depiction of Socrates, we can conclude that the historical Socrates thought that φιλοσοφία was
+      extremely important. What we do not know is exactly how Socrates understood
+      this φιλοσοφία he would not abandon. We can (as we will see) fill in the picture to some extent, 
+      but at some point we cannot make
+      it any more detailed. The surviving texts just do not give us these details, 
+      and the reason might be that Socrates himself did not have these details completely worked out in his mind. 
+      Thinking often works like that.
+      
+      </p>
+
+      <br><br><br>
+
+      <p class="hr">
+        <br>
+        <a href="pre_readings.html"><img class="right" src="moveon.gif" alt="move on"> </a>
+        <a href="schedule.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+        <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br>  <br> <br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek20Philosophy">  Comments</a> are welcome!
+        </h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

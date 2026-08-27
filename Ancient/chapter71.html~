@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Second Philosophy | Natural Bodies and their  Specific Behaviors</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>ARISTOTLE</h1>
+    <p class="subtitle">The First Great Platonist and Plato's First Great Critic</p>
+
+    <section>
+
+      <p>
+        <label for="71-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-0" class="margin-toggle">
+        <span class="marginnote">
+          Plato, 427-347 BCE. &nbsp; Aristotle, 384-322 BCE.
+
+          <br><br>  <br><br>
+
+          Raphael Sanzio da Urbino (1483-1520), <em>The School of Athens</em>
+
+          <br>
+
+          <img class="myImg" src="Plato_Aristotle.jpg" alt="Plato and Aristotle, the School of Athens">
+
+          <br>
+          Plato points to a "higher" reality. Aristotle points forward, not to the
+          heavens. He accepts what he regards as the central parts of Platonism, but he
+          also is a critic who eliminates what he regards as its 
+           excesses.
+
+          <br><br>
+
+          Plato holds a copy of the <em>Timaeus</em>, a late dialogue devoted to cosmology. 
+		  
+		  
+          Aristotle holds a copy of a work in ethics.  (The titles TIMEO and
+		  ETICA translate from Italian into English as TIMAEUS and ETHICS.)
+		  
+        </span>
+        Aristotle belongs to the Period of Schools.
+		</p>
+     
+        
+		<p>
+		He entered Plato's Academy in 367 BCE when he was seventeen and remained 
+        until Plato's death in 347 BCE.  
+		</p>
+		
+		
+		<p>
+		In 335 BCE, Aristotle founded his school in the Lyceum (located outside and east of Athens's city wall).
+        </p>
+        
+        
+      
+
+      <p>
+        The works in the Aristotelian corpus as we now have it are esoteric and are organized systematically. 
+		They are written for members of the school, and some are little more
+        than a series of compressed notes. 
+      </p>
+
+      <p>
+        These two facts about Aristotelian corpus  makes it difficult to know how we should read through
+        these works in our effort
+        to understand Aristotle and his place in the history of Ancient philosophy.
+      </p>
+
+      <h2>How to Approach the Corpus</h2>
+
+      <p>
+        <label for="71-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-1" class="margin-toggle">
+        <span class="marginnote">
+
+          <br><br>
+
+          The <em>Physics</em> (in eight books) is the first work in the physical works. Books
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL228/1957/volume.xml">I-IV</a>
+          of the <em>Physics</em> discuss nature.  Books
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL255/1934/volume.xml">V-VIII</a>
+          discuss motion.
+
+          <br><br>
+
+          Second philosophy is second to "first philosophy" (πρώτη φιλοσοφία). Aristotle
+          discusses first philosophy  in the
+          <em>Metaphysics</em>.
+
+          <br><br>
+
+          The <em>Metaphysics</em> sits
+          between the physical and the ethical works and hence is an exception to the
+          three-part division of the corpus.
+
+          <br><br>
+
+          There is disagreement among historians about what Aristotle thinks in the <em>Metaphysics</em>. I
+          follow the "Frede-Patzig" interpretation.
+
+          <br><br>
+
+          Michael Frede and Günther Patzig argue for this interpretation in
+          <em>Aristoteles "Metaphysik Z": Text, Übersetzung und Kommentar</em>. Frede
+          sets out the main points of the interpretation in a series of papers that he
+          has collected in his
+          <a href="https://archive.org/stream/EssaysInAncientPhilosophy/81539700-frede-m-essays-in-ancient-philosophy11#page/n5"><em>Essays in Ancient Philosophy</em></a>.
+          In this collection, the papers Frede wrote in German are translated into English.
+        </span>
+        I  begin with 
+         the physical works and what Aristotle calls "second philosophy" (δευτέρα
+        φιλοσοφία).
+      </p>
+      
+      
+        
+      <p>
+        An interest in the existence of natural bodies had
+        emerged as part of the reaction to Thales and the Milesian inquirers
+        into nature, but it receded into the background when Socrates focused attention
+        on ethical matters.
+		</p>
+		
+		<p>
+        Later, in the
+        <em>Timaeus</em>, when Aristotle was in the Academy, 
+        Plato gave new life to this interest. 
+        </p>
+        
+        <p>
+        The characters in the <em>Timaeus</em> are 
+        Socrates, Timaeus, Critias, and Hermocrates.
+        Timaeus leads the discussion. 
+        He is the 
+        "best astronomer and has made it his special task to know about the nature of the whole."
+        His discussion begins with "the origin of the cosmos" and ends "with the 
+        generation of man" (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D27a">27a</a>).
+       
+        In this discussion, which spans most of the dialogue, he explains the existence of natural bodies 
+		in terms of 
+		 forms
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D27d">27d</a>),
+         the divine maker ("artificer" or "demiurge" (δημιουργός) who is good and who 
+        arranges things so that everything in the cosmos he fashions is as like himself as possible 
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D28a">28a</a>),
+        and 
+		 the "receptacle" (ὑποδοχή)
+        that becomes like the forms   (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D49a">49a</a>). 
+        </p>
+		
+		<p>
+		We are not going to try to understand what Timaeus thinks in any detail. We are interested in the 
+		<em>Timaeus</em> for the context it provides for understanding Aristotle. 
+		He  works
+        within the general understanding of natural bodies that Timaeus sets out, but he also
+        tries to remove what he takes to be the problems he sees.
+      He accepts the teleological explanation, but he rejects the demiurge. 
+      He understands the existence
+      of natural bodies in terms of forms, but he does not think these forms exist
+      in the way Timaeus describes. Instead of the receptacle, Aristotle has matter.
+      </p>
+      
+      <p>
+      In this and the next several lectures, we will try to understand Aristotle's conception  of natural bodies.
+      </p>
+
+      <h2>The Existence of Natural Bodies</h2>
+
+      <p>
+        Aristotle conceives of natural bodies as having a  kind of "being" 
+        that distinguishes them as natural bodies. Humans, for example,
+        have a kind of being. So do dogs, cats, the moon, and the stars.  These things have different ways of 
+        being, but they all are instances of the being or existence that characterizes something as a natural body.
+       
+        
+        <label for="71-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-2" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+      </p>
+
+      <p>
+        In so thinking about natural bodies, Aristotle
+        rejects the approach the inquirers into nature take in their response to
+        Parmenides. They rejected the existence of what we ordinarily take to exist (the drops of water, 
+        for example, that form in the sky and fall to the ground when it rains) because they
+        thought that nothing comes into or goes out of existence. 
+        Democritus, for example, thought that only atoms and void are real. The arrangements of the
+        atoms in the void can appear to us as natural bodies, but these arrangements are not
+        themselves natural bodies. They only appear this way to those who rely on
+        experience as opposed to reason to know what exists. 
+		
+      </p>
+
+      <p>
+        Instead of this approach to understanding natural bodies, Aristotle   thinks that 
+        <label for="71-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-3" class="margin-toggle">
+        <span class="marginnote">
+         
+        </span>
+       
+        </p>
+        
+        <p class="subcontent">
+        &bull; natural bodies  have a  "nature" (φύσις)<br>
+		 &bull; this nature is the  organization of the  material that constitutes the body<br>
+        &bull; this organization of the material  is a "form" (εἶδος)      
+       </p>
+       
+      
+
+      <p>
+        This conception of natural bodies 
+        will take some time to understand. The first step
+        is to think about why Aristotle understands the study 
+		of natural bodies as δευτέρα φιλοσοφία or "second philosophy."
+      </p>
+
+      <h2>Demonstration, Definition, and Form</h2>
+
+      <p>
+        <label for="71-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-4" class="margin-toggle">
+        <span class="marginnote">
+       
+        
+        </span>
+         Aristotle takes the nature  of
+        natural bodies of a given kind to be necessary for "knowledge" (ἐπιστήμη) about these
+        natural bodies.
+      
+        This knowledge is set out in what he calls a "demonstration" (ἀπόδειξις).
+      </p>
+
+      <p>
+        Definitions are starting-points for demonstrations because they specify the
+        nature of natural bodies of the given kind. This specification is the
+       
+        <label for="71-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-5" class="margin-toggle">
+        <span class="marginnote">
+        The Latin <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dessentia">essentia</a> 
+        and 
+         <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=substantia">substantia</a>
+        translate οὐσία.
+        <br><br>
+		 
+        οὐσία is formed from a participle of εἶναι ("to be") and the noun-forming suffix -ία. 
+		Latin had the suffix -ia but not the  participle of <em>esse</em> ("to be").
+		So the participle <em>essens</em> was introduced to create <em>essentia</em> 
+        in imitation of the way οὐσία is formed.
+        
+        Seneca, in his <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/seneca_younger-epistles/1917/pb_LCL075.391.xml"><em>Epistles</em> 58.6</a>,
+       uses <em>essentia</em> and cites the authority of Cicero to justify it as a Latin word. 
+	   
+	   <br><br>
+	   
+	   The imperfect in τὸ τί ἦν εἶναι can be a little surprising. See 
+	   <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0007%3Asmythp%3D1901">Smyth 1901-1902</a>
+	   and "F" in the entry for
+	   <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=ei)mi/1">εἰμί</a> in Liddell and Scott.
+          </span>
+         "essence" (or "what it is to be" (τὸ τί ἦν εἶναι)) of these bodies. The
+        
+        definition specifies the essence of the kind of the natural bodies. A
+        demonstration is a deductive argument (a "syllogism" (συλλογισμός)) that shows
+        that these natural bodies have their specific behaviors (the behaviors 
+        common to natural bodies of the kind) because these bodies instantiate the
+        essence specified in the definition.
+      </p>
+
+      <p>
+        Aristotle discusses demonstration in the logical works. Like the Aristotelian corpus generally, the logical works are organized
+        systematically. The <em>Categories</em> is first in the series. It discusses
+        terms, the parts of sentences. <em>On Interpretation</em> is second. It
+        discusses sentences, the parts of syllogisms. The <em>Prior</em> and
+        <em>Posterior Analytics</em> follow <em>On Interpretation</em>. The <em>Prior
+        Analytics</em> discusses syllogisms, and the <em>Posterior Analytics</em>
+        discusses demonstrations.
+      </p>
+
+      <p>
+        <label for="71-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-6" class="margin-toggle">
+        <span class="marginnote">
+          "A deduction (συλλογισμός) is an argument in which, certain things having been
+        supposed, something different from those supposed results of necessity because
+        of their being so" 
+		  (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-prior_analytics/1938/pb_LCL325.201.xml"><em>Prior Analytics</em> I.1.24b</a>).
+		  
+		  "The reason why we must deal with deduction before we deal with demonstration is that deduction is more universal; for demonstration (ἀπόδειξις) 
+		  is a kind of deduction, but not every deduction is a demonstration"
+		  (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-prior_analytics/1938/pb_LCL325.209.xml"><em>Prior Analytics</em> I.4.25b</a>).
+		  
+		  "The starting-point of every demonstration is the what it is (τὸ τί ἐστιν)"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-soul/1957/pb_LCL288.13.xml"><em>On the Soul</em> I.403a</a>).
+
+          <br><br>
+
+          In a syllogism, there are three terms: "subject" (<em>S</em>), "middle"
+          (<em>M</em>), and "predicate" (<em>P</em>). Each premise has one term in
+          common with the terms in the conclusion. In the major premise, the predicate
+          is the common term. In the minor premise, the subject is the common term.
+
+          <br><br>
+
+          It is customary to write the major premise first. This can seem unnatural
+          until one realizes Aristotle does not write "All <em>M</em> are <em>P</em>."
+          Instead, he writes "<em>P</em> is predicated of all <em>M</em>." So when the premises and
+          the conclusion are expressed in the form Aristotle uses, the demonstration
+
+          <br><br>
+
+          All <em>M</em> are <em>P</em><br>
+          All <em>S</em> are <em>M</em><br>
+          ----<br>
+          All <em>S</em> are <em>P</em>
+
+          <br><br>
+
+          takes the form
+
+          <br><br>
+          <em>P</em> is predicated of all <em>M</em><br>
+          <em>M</em> is predicated of all <em>S</em><br>
+          ----<br>
+          <em>P</em> is predicated of all <em>S</em><br>
+
+          <br><br>
+
+          "For if <em>A</em> is predicated of all <em>B</em>, and <em>B</em> of all
+          <em>C</em>, <em>A</em> must necessarily be predicated of all <em>C</em>"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-prior_analytics/1938/pb_LCL325.209.xml"><em>Prior Analytics</em> I.4.25b</a>).
+       
+           <br><br>
+		   
+		  We do not discuss the details in this course, but 
+		  Aristotle's theory of the syllogism is major achievement in the history of logic.
+	   </span>
+        In the physical works, Aristotle does not present demonstrations. These works are
+        investigations, not discussions of the demonstrations that constitute second philosophy, but the following example (which
+        has its basis in the Aristotelian idea that rational animal is the essence of
+        man) makes it a little clearer what a demonstration is:
+      </p>
+
+      <p class="subcontent">
+        Rational animals make discriminations in terms of sensation.
+        &nbsp;(All <em>M</em> are <em>P</em>) <br> Human beings are rational animals.
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        (All <em>S</em> are <em>M</em>) <br>
+        ----<br>
+        Human beings make discriminations in terms of sensation.
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(All <em>S</em> are <em>P</em>)
+      </p>
+
+      <p>
+        This demonstration displays some of the structure of human being. 
+        Human beings have a nature. 
+         This  nature is given
+        in the second premise that 
+        defines "what it is to be" a human. If material is organized in the form
+        specified in this definition, then this material is not a heap. It is
+        a human being, and it has the
+        power to make discriminations in terms of sensations. 
+        Every human beings has this power
+        because the organization of its material as a rational animal (and thus as a human being) organizes  it so that it has the
+        power to make discriminations in terms of sensations.
+      </p>
+	  
+	  <p>
+	    Notice that this way of trying to understanding natural bodies makes no mention of 
+		laws of nature.  Aristotle does not have the idea that there are laws that
+		govern and explain the behavior of all objects, irrespective of the kind to which these
+		objects belong. So this is one way Aristotle's world view is very different from ours.
+	  </p>
+
+      <h2>The Life of Contemplation</h2>
+
+      <p>
+        <label for="71-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-7" class="margin-toggle">
+        <span class="marginnote">
+
+         
+         
+        </span>
+        Given Aristotle's understanding of demonstrations, we can see
+        that he is following Plato by conceiving of the subject he pursues in the
+        physical works as  φιλοσοφία or "philosophy."
+      </p>
+
+      <p>
+         Plato, in the 
+        <em>Phaedo</em>, makes Socrates describe the φιλόσοφος  as someone who
+         devotes his life to knowledge of forms. So,  since physics is a 
+		 study of the forms of natural bodies,  Aristotle thinks of it as a kind of  φιλοσοφία.
+		 
+      </p>
+
+      <p>
+         Aristotle, though, thinks of physics as
+        "second" philosophy because the forms of natural bodies are
+        somehow second to the objects of study in πρώτη φιλοσοφία or "first philosophy." 
+        </p>
+        
+        <p>
+        To get straight on how Aristotle understands
+        this "secondness," it is necessary to take a closer look at 
+        how Aristotle understands forms and also how he understands existence more generally. 
+        </p>
+        
+        <p>
+        We will consider this in subsequent lectures as we consider more of what Aristotle thought.
+      </p>
+
+      <h2>Reason, Knowledge, and Induction</h2>
+      
+      <p>
+       One question we might ask about demonstrations is how we know what the essences are.
+      </p>
+
+      <p>
+        Aristotle explains this knowledge in a way he thinks corrects a mistake Plato made.
+        </p>
+        
+      
+
+      <p>
+        <label for="71-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-8" class="margin-toggle">
+        <span class="marginnote">
+         
+        </span>
+        Aristotle thinks that human beings naturally come to possess reason and the
+        knowledge that belongs to reason. This happens in a process he calls
+        "induction" (ἐπαγωγή). In this process,  humans acquire reason as they acquire certain basic concepts
+        about the world and the knowledge these concepts embody.
+      </p>
+      
+     <p>
+        We can see, then,  
+        in connection with the  Theory of Recollection in the Plato's <em>Meno</em> and <em>Phaedo</em>, that Aristotle accepts the epistemological
+        thesis about reason but denies the ontological thesis about the soul. 
+      </p>
+      
+      <p>  
+        We will think more about this and Aristotle's understanding of the soul 
+        in subsequent lectures.
+      </p>
+      
+      <h2>Thinking about Aristotle</h2>
+      
+      <p>
+      We have begun to see how Aristotle fits into the history of Ancient philosophy.
+      He supplies missing details in the thinking he knew from his time in Plato's Academy and tries to remove what he regards as its
+      mistakes and excesses. To understand how Aristotle does this, we began 
+       by considering what he
+      calls δευτέρα φιλοσοφία or "second philosophy."
+      
+      This approach has allowed us to identify some of Aristotle's thoughts, 
+       but it also raised questions
+      about what exactly these thoughts are.
+      
+      I try to answers these questions in the next lectures.
+      </p>
+     
+
+      <br><br>
+
+      <hr style="width:10%">
+      <p class="small">Perseus Digital Library
+
+        <br><br>
+
+        Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D142a"><em>Theaetetus</em></a>,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D17a"><em>Timaeus</em></a>
+
+        <br>
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)po%2Fdeicis">ἀπόδειξις</a>, apodeixis, noun, "showing forth, making known, exhibiting"
+
+        <br>
+        
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)cwteriko%2Fs">ἐξωτερικός</a> exōterikos, adjective, "outer"
+        (a comparative of <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*e%3Aentry+group%3D158%3Aentry%3De%29%2Fcw">ἔξω</a>, exō, adverb, "out")
+        
+        
+        <br>
+        
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)swteriko%2Fs">ἐσωτερικός</a>, esōterikos, adjective, "inner" (coined to correspond to ἐξωτερικός)
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=filosofi/a">φιλοσοφία</a>, philosophia, noun, "love of wisdom"
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsullogismo%2Fs">συλλογισμός</a>, noun, "computation, calculation"
+
+        <br><br>
+
+        Arizona State University Library:  Loeb Classical Library:
+        <br>
+        Aristotle,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL325/1938/volume.xml"><em>Categories</em></a>,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL325/1938/volume.xml"><em>On Interpretation</em></a>,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL325/1938/volume.xml"><em>Prior Analytics</em></a>,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL391/1960/volume.xml"><em>Posterior Analytics</em></a>,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL228/1957/volume.xml"><em>Physics</em></a>
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small">
+        <label for="71-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-9" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        "Aristotle wants to hold on to the metaphysical primacy of objects, natural
+        objects, living objects, human beings. He does not want these to be mere
+        configurations of more basic entities [as they are for the inquirers into
+        nature], such that the real things turn out to be these more basic entities. But
+        to look at an object just as the configuration of material constituents
+        transiently happen to enter into is to look at the material constituents as the
+        more basic entities"
+        (Michael Frede, "On Aristotle's Conception of the Soul," 146. <em>Essays on Aristotle's De Anima</em>, 93-107).
+
+          <br><br>
+
+        "Horses are a kind of beings, and camels are a different
+        kind of beings, but neither horses nor camels have a distinctive way of being,
+        peculiar to them; they both have the way of being of natural substances..., as
+        opposed to, e.g., numbers which have the way of magnitudes..."
+        (Michael Frede, "The Unity of General and Special Metaphysics: Aristotle's Conception of
+        Metaphysics," 85-86. <em>Essays in Ancient Philosophy</em>, 81-95).
+
+        
+        <br><br>
+
+        "In [<em>Posterior Analytics</em>] B19, the crucial word 'logos' [λόγος],
+        finally does occur, namely in 100a2.
+
+        <label for="71-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-10" class="margin-toggle">
+        <span class="marginnote">
+          "[S]o that some come to have reason (λόγον) ... and others not"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-posterior_analytics/1960/pb_LCL391.257.xml"><em>Posterior Analytics</em> II.19.100a</a>).
+
+          <br><br>
+
+          The Loeb translator (in the link) obscures the point.
+        </span>
+        It is used to refer to precisely the disposition of the mind or soul in virtue
+        of which, or perhaps rather in which, we know first principles, and he talks
+        of this disposition as something we come to acquire. I infer from this, though
+        the conclusion seems striking and surprising, that Aristotle assumes that we
+        are not born with reason, but acquire it, and that, in Aristotle's view, to
+        have reason, to be fully rational or reasonably, is know first principles"
+        (Michael Frede, "Aristotle's Rationalism," 169. <em>Rationality in Greek Thought</em>, 157-173).
+        <label for="71-11" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-11" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        "Aristotle quite explicitly says (<em>APo</em>. B19.100a2) that reason only
+        comes into being as we acquire the appropriate concepts of things and thereby
+        the knowledge of things and their principles whose mastery of these concepts
+        embodies"
+        (Michael Frede, "Introduction," 11. <em>Rationality in Greek Thought</em>, 1-28).
+
+        <br><br>
+
+        <label for="71-12" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="71-12" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        "Aristotle's own view seems to be that to recognize reason as something apart
+        from perception would involve a recognition of the intellect (νοῦς) with its
+        distinctive active power to grasp terms or universals and thus the basic terms
+        and the immediate truths about them from which all other scientific truths can
+        be deduced, a power which, though (at least in the case of human beings)
+        causally linked to, and in a way based on, perception, nevertheless
+        epistemologically is an independent source of knowledge, in fact the source of
+        all knowledge properly speaking"
+        (Michael Frede, "An Empiricist View of Knowledge: Memorism," 236.
+        <em>Companions to Ancient Thought</em>  1. <em>Epistemology</em>, 224-250).
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter72.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="aristotle_readings.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics through the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!</h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

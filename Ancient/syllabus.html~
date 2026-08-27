@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    #image {
+      float: left;
+      padding: 0 10px 0 0px;
+    }
+  </style>
+
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>History of Ancient Philosophy | PHI 328 | Syllabus</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+  
+      
+    
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZX490J0WPX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ZX490J0WPX');
+</script>
+  
+</head>
+
+<body>
+  <article>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" src="?" alt="?">
+      <div id="caption"></div>
+    </div>
+
+    <h1>History of Ancient Philosophy </h1>
+    <p class="subtitle">PHI 328. Syllabus. Welcome to the Course!</p>
+
+    <section>
+
+      <p>
+        <label for="syll-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="syll-1" class="margin-toggle">
+        <span class="marginnote">
+          At Arizona State University, PHI 328 (History of Ancient Philosophy) satisfies a requirement for the
+          Philosophy BA and satisfies the <b>H</b> (historical awareness) and <b>HU</b>
+          (humanities, arts and design) core areas in the
+          <a href="https://catalog.asu.edu/ug_gsr">General Studies Requirement</a> for  a baccalaureate degree.
+
+          <br><br><br><br>
+
+          The dates that mark the beginning and end of Ancient philosophy are
+          conventional. In 585 BCE, a solar eclipse occurred that Thales of Miletus
+          predicted. In 529 CE, to protect the Empire from corruption, the Christian
+          Emperor Justinian prohibited pagans from teaching.
+
+          <br><br>
+
+          <img src="runners.jpg" class="myImg" alt="Terracotta Panathenaic Prize Amphora">
+
+          <br>
+
+         
+          <a href="https://www.metmuseum.org/toah/works-of-art/14.130.12/">Terracotta Panathenaic prize amphora</a>.
+          It is attributed to the Euphiletos Painter and dated to about 530 BCE. The image is of the reverse.
+          <br><br>
+          A "stadion"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsta%2Fdion">στάδιον</a>) 
+          is 600 Greek feet and the distance of a foot-race. The most famous  was on a track in the
+          sanctuary of Olympia where the Olympic Games were held
+          (Pausanias, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0160%3Abook%3D5%3Achapter%3D8%3Asection%3D1"><em>Description of Greece</em> 5.8.1</a>).
+          The word for the race came to be used for the track and seats for spectators. The word 'stadium' descends from this use.
+          <br><br>
+
+          The Panathenaic amphorae contained olive oil and were given to victors in
+          the Panathenaic Games.
+
+          
+
+          The oil was from a sacred grove of olive trees in the Academy,
+          a place
+          Socrates would later frequent 
+          and where Plato founded a school (Plato,  <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0176%3Atext%3DLysis%3Asection%3D203a">Lysis 203a</a>).
+
+          <!--  
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=*)akadh/meia">Ἀκαδήμεια</a>)
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=*lu/keion">Λύκειον</a>)
+           (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3D*panaqh%2Fnaia">Παναθήναια</a>)
+       
+        
+        -->
+
+          It was an area of land about a mile northwest of Athens
+          (Pausanias,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Paus.%201.29&lang=original"><em>Description of Greece 1.29</em></a>). It 
+          took its name from Academus, a mythical hero who was the
+          object of a cult
+          (Plutarch, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Thes.%2032&lang=original"><em>Theseus</em> 32</a>;
+          Diogenes Laertius, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_iii_plato/1925/pb_LCL184.283.xml?result=30&rskey=E27Nrb"><em>Lives of Philosophers</em> III.7</a>).
+
+          <br><br>
+          
+           The Greek adjective
+		  <a href="http://www.perseus.tufts.edu/hopper/morph?l=a%29kadhmiko%2Fs&la=greek&can=a%29kadhmiko%2Fs0&prior=%C4%83c%C4%83d%C4%93m%C4%ADcus&d=Perseus:text:1999.04.0059:entry=academicus&i=1#lexicon">ἀκαδημικός</a> 
+    	means
+        "of the Academy, Academic." The word 'academic' is one of its descendants.
+          
+          <br><br>
+
+         The English  noun 'cult' comes from the Latin
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcultus2"><em>cultus</em></a> ("a laboring at, care, cultivation"). 
+          Religion or  
+          
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=religio"><em>religio</em></a> in the Ancient world
+          is the "cultivation of the gods" (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_natura_deorum/1933/pb_LCL268.131.xml"><em>On the Nature of the Gods</em> II.8</a>,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_natura_deorum/1933/pb_LCL268.193.xml">II.72</a>).
+
+          <br><br>
+
+          In a siege of Athens in 87-86 BCE, the Roman general Sulla "laid hands upon
+          the sacred groves, and ravaged the Academy, which was the most wooded of the
+          city's suburbs, as well as the Lyceum"
+          (Plutarch, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0064%3Achapter%3D12%3Asection%3D3">Sulla 12</a>).
+
+          <br><br>
+
+          The Lyceum 
+          was the site of the school Aristotle founded.
+
+          <br><br>
+
+          The Panathenaea
+          (the Greater and the Lesser) were festivals the
+          Athenians hosted in honor of the goddess Athena. They celebrated the Greater Panathenaea 
+          every four years, in the third year of the Olympiad. (They
+          thought of it as a
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dpentethri%2Fs">πεντετηρίς</a>
+          (a festival celebrated "every five years") because they counted inclusively:
+          "Festival . 2 . 3 . 4 . Festival.")
+
+          <br><br>
+
+          "[The politician Cimon] was the first to beautify the city [of Athens] with the so-called liberal
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3De)leuqe%2Frios">ἐλευθερίοις</a> = "fit for a free man")
+          and elegant resorts which were so excessively popular a little later [in the
+          time of Plato and Aristotle], by planting the market-place with
+          <a href="https://en.wikipedia.org/wiki/Platanus_orientalis">plane trees</a> [Old World sycamores], and by converting
+          the Academy from a waterless and arid spot into a well watered grove, which he
+          provided with clear running-tracks and shady walks"
+          (Plutarch,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0017%3Achapter%3D13%3Asection%3D8"><em>Cimon</em> 13.8</a>).
+
+            <br><br>
+
+          The adjective ἐλευθέριος translates into Latin as
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dliberalis1">liberalis</a>.
+        
+          
+          <br><br>
+
+          "The first plane-trees that were spoken of in terms of high admiration were
+          those which adorned the walks of the Academy"
+          (Pliny the Elder,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D12%3Achapter%3D5"><em>Natural History</em> XII.5)</a>.
+
+        
+         <br><br>
+
+          Cimon (6th to 5th century BCE) was an Athenian politician and general. He was
+          involved in the rebuilding of Athens after the Persians destroyed it 
+          in 480 BCE in the Greco-Persian Wars.
+
+          <br><br>
+
+          Marcus Tullius Cicero, 106-43 BCE. <br> Toward the end of his
+          life, Cicero wrote a series of works to present the philosophy of the schools in his native
+          Latin.
+
+          <br><br>
+
+          Pliny the Elder, Roman author and naturalist, 1st century CE. His nephew (Pliny
+          the Younger)
+          <a href="http://www.attalus.org/old/pliny6.html#16">reports</a>
+          in his <em>Letters</em> that Pliny the Elder died in the pyroclastic surge in
+          the eruption of Vesuvius in 79 CE.
+
+          <br><br>
+
+          Pliny the Younger (1st to
+          2nd century CE), Roman Lawyer and Imperial Magistrate under the Roman Emperor Trajan. 
+          <br><br>
+          
+          In <a href="http://www.attalus.org/old/pliny10b.html#96"><em>Letter</em> X.96</a>, a letter Pliny writes in 112 CE,
+          he reports his encounter with Christians and asks Trajan how he should deal with their refusal  
+          to participate in the imperial cult that gave the emperor divine status. 
+
+          <br><br>
+
+          Plutarch, Platonist, 1st to 2nd century CE.
+
+          <br><br>
+
+          Pausanias, traveler and geographer, 2nd century CE.
+
+          <br><br>
+
+          Diogenes Laertius, a biographer, 3rd century CE.
+
+          <br><br><br><br>
+
+          <img src="Terracotta_Panathenaic_prize_amphora_MET_GR147.jpg" id="image" alt="vase">
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)mforeu/s">ἀμφορεύς</a>, <br>amphoreus, noun, "two-handled jar with a narrow neck."
+
+          <br><br>
+
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)mfi%2F">ἀμφί</a> ("on both sides") <br>+<br>
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dforeu%2Fs">φορεύς</a> ("carrier"))
+
+          <br><br><br> <br><br><br> <br><br><br>
+
+          Vincent van Gogh, <a href="https://www.clevelandart.org/art/1947.209">Large Plane Trees</a>, 1889.
+        </span>
+        Ancient philosophy refers to the  
+        philosophical discussion in the Greek
+        and Roman world from 585 BCE to 529 CE. 
+        There are different ways to divide this period for study, but it is common for historians in Ancient philosophy 
+		  to divide the subject into three subperiods: the Presocratic Period, the Period of
+        Schools, and the Period of Scholarship and Syncreticism.
+      </p>
+      
+      <h2>Course Description</h2>
+
+      <p>
+        This course is in the history of philosophy. 
+        </p>
+        
+        <p>
+        The aim in the history of philosophy is 
+        not to solve philosophical problems. It is to understand what caused the Ancient philosophical tradition
+        and why it developed in the way it did.
+      </p>
+      
+       <p>
+        The focus in this course is
+        on
+        Socrates and  the reaction to him in 
+        Plato, Aristotle, and the Hellenistic philosophers (Epicurus, the Stoics, and the Academics). 
+        This takes us though the Presocratic Period and the Period of schools or the time 
+        from 585 BCE to 100 BCE.
+      </p>
+      
+      <!--
+         
+         In the 5th century BCE, when Socrates lived, about fifteen hundred cities with surrounding territories existed in  the Mediterranean and Black Sea regions.
+        Rarely did their territories exceed a hundred square miles or their populations number more than a few thousand. Their
+        economies were mostly agricultural. 
+     
+      </p>
+      
+      -->
+
+      <p>
+        The world during this time was very different from the one most of us know. The Ancient philosophers
+        did have our history, science, or technology, but
+         
+        the concern that most interested them is 
+        one we can appreciate. 
+        They wanted to understand the human condition. They wanted to understand the obstacles it poses for
+        living the best life a human being can live, and they wanted to understand what steps we can take to overcome these obstacles.
+        </p>
+        
+        <p>
+        We will try to understand what the Ancient philosophers had to say about these things.
+        </p>
+        
+      
+
+      <h2>Course Assignments</h2>
+
+      <p>
+        <label for="syll-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="syll-0" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        The letter grade (A+, A, A-, B+, B, B-, C+, C, D, E) for the course is a
+        function of the grade on 5 quizzes (50% of the total grade), 10 prompts (40%), and 5 debriefing
+        sessions (10%).
+      </p>
+
+      <p>
+        For each of the five modules in the course (Presocratics,
+        Socrates, Plato, Aristotle, Hellenistic Philosophers), there is a quiz. Each quiz consists of ten
+        multiple-choice questions. The questions are about basic facts. The quizzes are not timed, and they are open-book.
+      </p>
+
+      <p>
+        For each of the five modules in the course, there is a set of prompts. Your answers to
+        each prompt should be about one page in length. The grade for each answer is
+        <em>pass</em> or <em>fail</em>.
+      </p>
+
+      <p>
+        For each of
+        the modules in the course, there is  a debriefing session, These sessions provide you with the
+        opportunity to share your thoughts about the
+        reading in the module. 
+      </p>
+
+      <p>
+        The grades for the 5 quizzes (10 points each), 10 prompts (4 points each), and 5 debriefing
+        sessions (2 points each) determine the letter grade for the course: A+
+        (100-97), A (96-94), A- (93-90), B+ (89-87), B (86-84), B- (83-80), C+
+        (79-77), C (76-70), D (69-60), E (59-0).
+      </p>
+      
+    
+
+      <p>
+        There is no extra credit, but I am happy to help students with independent projects.
+      </p>
+
+      <p>
+        I do not accept late work unless the student provides a good reason. (If you are going
+        to submit work late, I accept more reasons as good reasons if you
+        contact me before the due date.) 
+        </p>
+        
+        <p>
+        I give incompletes  only
+        to accommodate serious illnesses and family emergencies.
+      </p>
+      
+       <p>
+      I am happy to work with Barrett students on  <a href="https://students.barretthonors.asu.edu/academics/honors-enrichment-contracts">Honors Enrichment Contracts</a>.
+     
+      </p>
+
+      
+      
+
+      <h2>Textbook and Readings</h2>
+
+      <p>
+        The textbook for the course is
+        <a href="book.html"><em>Ancient Greek Philosophy</em>: <em>From the Presocratics to the Hellenistic Philosophers</em></a>.
+        It is not required. You can rely completely on the lecture notes. 
+      </p>
+
+      <p>
+        The readings (linked through the lecture notes) are translations of some of the surviving texts. 
+	  </p>
+		
+	  <p>
+     These texts are the primary evidence we use to understand 
+		what the Ancient philosophers thought and why they had these thoughts.
+		We attribute certain thoughts to them and try to show that they had these thoughts given what they wrote.
+		Once we know what the Ancient philosophers thought, we try to understand why they had these thoughts.
+      </p>
+
+     
+
+      <h2>Course Lecture Notes and Videos</h2>
+
+      <p>
+        <label for="syll-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="syll-2" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        The <a href="toc.html">lecture notes</a> for the course extend and
+        sometimes correct the textbook. 
+        </p>
+        
+        <p>
+        The textbook is fixed in time. The lecture notes are not. They are works in progress. 
+        This is one of the great advantages of moving away from the old publishing model. 
+          </p>
+        
+        <p>
+        The lecture notes are for the course and  part of an effort to
+        make  Ancient philosophy more accessible. I rent a server to host the notes on
+        <a href="">history-of-ancient-philosophy.com</a>. 
+         
+      </p>
+      
+       <p>
+        I use Tufte CSS to style the lecture notes and this syllabus.
+        In this style, the center column holds the page and the right column holds the footnotes for the page.
+        Links are underlined, match the text in color, and do not change color on
+        mouseover or when clicked.
+      </p>
+      
+        <p>
+       In addition to the lecture notes, there are videos. In the videos, I present the material in a more
+       conversational style and show how to use some online resources for Ancient philosophy.
+       </p>
+      
+
+      
+      <p>
+       The lecture notes and videos provide a lot of information, and understanding all of it
+       is not necessary for doing well in this course. The prompts are available at the beginning of each module, 
+       and I will announce
+        what you need to 
+       know for the quizzes before they are due.
+      </p>
+      
+     
+      <p>
+      I am also available for meetings by zoom. Email me to set up a time.
+      </p>
+      
+     <br>
+       
+      
+
+      <h2>Contact Information</h2>
+
+      <p>
+        Thomas A. Blackson,
+        Philosophy Faculty<br>
+          School of Historical, Philosophical, and Religious
+        Studies<br>
+        <a href="http://www.asu.edu/tour/tempe/coor.html">Lattie F. Coor Hall</a>, room 3356<br>
+      
+        PO Box 874302<br>
+        Arizona State University<br>
+        Tempe, AZ. 85287-4302<br><br>
+        Email: <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">blackson@asu.edu</a><br>
+        Academic Webpage: <a href="../index.html">tomblackson.com</a><br><br>
+      </p>
+      
+      
+
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+      
+  
+
+     
+
+    </section>
+  </article>
+</body>
+</html>

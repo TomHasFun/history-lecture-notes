@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+ 
+  <meta charset="utf-8"/>
+
+  <meta name="generator" content="Bluefish 2.2.12" >
+
+  <title>The Stoic Theory of Knowledge</title>
+  
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+
+<article>
+
+    
+    <h1>The Stoic Theory of Knowledge</h1>
+    <p class="subtitle"></p>
+    
+    <section>
+    
+    <p>
+    The Stoics have answers to the questions (we saw in the last lecture) about knowledge and belief.
+    </p>
+    
+    <p>
+    <label for="lecture_2-0" class="margin-toggle">&#8853;</label>
+    <input type="checkbox" id="lecture_2-0" class="margin-toggle"/>
+    <span class="marginnote">
+    
+    <a href="https://plato.stanford.edu/entries/cicero/">Cicero</a> (106-43 BCE), <em>Stanford Encyclopedia of Philosophy</em>
+    
+    <br><br>
+    
+    <a href="https://plato.stanford.edu/entries/antiochus-ascalon/">Antiochus of Ascalon</a>, <em>Stanford Encyclopedia of Philosophy</em>
+   
+    <br><br>
+    Antiochus was not a Stoic, but he defended parts of Stoicism against the arguments of the Academics. Cicero
+    spent time with Antiochus and discussed philosophy with him. So did Lucullus.
+    
+    <br><br>
+    Lucullus (117-57 BCE) was a Roman general and statesman.
+    
+    </span>
+    Lucullus' speech (II.11-62) in Cicero's <em>Academica</em> allows us to begin to see these answers.
+    He speaks from the Stoic point of view. (Cicero's speech (II.64-147) in reply is from an Academic point of view.)
+    </p>
+    
+    <p>
+    
+    Lucullus' understanding of Stoicism comes from Antiochus.
+    </p>
+    
+    <p>
+    "The arguments I’m going to make aren’t mine. ...  I know the material, because I listened to [Antiochus] with my
+     mind free and with considerable interest, and heard him quite often
+     on the same subject" (<a href=""><em>Academica</em> II.10</a>).
+    </p>
+    
+    <br>
+    
+    <hr style="width:10%">
+       
+    <p>
+    &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.491.xml"><em>Academica</em> II.18</a>
+    </p>
+
+    
+    <p>
+     
+    <label for="lecture_2-1" class="margin-toggle">&#8853;</label>
+    <input type="checkbox" id="lecture_2-1" class="margin-toggle"/>
+    <span class="marginnote">
+    
+    Philo is an Academic. Zeno is the founder of Stoicism.
+    
+    <br><br><br>
+    
+    Cicero's Latin translations of Greek philosophical terms can be hard to keep straight. Here is 
+		a partial list with English translations.
+		<br><br>
+        
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=assensio">adsensio</a>, "assent" 
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=approbatio">approbatio</a>, "approval"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsugkata%2Fqesis">συγκατάθεσις</a>,  noun, "assent"
+
+     
+      <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=comprehensibilis">comprehensibilis</a>, "graspable" 
+      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*k%3Aentry+group%3D57%3Aentry%3Dkatalhpto%2Fs">καταληπτός</a>, adjective, "capable of being seized or grasped"     
+     
+       <br><br>
+         
+	     <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=cognitio">cognitio</a>,  "cognition"
+	    <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=comprehensio">comprehensio</a>, "grasp"
+       <br>
+       <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=perceptio">perceptio</a>, "taking in, receiving"
+       <br>
+       <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkata%2Flhyis">κατάληψις</a>,  noun, "seizing"
+	   
+	     <br><br>
+	    
+	     
+	  
+	      "...cognition (<em>cognitio</em>) or perception (<em>perceptio</em>) or, to translate literally,
+    grasp (<em>comprehensio</em>),
+    they call κατάληψις..."
+    (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.489.xml"><em>Academica</em> II.17</a>).
+    
+      
+    <!--
+       <br><br>
+	   
+	     "The cognitions (<em>cognitiones</em>) of things (which we may term comprehensions (<em>comprehensiones</em>) or perceptions
+       (<em>perceptiones</em>), or,
+      if these words are distasteful or obscure, καταλήψεις..."
+      (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_finibus_bonorum_et_malorum/1914/pb_LCL040.235.xml"><em>On Ends</em> III.17</a>).
+      
+      -->
+      <br><br>
+	  
+	 
+	  
+	  <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=impressio">impressio</a>
+	  <br>
+	  <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=visum">visum</a>
+	  <br>
+	  <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=visio">visio</a>
+	  <br>
+	  <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dfantasi%2Fa">φαντασία</a>, noun, "impression"
+	  <br><br>
+	  
+	  visum comprehendible
+	  <br>
+	  καταληπτικὴ φαντασία, "cognitive impression"
+	   
+	   <br><br>
+       
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=inscientia">inscientia</a>, "ignorance"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=ignorantia">ignorantia</a>, "want of information, ignorance"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da)%2Fgnoia%5E">ἄγνοια</a>, "want of perception, ignorance"
+      <br><br>
+	
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=opinio">opinio</a>, "opinion"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0058%3Aentry%3Ddo%2Fca">δόξα</a>, "belief"
+     
+    
+	  <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=sapientia">sapientia</a>, "wisdom"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=fro/nhsis">φρόνησις</a>
+     
+       <br><br>
+       
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=scientia">scientia</a>, "knowledge"
+     <br>
+     <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=e)pisth/mh">ἐπιστήμη</a>, "knowledge"
+     
+     
+       <br><br>
+      
+       <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0060%3Aentry%3Dcognitus">cognitus</a>, adjective, 
+       <br>
+       <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DI%3Aentry+group%3D24%3Aentry%3Dincognitus">incognitus</a>, adjective
+      
+      <br><br>
+      
+      
+	  
+	  <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=notio">notio</a>, "concept or notion"
+	  <br>
+	  <a href="">ἔννοια</a>, noun,
+	  <br>
+	  <a href="">πρόληψις</a>, noun, 
+	  
+	  <br><br>
+	  
+	   "By concept (<em>notio</em>) I mean what the Greeks call now ἔννοια, now πρόληψις. This is
+          an innate knowledge of anything, which has been previously grasped, and
+          needs to be unfolded"
+          
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-topica/1949/pb_LCL386.405.xml"><em>Topica</em> VII.1.31</a>).
+   
+   <br><br>
+      
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=virtus">virtus</a>, "virtue"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)reth/">ἀρετή</a>, "virtue"
+     
+     
+   
+    </span>
+     When Philo claimed that
+    nothing was graspable (this is how I translate ἀκατάληπτον) if it was as Zeno defined it—
+    i.e., as an impression (by now we are
+     used to this word for φαντασία) 
+     stamped and molded from its source in a way that it couldn’t be
+     from what wasn’t its source. (In our view, Zeno’s definition was absolutely correct: 
+     how can you grasp anything, in such a way that
+     you are quite confident that it is perceived or known, if something
+     false could be just like it?)—Well, when Philo weakens and does away
+     with this, he does away with the criterion of known and unknown.
+     The result is that nothing is graspable—so he ends up unintentionally back in 
+     the position he was trying to avoid. For this reason,
+     the purpose of my entire speech against the Academy is to retain the
+     definition Philo wanted to overturn. And if I fail to attain that, I will
+     concede that nothing can be perceived.
+    
+    </p>
+    
+    <hr style="width:10%">
+   
+   
+    
+     <p>
+        The Stoics think that animals and human beings have "impressions." 
+      </p>
+
+      <p>
+        "An impression is an imprint on the soul"
+        (Diogenes Laertius,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.155.xml?result=56&amp;rskey=4bPul9">45</a>)
+        that represents what impressed itself on the soul.  When, for example, someone says "I have the impression that the color of this
+        webpage is white," he has an impression whose content is the proposition
+        that the color of this webpage is white.
+      </p>
+
+      <p>
+        Impressions are not restricted to the sensory impressions. In adults, they
+        arise in thinking too.
+      </p>
+
+      <p>
+        Because they have reason, impressions in adults are articulated in terms of
+        concepts. The adult sees and thinks of things as things, a shade of white as a
+        shade of white, a human being as a human being. 
+		</p>
+		
+		<p>
+		Animals and children lack
+        reason. Their impressions somehow represent in terms of images.
+      </p>
+
+      <p>
+        Unlike animals and children, adults can "assent"  to their impressions.
+        it. Assenting to an impression results in belief or knowledge in the
+        propositional content of the impression.
+      </p>
+      
+      <p>
+       Varro, in his speech in <em>Academica</em> I, also says that Zeno talked about impressions.
+      </p>
+      
+      <p>
+      "He considered sense-perceptions
+      to be compounds of a kind of externally induced ‘impact’—he called
+      this a φαντασίαν, but we can call it an ‘impression’ (and let’s hold on to
+       this term, since we’re going to need it often in the rest of our
+       conversation). But, as I was saying, he conjoined these—the impressions 
+       as received by the senses with the assent of our
+      minds, which he took to be voluntary and have its source in us"
+      (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml?result=1&rskey=PKT9ZM"><em>Academica</em> I.40</a>).
+      </p>
+
+      <p>
+         Among impressions, the Stoics distinguished what they called "cognitive impressions." 
+         
+      </p>
+      
+      <p>
+      In <em>Academica</em> II.18, Lucullus talks about cognitive impressions indirectly. He talks about whether
+      things are "graspable" or not. The Stoics think we grasp things when we have a cognitive impression of them.
+      
+      </p>
+      
+      <p>
+      Lucullus complaint about how Philo changed Zeno's definition is confusing. 
+      </p>
+      
+      <p>
+      The definition is of a cognitive impression. Lucullus says  he will concede that "nothing can be perceived" if he fails to defend this definition.
+      By "nothing can be perceived," he means that knowledge is impossible.
+      
+      </p>
+      
+      <p>
+      We will think more later about what this definition is and how Philo changed it.
+      </p>
+      
+      <p>
+       The Latin <em>percipi</em> in "can be perceived (<em>percipi</em>)" is the present passive infinitive of 
+    <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=percipio"><em>percipio</em></a>, 
+    which is a compound formed from  
+    <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dper1"><em>per</em></a> ("thoroughly") +‎ 
+    <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcapio1">capio</em></a> ("capture, seize"). 
+   This sense survives in English when someone is said to be "perceptive." Such a person grasps the facts ("sees" what is going on) in situations 
+   that often confuse others.
+      </p>
+      
+      <br>
+      
+      <hr style="width:10%">
+       <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.493.xml"><em>Academica</em> II.19</a>, 
+      <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.493.xml">II.20</a>, 
+      <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.495.xml">II.21</a>,
+      <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.495.xml">II.22</a>
+      
+      </p>
+      
+      <p>
+      Let’s start with the senses. ... In
+      my judgment, there is a great deal of truth in the senses, providing
+      they are healthy and properly functioning and all obstacles and impediments are removed. 
+      That’s why we often want the light changed
+       or the positions of the things we’re looking at, and we reduce or increase their distance 
+       from us and alter many conditions until our vision itself provides the warrant for its own judgment. 
+       The same goes for sounds, smells, and flavours. So none of us would demand keener
+       judgment in any of the various senses. (19)
+       </p>
+
+       <p>
+       But if you add the practice and skill that allow one’s eyes to
+       dwell on paintings or one’s ears on songs, can anyone fail to see the
+       power of the senses? There’s so much detail painters see in shadow and
+       relief that we don’t see! And so much detail in music escapes us that
+        practitioners in this field pick up on. (20)
+      </p>
+      
+      <p>
+       <label for="lecture_2-3" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="hellen_readings_2-3" class="margin-toggle"/>
+          <span class="marginnote">
+           "When a man is born, the Stoics say, he has the commanding-part of his soul like a sheet 
+      of paper ready for writing upon.  On this he inscribes each of his conceptions.  The first method
+      of inscription is through the senses.  For by perceiving something, e.g., white, they have a memory
+      of it when it has departed.  And when many memories of a similar kind have occurred, we then 
+      say we have experience.  For the plurality of similar impressions is experience.  Some conceptions 
+      
+      arise naturally in the aforesaid ways and undesignatedly, others through our own instruction and 
+      attention.  The later are called conceptions  only, the former are called 
+      preconceptions as well. Reason, for which we are called rational, is said to be 
+      completed from our preconceptions 
+      during our first seven years"  
+      (Pseudo-Plutarch, <a  href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0404%3Abook%3D4%3Achapter%3D11"><em>Placita</em> 4.11</a>).
+      
+      <br><br>
+    
+     Pseudo-Plutarch (2nd century CE) <em>Placita Philosophorum</em> (<em>Views of the Philosophers</em>) (once wrongly attributed to Plutarch) sets out five books of views of 
+       the philosophers on physics. Stobaeus (5th century CE) and Theodoret (5th century CE)
+        preserve parts of this same work.  Theodoret names  (the otherwise unknown) Aëtius  as the source.
+       
+      <br><br>
+      
+       The tradition of 
+       works of the views of the philosophers begins with Theophrastus, 
+       Aristotle's successor in the Lyceum. 
+       Diogenes Laertius lists "sixteen books of Physical Opinions" in the catalog of works he attributes 
+       to Theophrastus (<em>Lives of the Philosophers</em> V.2.48).
+        
+        </span>
+      [Next we grasp thing such as] ‘That is white’, ‘This is sweet’, ‘That is melodious’, ‘This
+      is fine-scented’, ‘This is rough’. This
+      comes from the mind rather than the senses. Next comes: ‘That is a
+       horse’, ‘That is a dog’. Then ...  ‘If something is human, it is a
+        mortal animal partaking in reason.’ It’s from this set <of impressions>
+       that our conceptions of things are stamped on our minds, and without
+       them there can be no understanding, investigation, or argument. (21)
+      </p>
+      
+       <p>
+       "But suppose there were false conceptions (I understood you to
+        use <em>notitias</em> for ἐννοίας). If our conceptions were
+        false or stamped on our minds from <true> impressions that couldn’t
+        be discriminated from false impressions, then how would we put
+        them to use? How would we see what was compatible with something
+        or incompatible with it? (22)
+        </p>
+        
+        <!--
+         <p>
+
+        How what art can there be not constituted not by
+        one or two but many perceptions? If you take that away, how
+        will you distinguish the expert from the layman? It’s no accident that
+         we call one person an expert and not another: we say this when we
+         see the one has retained what he has perceived and grasped and the other not. (22)
+         </p>
+         -->
+         
+         
+         
+          <hr style="width:10%">
+          
+          
+          
+          <p>
+          The Stoics thinks we are not born with reason. We develop it as we become adults.
+          </p>
+        
+        <p>
+        They also think that certain "conceptions" are essential to reason. This is a
+        little confusing, but the idea seems to be that when we have these conceptions of things, 
+        we know certain necessary  truths about how the world is.  Lucullus gives an example: "if something is human, then it
+        is a mortal animal partaking of reason."
+        </p>
+        
+        <p>
+        Experience enables us to have these truths, but we do not infer these truths from our experience.
+        Instead, because of what human beings are, we get these truths as part of what happens as we mature from 
+        children into adults.
+        </p>
+        
+        <p>
+        Why do human beings get conceptions that give them truths as opposed to falsehoods?
+        </p>
+        
+        <p>
+        Nature in its providence ensures this. It constructs us so that in the process of becoming 
+        adults, our experience transforms us so that 
+        we get reason and the conceptions that give us certain truths about how the world is.
+        </p>
+        
+        <p>
+        Lucullus thinks that this would not happen if there were no cognitive impressions.
+        </p>
+        
+        
+        <br>
+        
+           
+        <hr style="width:10%">
+        
+         <p>
+         &bull;  <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.497.xml"><em>Academica</em> II.23</a>
+        </p>
+    
+        
+       
+
+         <p>
+          <label for="lecture_2-4" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="lecture_2-4" class="margin-toggle"/>
+          <span class="marginnote">
+           "They say there is knowledge and opinion and, set midway between 
+     these two, cognition; and of these knowledge is the unerring and firm cognition which is 
+     unalterable by reason, and opinion is weak and false assent, and grasp is intermediate between 
+     these, being assent to a cognitive impression; and a cognitive impression, according to 
+     them, is one which is true and of such a kind as to be incapable of becoming false. And they say that 
+     knowledge is only in the wise, and opinion only in the fools, but cognition is 
+     shared alike by both, and it is the criterion of truth"
+     (Sextus Empricius, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.83.xml"><em>Against the Logicians</em> I.151</a>).
+     <br><br>
+     
+     
+     "These men, then,  assert that the criterion of truth is the cognitive impression"
+     (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.123.xml"><em>Against the Logicians</em> I.227</a>).     
+     <br><br>
+     
+     
+     "[A cognitive impression] being plainly evident  and striking, lays hold of us, almost by the very hair, 
+     as they say, and drags us off to assent, needing nothing else to help it to be thus impressive or 
+     to suggest its superiority over all others. For this reason, too, every man, when he is anxious 
+     to cognize  any object exactly, appears of himself to pursue after an impression of this kind—as, 
+     for instance, in the case of visible things, when he receives a dim impression of the real object. 
+     For he intensifies his gaze and draws close to the object of sight so as not to go wholly astray, 
+     and rubs his eyes and in general uses every means until he can receive a clear and striking 
+     impression of the thing under inspection" 
+     (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.137.xml"><em>Against the Logicians</em> I.257</a>).
+     
+      <br><br>
+     
+       
+      "[A]ccording to the Stoics the cognitive impression is judged to be cognitive by the 
+    fact that it proceeds from an existing object and in such a way as to bear the impress and stamp 
+    of that existing object; and the existing object is approved as existent because of its exciting 
+    a cognitive impression"
+    (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-ethicists/1936/pb_LCL311.473.xml"><em>Against the Ethicists</em> 183</a>).    
+    
+     
+          </span>
+         The study of the virtues also provides very strong confirmation that many 
+         things are perceived and grasped. We define 
+         knowledge as not just a grasp of something, but one that is
+         secure and immutable. Likewise for wisdom, the art
+         of life, which gives rise to the constancy of the wise. If their
+          constancy didn’t depend on any grasp or knowledge, 
+          I’d like to know how it comes to be and why the good
+          man resolves to endure every torture or be wracked by intolerable
+          pain rather than give up on an appropriate action or his word. Why
+          would he impose such heavy constraints as these on himself if he
+          didn’t rely on anything grasped, perceived or known that
+          would explain why this was fitting? It’s impossible for anyone to
+          value impartiality and fidelity so highly that there’s no punishment
+          he would refuse in order to maintain them, unless he has given his assent to <impressions> 
+          that can’t be false. (23)
+
+       
+       </p>
+       
+          <hr style="width:10%">
+          
+          <p>
+          Lucullus gives the Stoic definition of knowledge. It is a "grasp ... that is secure and immutable."
+          </p>
+          
+          <p>
+          A grasp consists in an assent to a cognitive impression. (The Stoics use κατάληψις for this grasp.)
+          We can describe the act of assenting to a cognitive impression as "cognizing" and of the result 
+          as a "cognition."
+          </p>
+          
+          <p>
+          The Stoics think of cognition as between opinion and knowledge. Opinions are true and false and are 
+          not secure. Cognitions are always true but not secure. Knowledge is both true and secure.
+          </p>
+          
+          <p>
+          What does "secure and immutable" mean here?
+          </p>
+          
+          <p>
+          Varro, in his speech in <em>Academica</em> I, helps us see the meaning.
+          </p>
+          
+          <p>
+          “Zeno didn’t put his trust in all impressions but only in those that
+          revealed their objects in a special way. Since this kind of impression
+           could be discerned just by itself, he called it graspable —Can
+           you bear this?<br> 
+           &nbsp;&nbsp;Of course, Atticus replied, how else could you
+           translate καταληπτόν?<br>
+           &nbsp;&nbsp;But once it had been received
+           and approved, he called it a grasp, like something
+           grasped by one’s hand. (In fact, that was his source for this term, since
+           no one had used this word for that kind of thing before. Zeno used a
+           lot of novel terms, but what he was saying was new, too.) ... 
+           And if it had been grasped in such a way that it
+           couldn’t be dislodged by reason, he called it knowledge, if
+          not, ignorance. The latter was also the source of opinion, which was
+          a weak condition covering false as well as unknown"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml?result=1&rskey=PKT9ZM"><em>Academica</em> I.41</a>).
+          </p>
+          
+          <p>
+          Reason cannot convince someone with knowledge to withdraw his assent.
+          </p>
+          
+          <p>
+          Socrates' interlocutors did not have knowledge. They thought they did, but he convinced them in dialectic that
+          their own beliefs committed them to the negation of what they asserted.
+          </p>
+       
+         <p>
+          The Stoics do not think that someone might have knowledge about some things but only opinions about others.
+          They think that only the wise have knowledge and that the wise have no opinions.
+         </p>
+         
+         <p>
+         This explains why they think someone with knowledge is not subject to refutation in dialectic.
+         </p>
+         
+         <p>
+			 	
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Q &nbsp;&nbsp; R &nbsp;&nbsp; S <br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;---------- <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;P &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not-P <br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-------------------- <br>
+			
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⊥	<br>
+		  
+		    
+		  </p>
+		  
+		  <p>
+		  In the case of the wise, because they have no false beliefs, the conditions for refutation in dialectic cannot be met.  
+		  </p>
+        
+        <p>
+        We, it seems, do not think of the wise as the Stoics did. Someone who is wise would know what to do in
+        situations that would confuse many of us, but we do not require them to have no false beliefs.
+        </p>
+        
+        <p>
+        We do not think of knowledge as the Stoics did either. For them, knowledge is exceedingly rare cognitive state. It is
+        present only in the wise, and they think that either no one or almost no one is wise.
+        </p>
+        
+       <br>
+
+      <hr style="width:10%">
+      
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.499.xml"><em>Academica</em> II.24</a>
+      </p>
+      
+      <p>
+       <label for="lecture_2-5" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="lecture_2-5" class="margin-toggle"/>
+          <span class="marginnote">
+          
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dappetitio">appetitio</a>, "a grasping at, reaching after"
+      <br>
+      <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=o(rmh/">ὁρμή</a>, noun, "impulse"
+      
+      <br><br>
+      
+      "impulsive impressions" (φαντασίαι ὁρμητικαί)
+      </span>
+      Here’s another obvious
+      point: something must be determined as the initial thing for wisdom
+      to follow when it begins to act, and that initial thing must be suited to
+      our nature. Otherwise our impulse (I mean this to translate ὁρμήν)—
+      which stirs us to action, i.e., to have an impulse towards the object of
+      our impression—can’t be moved. But we must first have an
+      impression of what moves our impulse, and believe it, and that can’t
+      happen if the object of our impression can’t be discriminated from
+       something false. So how can the mind be moved to have an impulse
+       if it doesn’t perceive whether the object of the impression is suited
+      to our nature or alien to it?  (24)
+      </p>
+      
+      <!--
+      <p>
+      “Here’s another point: if these Academic views are true, rea-
+son—the light and illumination of life, as we might call it—is entirely
+done away with. Will you persist in your perversity all the same? Rea-
+son provides the starting point for investigation and reason achieves
+virtue when it has strengthened itself by investigation; and investiga-
+tion is the impulse for apprehension, ending in discovery. But no one
+discovers what is false, nor can something that remains unclear be a
+discovery—rather it is when something that had been veiled (so to
+speak) has been revealed that it is called a discovery. Thus <reason>
+contains both the starting point for investigation and its result, i.e.,
+apprehension. That’s why proof (apodeixis in Greek) is defined a
+‘an argument from apprehended premises leading to something that
+wasn’t apprehended before.’ But if all impressions were the way the Academics say they
+are, so that they could just as well be false and no examination could
+discriminate them, how could we say that anyone had proved any-
+thing or discovered anything?
+
+(26)
+      
+      </p>
+      -->
+      <hr style="width:10%">
+      
+      <p>
+      The Stoics understand behavior in terms of "impulsive impressions." 
+      </p>
+      
+      <p>
+      The evidence for how this works is limited.
+      </p>
+      
+      <p>
+      Here is a possibility.
+      </p>
+      
+      <p>
+      Impressions are impulsive against the background of our beliefs about what is good and what is bad.
+      </p>
+      
+      <p>
+      <label for="lecture_2-6" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="lecture_2-6" class="margin-toggle"/>
+          <span class="marginnote">
+      The Stoic understanding of the good life is not what we might expect.
+      
+      <br><br>
+      
+      They believe that only wisdom is good. The Stoic sage is not confused about this. His
+      beliefs about what is good and what is bad are true. 
+      
+      <br><br>
+      
+      The Stoic sage thinks too that nature in its providence has arranged things so that things happen
+      in the world with the utmost wisdom. The sage, though, is not omniscient. So he does not
+      always know what will happen. He knows that  in general living things find food when they are hungry, 
+      recover from illness when they are ill, and so on. So, for example, when he gets sick, he
+      takes steps to recover. His impulses, though, are not excessive because he knows that 
+      his recovering or not is neither good nor bad. If it becomes clear to him that he is 
+      not going to recover, he is not upset. He knows that wisdom is the only good, and he now
+      understands that in his particular case the wisdom with which nature arranges things does
+      not include him recovering from his illness.
+      
+      <br><br>
+      
+      The Stoic sage, in living this way, experiences a joy the rest of us cannot match. We have false
+      beliefs about what is good and what is bad. We think, for example, that illness and death are bad.
+      So when this or other things we regard as bad happens to us or our loved ones, we are upset.
+      
+      </span>
+      This is  most straightforward to understand when these beliefs are false from the Stoic point of view. 
+      The belief that death is bad is an example. Suppose I believe this and in particular that my death is bad, and suppose
+      that I get the impression that I might die (because, say, I inadvertently
+      ate some poisoned food). This impression is alarming and deeply disturbing to me, and if I were assent to it 
+      (and thus form the belief that I might die), I would have
+      what the Stoics call an "excessive impulse" (ὁρμὴ πλεονάζουσα) to do what I can to prevent my death.
+      </p>
+      
+      <p>
+      Suppose, alternatively, that I have what the Stoics think are true beliefs about what is good and what is bad.
+      </p>
+      
+      <p>
+		I
+        understand, then, that nature in its providence arranges things so that in general
+        living things find food when they are hungry, recover from illness when they
+        are ill, and so on. I am not omniscient. So I do not know whether nature has arranged things so that
+        in my particular case  the cut will heal and I will not die, but given my understanding of the
+        arrangement in nature generally, I know that it is reasonable for me to try to avoid my death.
+        I am concerned, then, to take steps to avoid my death, but my
+        impulse is not excessive.
+      </p>
+      
+       <p>
+       It can be tempting to think the reasoning here has the following form:
+	  </p>
+	  
+    
+      
+      <p class="subcontent">
+        1. Nature has generally arranged things so that <em>P</em>’s are <em>Q</em>’s. <br>
+        2. I am a <em>P</em>.<br>
+        ----<br>
+        3. Nature has arranged things so that I am a <em>Q</em>.
+      </p>
+      
+      <p>
+       Note, though, that in this reasoning I believe something I may come to think is false if I get
+		new information that convinces me that my death is part of how nature in its providence arranges
+        things. I might notice that the poison is making me feel numb and this numbness is spreading rapidly. 
+		   I am  not upset if this happens because I don't have 
+        false beliefs about what is good and what is bad.
+        I do not think my death is bad.
+      </p>
+	  
+	  <p>
+	  The wise, though, according to the Stoics, do not have false beliefs.
+	  </p>
+	  
+	  <p>
+	  So how do the wise reason?
+	  </p>
+	  
+	  <p>
+	  Maybe there is an answer in the following story Diogenes Laertius reports:
+	  </p>
+      
+	  <p>
+	  "Sphaerus [a Stoic] went to Ptolemy Philopator at Alexander. One day there was  a discussion about whether a wise man would allow himself to be 
+	  guided by opinion, and when Sphaerus affirmed that he would not, the king, wishing to refute him, 
+	  ordered some pomegranates of wax to be set before him; and when Sphaerus was deceived by them, the 
+	  king shouted that he had given his assent to a false impression. But Sphaerus answered very neatly, 
+	  that he had not given his assent to the fact that they were pomegranates, but to the fact that it was 
+	  reasonable  (εὔλογόν) that they are pomegranates. And he pointed out that a cognitive impression and a reasonable impression 
+	  are different"
+	 
+	    (Diogenes Laertius, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D6"><em>Lives of the Philosophers</em> VII</a>.<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_6_sphaerus/1925/pb_LCL185.285.xml">177</a>).
+
+	  </p>
+	  
+	   <p>
+	  What is the view here?
+	  </p>
+	  
+	  <p>
+	  The "reasonable impression" seems to be the impression <em>that it is reasonable that these things I see are pomegranates</em>.
+	  </p>
+	  
+	 
+	  
+	  <p>
+	  This impression is not opinion. So it must be knowledge.
+	  </p>
+	  
+	  <p>
+	  Is this impression cognitive?
+	  </p>
+	  
+	  <p>
+	  The text can suggest it is not, but it must be cognitive if the assent is knowledge. 
+	  </p>
+	  
+	   
+	  <p>
+	  So maybe the point Sphaerus makes is that although not every impression with the propositional
+	  content <em>that it is reasonable that these things I see are pomegranates</em>
+	  is cognitive, the one to which he assented was cognitive.
+	  </p>
+	  
+      
+      <br>
+      
+     <hr style="width:10%">
+      
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.565.xml"><em>Academica</em> II.77</a>
+   
+      </p>
+      
+      <p>
+      None of Zeno’s predecessors had ever explicitly formulated, or even
+      suggested, that no one should hold opinions—and not
+      just that they could, but that doing so was necessary for the wise man.
+       Arcesilaus thought that this view was both true and honourable,
+       as well as right for the wise man. So he asked Zeno, we may suppose,
+      what would happen if the wise person couldn’t perceive anything,
+      but it was a mark of wisdom not to hold opinions. Zeno replied,
+      no doubt, that the wise person wouldn’t hold any opinions because
+      there was something that could be perceived. What was that? An impression,
+      I suppose. What kind of impression? Zeno defined it
+      thus: an impression from what is, stamped, impressed, and molded
+      just as it is. Arcesilaus went on to ask what would happen
+      if a true impression was just like a false one. At this point, Zeno
+      was sharp enough to see that no impression could be perceived
+      if one that came from what is was such that there could be one just like
+      it from what is not. Arcesilaus agreed that this was a good addition to
+      the definition, since neither a false impression, nor a true impression
+      just like a false one, could be perceived. So then he set to work with
+      his arguments, to show that there is no impression from something
+      true such that there could not be one just like it from something false. (77)
+      
+      
+      </p>
+      
+      <hr style="width:10%">
+      
+      <p>
+      Cicero is the speaker.
+      </p>
+      
+      <p>
+         <label for="lecture_2-7" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="lecture_2-7" class="margin-toggle"/>
+          <span class="marginnote">
+          "Since all things are non-graspable owing to the nonexistence of the Stoic criterion, 
+          the wise man will opine if he assents; for when nothing is graspable, 
+          if he assents to anything he will be assenting to what is not graspable, 
+          and assent to this is opinion. So that if the wise man is among the assenters, 
+          he is among those who opine. But the wise man, to be sure, 
+          is not among those who opine (for, according to them [the Stoics], opinion is a mark of folly and a cause of error); 
+          therefore the wise man is not among assenters. And if this be so, he will necessarily 
+          refuse assent in all cases. But to refuse assent is nothing else than to suspend judgement; 
+          therefore the wise man will in all cases suspend judgement"
+          (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.85.xml?result=2&rskey=Sbcs2c"><em>Against the Logicians</em> (<em>M</em>.VII) I.156</a>).
+          
+          </span>
+      The Stoic view is surprising. They think that holding opinions is irrational. 
+      </p>
+      
+      <p>
+      Cicero says that Arcesilaus thought this Stoic view is true. We may doubt this. 
+      Arcesilaus is engaging in dialectic. 
+      </p>
+      
+      <p>
+      The dialectic itself looks pretty unrealistic. 
+      </p>
+      
+      <p>
+      The important point is the Stoics commit themselves to the existence of cognitive impressions.
+      </p>
+      
+      <p>
+      Zeno's definition of these impressions is confusing to think about. 
+      </p>
+      
+      <p>
+      A cognitive impression, first of all, is "from what is, stamped, impressed, and molded just as it is."
+      </p>
+      
+      <p>
+      This means, it seems, that the propositional content of the impression is true. 
+      </p>
+      
+      <p>
+      Suppose I get
+      an impression that Socrates is approaching and that in fact Socrates is approaching. His approaching
+      stamps and impresses itself on me as my impression that Socrates is approaching. 
+      </p>
+      
+      <p>
+      If, alternatively, I get an impression that Socrates is approaching but in fact the person approaching is not
+      Socrates but someone I mistook for him, then what give me my impression is not his approaching.
+      </p>
+      
+      <p>
+      A cognitive impression, then, is true. This is the first part of the definition.
+      </p>
+      
+      <p>
+      The second part is that a cognitive impression is "such that there could [not] be one just like it from what is not."
+      </p>
+      
+      <p>
+      This second part of the definition of a cognitive impression is harder to understand than the first.
+      </p>
+      
+      <p>
+      Suppose that when I get an impression that Socrates is approaching, the light is not good and he
+      is pretty far away. The impression is true. He is approaching, but it seems that I easily might
+      have been wrong. 
+      </p>
+      
+      <p>
+      So there are two cases. The first is the actual case. In it, I have a true impression that Socrates is approaching. 
+      The second case is what could have happened. In it, I have a false impression that Socrates is approaching. 
+      There are, then, two impressions (one actual, one possible) 
+      with the same propositional content (that Socrates is approaching). If the possible impression is "just like"
+      the actual impression, the actual impression is true but not cognitive.
+      </p>
+      
+     <p>
+      What does "just like" mean here?
+     </p>
+     
+     <p>
+     We will think about this more when we look the Academic arguments "to show that 
+     there is no impression from something true such that there could not be one just like it from something false."
+     </p>
+      
+      <br>
+      
+      
+      <hr style="width:10%">
+      
+      <p>
+      &bull; <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.653.xml"><em>Academica</em> II.145</a>
+      </p>
+      
+      <p>
+      Yes, but you
+      deny that anyone knows anything, except the wise. Zeno used
+      to demonstrate this with gestures. When he had put his hand out flat
+       in front him with his fingers straight, he would say that an impression is
+       like this. Next, after contracting his fingers a bit, he would say that assent is like this.
+       Then, when he had bunched his hand up to make a fist, he would say
+       that that was a grasp. (This image also suggested
+       the name he gave to it, κατάληψιν, which hadn’t been used
+         before.) 
+         
+          <label for="lecture_2-7" class="margin-toggle">&#8853;</label>
+          <input type="checkbox" id="lecture_2-7" class="margin-toggle"/>
+          <span class="marginnote">
+        
+           "It oftener happens that a mule brings forth a colt than that nature
+        produces a wise man"
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_divinatione/1923/pb_LCL154.439.xml"><em>On Divination</em> II.28.61</a>).
+     
+		<br><br>
+		
+		"According to [the Stoics], ... <!--virtue and vice are the only things there are, in the case, good, in
+        the other, bad, and none of the other living creatures is able to admit of either; and-->
+        of men the greatest number are bad, or rather there are one or two whom they speak of as
+        having become good men as in a fable, a sort of incredible creature as it were and contrary
+        to nature and rarer than the Ethiopian phoenix; and the others are all wicked and are so 
+        to an equal extent, so that there is no difference between one and another, and all who
+        are not wise are alike mad"
+        (Alexander of Aprodisias, <em>De fato</em> XXVIII).
+        
+        <br><br>
+        
+        For the Ethiopian phoenix, see Herodotus, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D73%3Asection%3D1"><em>Histories</em> II.73.1</a>
+        and
+        
+        Pliny the Elder, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Plin.%20Nat.%2010.2&lang=original"><em>The Natural History</em> X.2</a>.
+         </span>
+         Finally, when he had put his left hand on top, squeezing his
+       fist tight with some force, he would say that knowledge was
+       like that: a state none but the wise enjoyed—though as for who is or
+       ever was wise, even they aren’t in a rush to say. (145)
+      </p>
+      
+      <hr style="width:10%">
+      
+      <p>
+      Cicero is the speaker here.
+      </p>
+      
+      <p>
+      The Stoics think that we have impressions. If the impression is cognitive,
+      assent to it results in a grasp or cognition. Knowledge is cognition that
+      no rational means can force one to withdraw his assent. 
+      </p>
+      
+      <p>
+      Only the wise have knowledge.
+      </p>
+      
+      <p>
+      The wise are extremely rare. Most of us are fools.
+      </p>
+      
+    
+    <br> <br> <br><br>
+    
+     
+
+      
+      <p class="hr">
+      <br>
+      <a href="https://history-of-ancient-philosophy.com/Ancient_topic_4/lecture_3.html"><img class="right" src="../moveon.gif" alt="move on"></a>
+      <a href="https://history-of-ancient-philosophy.com/Ancient_topic_4/lecture_1.html"><img class="left" src="../goback.gif" alt="go back"></a>
+
+      <div id="copyright">
+        <h5><a href="syll.html">Syllabus</a><br>
+        
+        <br>
+        <br>
+        <br>
+       
+        <a href=
+        "mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>
+        are welcome!</h5>
+      </div>
+      
+      
+      <br>
+
+      <p class="hr"></p>
+      
+      <h4 id="last_line"></h4>
+      <script src="../lastLine.js"></script>
+
+
+      
+    </section>
+  </article>
+</body>
+</html>

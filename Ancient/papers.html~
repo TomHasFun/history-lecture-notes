@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>PHI 328 | Writing Prompts</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="tom" >
+</head>
+
+<body>
+  <article>
+
+    <h1>Writing Prompts</h1>
+    <p class="subtitle">PHI 328. History of Ancient Philosophy</p>
+
+    <section>
+
+      <p>
+        The answers to the writing prompts are graded on a <em>pass/fail</em> basis.
+      </p>
+
+      <p>
+        There are ten prompts (two for the Presocratics, one for Socrates, three for
+        Plato, three for Aristotle, and one for the Hellenistic Philosophers).
+      </p>
+     
+
+      <p>
+        To <em>pass</em>, you must turn in your answer on
+        time. In general, without prior arrangement, I do not accept late work. 
+        You must answer 
+        all parts of the prompt, 
+        and your  answer must be understandable to someone who does not already know the answer.
+        <label for="papers-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="papers-3" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+        Take these instructions seriously. The grade you receive is final. You are not be permitted to rewrite your answer.
+      </p>
+      
+      
+      
+      <p>
+       You are free to post questions about the prompts that are not simply requests for the answer. 
+	   It is difficult to write coherently about
+       something you do not understand.
+      </p>
+
+      <br>
+
+      <p><b>An Example Passing Answer to the First Prompt</b></p>
+
+      <p>
+             I provide an <a href="answer_1.html">example passing answer</a> to the first prompt  so that you can see what I expect.
+      </p>
+
+      <p>
+        This example answer  is not passing because it is 
+        the only correct answer to the
+        prompt. It is passing because it answers all parts
+        of the prompt, and is  understandable to someone who does not
+        already understand the philosophical and historical issues in the prompt.
+      </p>
+      
+      <p>
+        <label for="papers-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="papers-0" class="margin-toggle">
+        <span class="marginnote">
+       
+      </span>
+ 
+    
+         Everyone receives a <em>pass</em> as their grade for this first prompt. 
+          Do not submit an answer to it. For the module on the Presocratics, only submit an answer
+          to the second prompt.
+
+      </p>
+
+      <br>
+
+      <a id="assignment_1_2"></a>
+
+      <h2>Presocratics</h2>
+	 
+		 <p>
+		 1. <b>
+		 Explain the  new kind of understanding the Milesian inquirers tried to provide. 
+         In your answer, describe the external factors that led to the need for this new 
+         kind of understanding.  
+        </b>
+
+        <label for="papers-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="papers-2" class="margin-toggle">
+        <span class="marginnote">
+
+        </span>
+      </p>
+
+      
+
+      <p>
+        2. 
+        <b>
+		Explain Democritus's conception of reality. Explain how he understands the
+        objects (such as drops of rain) in the traditional conception of reality. Explain how he 
+		thinks that Thales and the Milesian inquirers into nature became confused about these objects. 
+		Explain why he thinks that although
+        these inquirers were confused, the
+        inquiry into nature itself is consistent with Parmenides's conclusion that
+        nothing comes into or goes out of existence.
+        </b>
+      </p>
+
+      
+
+      <a id="assignment_3"></a>
+
+      <h2>Socrates</h2>
+
+      <p>
+        3. 
+        <b> 
+		Explain how Socratic Intellectualism conceives of desire. In your answer, 
+        use an example to show what is supposed to happen
+        in the soul when someone acts. 
+		</b>
+      </p>
+
+      
+
+      <a id="assignment_4_5_6"></a>
+
+      <h2>Plato</h2>
+
+    
+
+      <p>
+        4. 
+        <b>
+		In the <em>Meno</em> and <em>Phaedo</em>, Socrates presents the
+         <em>Theory of Recollection</em>. 
+		 
+		 Explain this
+        theory. In your answer, be sure to explain the epistemological and
+        ontological theses. 
+         </b>
+      </p>
+
+      <p>
+       5. 
+       <b>
+       In Book IV of the <em>Republic</em>, Socrates presents the
+         <em>Tripartite Theory of the Soul</em>. 
+		
+		  Explain this theory and the
+        argument Socrates gives for it. In your answer, be sure to explain whether the Tripartite Theory of the Soul is 
+        consistent with the Socratic Intellectualism.
+        </b>
+      </p>
+      
+     
+
+      <p>
+        6. 
+        <b>
+        After the discussion in Book I of the <em>Republic</em> has ended in
+        perplexity, Socrates accepts a challenge from Plato's brothers to prove
+        that the just life is better than the unjust life. He gives several arguments
+        for this conclusion. One way to formulate the first is as follows:
+      </p>
+
+      <p>
+
+        <label for="papers-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="papers-1" class="margin-toggle">
+        <span class="marginnote">
+        <!--
+          Arguments have premises and a conclusion. The function of the premises is to
+          support the truth of the conclusion. An argument is <em>valid</em> just in
+          case its conclusion must be true if its premises are true. So if we reject
+          the conclusion of a valid argument, we must also reject at least one of the
+          premises.
+          
+          -->
+        </span>
+        
+        
+        &nbsp;&nbsp;&nbsp;1. &nbsp;In the just, the parts of the soul do their own jobs. <br>
+        &nbsp;&nbsp;&nbsp;2. &nbsp;In the unjust, the parts of souls do not do their own jobs. <br>
+        &nbsp;&nbsp;&nbsp;3. &nbsp;If (1) and (2) are true, then  the just are happier than the unjust.<br>
+        &nbsp;&nbsp;&nbsp;----<br>
+
+        &nbsp;&nbsp;&nbsp;4. &nbsp;The just are happier than the unjust.
+         
+      </p>
+
+      <p>
+         
+		Explain why Socrates thinks that premise (3) in this argument is true. In your answer, be sure
+        to explain what he thinks it is for the parts of the soul to do their own jobs.
+         </b>
+      </p>
+
+      
+
+      <a id="assignment_7_8_9"></a>
+
+      <h2>Aristotle</h2>
+
+     
+
+      <p>
+        7. 
+        <b>
+        In his <em>Posterior Analytics</em> and the <em>Metaphysics</em>, Aristotle
+        says that human beings do not have "reason" at birth (as Plato seems to have thought) 
+        but acquire it in a natural process that occurs as they mature into adults.   
+		 Set out the steps in the process Aristotle describes.
+      	</b>
+
+        <br><br>
+
+        8. 
+        <b>
+        In <em>On the Soul</em>, contrary to Plato, Aristotle thinks that the soul is the form of the body and 
+        that therefore it cannot exist apart from the body. Explain what Aristotle means.
+		</b>
+
+        <br><br>
+
+        9. 
+        <b>
+        In his <em>Metaphysics</em>,  Aristotle argues for
+        the existence of "the first unmovable mover" as a teleological cause of
+        change.
+        Set out the main lines of Aristotle's argument.
+		</b>
+      </p>
+      
+      <p>
+      10.
+      <b>
+      In his <em>Nicomachean Ethics</em>, Aristotle
+      </b>
+      </p>
+
+      <br>
+
+      <a id="assignment_10"></a>
+
+      <h2>Hellenistic Philosophers</h2>
+
+      <p>
+        11. 
+        <b>
+        Explain how the Stoics understand "knowledge." In your answer, be sure
+        to explain how they understand "impressions," "assent," "cognitive impressions,"
+       "cognition," and "opinion." 
+	   </b>
+      </p>
+
+      <br><br><br><br>
+
+      <p class="hr">
+        <br>
+        <a href="schedule.html"><img class="right" src="goback.gif" alt="move on"></a>
+        <a href="schedule.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes are derived from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers</em></a>, Blackwell 2010.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a> are welcome!
+        </h5>
+      </div>
+
+      <br>
+
+      <p class="hr"></p>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../lastLine.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

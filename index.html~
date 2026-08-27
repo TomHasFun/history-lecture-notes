@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/google.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+  <!--
+	<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+	-->
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#000000">
+  <meta name="msapplication-TileColor" content="#2d89ef">
+  <meta name="theme-color" content="#ffffff">
+
+
+  <meta charset="utf-8">
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>The History of Ancient Philosophy | Thomas A. Blackson</title>
+  <link href="tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="History of Ancient Philosophy">
+  <meta name="author" content="tom" >
+  
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VPDE6LNMHB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VPDE6LNMHB');
+</script>
+
+
+</head>
+
+<body>
+  <article>
+     
+    <h1>History of Ancient Philosophy</h1>
+     <p class="subtitle">Notes for understanding what the philosophers were thinking</p>
+    
+
+
+    <section>
+    
+    <br>
+    
+   
+    
+     <p> 
+      <a href="Ancient/syllabus.html">A History of Ancient Philosophy</a> 
+      <br>
+      This is a set of notes about the philosophical discussion in the Greek and Roman world that took
+      place in the period from roughly 585  to 100 BCE.
+      The focus is on Socrates and the reaction to him in Plato, Aristotle, Epicurus, the Stoics, and the Academics. 
+      </p>
+      
+   
+     
+     
+      <p>
+      <a href="Ancient_topic_2/syll.html">An Investigation into the Origin of the Notion of Free Will</a>
+      <br>  
+      This is a set of notes about the first six chapters of Michael Frede's 
+      <em>A Free Will</em>. Frede argues that no one had notions of the will or free will before the late Stoics.
+      The notes reconstruct his argument and raise a question about the notion of will he attributes to
+      Epictetus.
+      </p>
+      
+      <p>
+      <a href="Ancient_topic_4/syll.html">Hellenistic Epistemology</a>
+      <br>  
+      This is a set of notes about one of the most famous debates in the history of philosophy: the 
+      debate between the Stoics and the Academics about the nature and possibility of knowledge. 
+      The focus is historical. It is to understand what these philosophers thought and how their thoughts 
+      fit into the history of Ancient philosophy from Socrates to Sextus Empiricus.
+      </p>
+      
+      <br><br>
+      
+     
+      
+      <p>
+      These notes are far from perfect, but
+      I make them available because most of the information I have found online is not detailed
+      enough to explain what the Ancient philosophers thought.
+      </p>
+      
+      
+      
+      </p>
+      
+      <p>
+      If there are more online notes out there,
+      I am happy to post links to them here. 
+      </p>
+      
+      <p>
+      The ones I know are S. Marc Cohen's 
+        <a href="https://faculty.washington.edu/smcohen/320/320Lecture.html">notes</a>  for his 
+      Ancient philosophy course at the University of Washington
+      
+      
+      and Sally Haslanger's
+     
+       <a href="https://ocw.mit.edu/courses/24-200-ancient-philosophy-fall-2004/pages/lecture-notes/">notes</a> 
+      for her course at MIT. 
+      </p>
+      
+      <p>
+      Peter Adamson host a series of podcasts at <a href="https://www.historyofphilosophy.net/">History of Philosophy Without Any Gaps></a>.
+      </p>
+      
+      <p>
+      Susan Sauvé Meyer gives lectures on Ancient philosophy for Coursera, but they are walled.
+      </p>
+      
+      
+    
+ 		<br><br><br>
+
+      <hr style="width:50%">
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="lastLine.js"></script>
+      <script src="touchScreen.js"></script>
+      
+  
+
+   
+
+    </section>
+  </article>
+</body>
+</html>
+    

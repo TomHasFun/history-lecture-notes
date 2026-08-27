@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>Psychology | Becoming Like the Frist Unmovable Mover</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+</head>
+
+<body>
+  <article>
+  
+  <div id="myModal" class="modal">
+       <span class="close">&times;</span>
+       <img class="modal-content" id="img01" src="?" alt="?">
+       <div id="caption"></div>
+      </div>
+
+    <h1>The First Unmovable Mover</h1>
+    <p class="subtitle">Aristotle's Theory of the "For Something" in Nature</p>
+
+    <section>
+
+      <p>
+        <label for="83-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="83-1" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        Aristotle thinks that specific behavior (behavior common to the species) has a
+        teleological explanation. It happens "for something and because it is better"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-physics/1934/pb_LCL228.169.xml"><em>Physics</em> II.8.198b</a>).
+      </p>
+
+      <p>
+        In the case of reason, Aristotle thinks that human beings naturally acquire this thinking in
+        induction as they become adults. Nature, in this way, changes human beings so that they 
+        become like the first unmovable mover. Its
+        existence is good, and induction is a way human beings come to have an
+        existence like the existence of the first unmovable mover.
+      </p>
+
+      <p>
+        Aristotle develops his teleology against the background of Plato's
+        teleological explanations in the <em>Timaeus</em>. Aristotle, however, as has
+        become clear, is both Platonist and Platonic critic. He accepts the Platonist
+        framework but also tries to correct what he regards as Plato's mistakes.
+      </p>
+
+      <h2>Teleological Causation in Plato's Universe</h2>
+
+      <p>
+        <label for="83-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="83-2" class="margin-toggle" />
+        <span class="marginnote">
+          "[E]verything which becomes must of necessity become owing to some cause ....
+          [W]hen the artificer (δημιουργὸς) of any object, in forming its shape and
+          quality, keeps his gaze fixed on that which is uniform, using a model of this
+          kind, that object, executed in this way, must of necessity be beautiful; but
+          whenever he gazes at that which has come into existence and uses a created
+          model, the object thus executed is not beautiful. Now the whole heaven, or
+          cosmos, or if there is any other name which it specially prefers, by that let
+          us call it,—so, be its name what it may, we must first investigate concerning
+          it that primary question which has to be investigated at the outset in every
+          case,—namely, whether it has existed always, having no beginning of
+          generation, or whether it has come into existence, having begun from some
+          beginning. It has come into existence; for it is visible and tangible and
+          possessed of a body; and all such things are sensible, and things sensible,
+          being apprehensible by opinion with the aid of sensation, come into existence,
+          as we saw, and are generated. And that which has come into existence must
+          necessarily, as we say, have come into existence by reason of some cause. Now
+          to discover the maker and father (ποιητὴν καὶ πατέρα) of this universe were a
+          task indeed; and having discovered him, to declare him unto all men were a
+          thing impossible. However, let us return and inquire further concerning the
+          cosmos,—after which of the models did its architect construct it? ... [I]t is
+          clear to everyone that his gaze was on the eternal; for the cosmos is the
+          fairest of all that has come into existence, and he the best of all the
+          causes"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D28a"><em>Timaeus</em> 28a</a>).
+        </span>
+        In the <em>Timaeus</em>, Timaeus, not Socrates, leads the discussion. He "has
+        made it his special task to learn about the nature of the universe"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D27a"><em>Timaeus</em> 27a</a>).
+       In this discussion, Timaeus argues for the existence of a divine maker 
+       ("artificer" or "demiurge" (δημιουργός)) who is good and who arranges things so
+       that everything in the universe is as like himself as possible.
+      </p>
+
+      <p>
+        "He [the divine maker] was good, and in him that is good no envy arises ever
+        concerning anything; and being devoid of envy he desired that all should be,
+        so far as possible, like himself. This, then, we shall be wholly right in
+        accepting from men of wisdom as being above all the supreme originating
+        principle (ἀρχὴν) of becoming and the cosmos"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D29d"><em>Timaeus</em> 29d</a>).
+      </p>
+
+      <p>
+        <label for="83-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="83-3" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br>
+
+          "Let us conclude our discussion of the auxiliary causes that gave our eyes the
+          power they now possess. We must next speak of that supremely beneficial
+          function for which the god gave them to us. As my account has it, our sight
+          has proved to be a source of supreme benefit to us, in that none of our
+          present statements about the universe could ever have been made if we had
+          never seen any stars, sun or heaven. The ability to see the periods of
+          day-and-night, of months and of years, of equinoxes and solstices, has led to
+          the invention of number, and has given us the idea of time and opened the path
+          to inquiry into the nature of the universe. These pursuits have given us the
+          love of wisdom, a gift from the god to the mortal race whose value neither has
+          been nor ever will be surpassed. This is the supreme good our eyesight offers
+          us. ... The god invented sight and gave it to us so that we might observe the
+          orbits of intelligence in the universe and apply them to the revolutions of
+          our own understanding. For there is a kinship between them, even though our
+          revolutions are disturbed, whereas the universal orbits are undisturbed. So
+          once we have come to know them and to share their ability to make correct
+          calculations according to nature, we should stabilize the straying revolutions
+          within ourselves by imitating the completely unstraying revolutions of the
+          god"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D46e"><em>Timaeus</em> 46e</a>).
+        </span>
+        One way the divine maker ensures that human beings are like him, and thus are
+        good, is by ensuring that human beings have the sense of sight. Through this
+        sense human beings make themselves better by making their minds more
+        orderly. Timaeus thinks that seeing is part of a process that gives rise to
+        the love of wisdom and that ultimately transforms human beings so that their
+        thinking "imitat[es] the completely unstraying revolutions of the god." This god is the
+        universe. The universe is alive. The divine maker makes it as a soul within a body.
+      </p>
+
+      <h3>Teleology without the Divine Maker</h3>
+
+      <p>
+        The explanation of the "cosmos" in the <em>Timaeus</em> is difficult to understand in detail and paints a picture
+        of reality we no longer accept, but
+        it is clear that Timaeus's teleological explanation for why human beings
+        have the sense of sight is the immediate antecedent for Aristotle's idea that human beings acquire
+        reason for the sake of becoming like the first unmovable mover. 
+        </p>
+        
+        <p>
+        Aristotle takes the divine maker (but not the teleology) out of Timaeus's explanation.
+      </p>
+
+      <p>
+        In the <em>Metaphysics</em> XII, Aristotle argues that there can be no first
+        or last moment of time, that time is an attribute of change, and that the
+        ultimate cause of the changes that occur in the universe (such as the
+        development of reason in induction) must be free from the possibility of
+        change. Otherwise, Aristotle argues, "if its substance is potentiality,
+        there will not be eternal motion, since that which exists potentially may
+        not exist"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1071b"><em>Metaphysics</em> XII.1071b</a>).
+      </p>
+
+      <p>
+        This conception of time and change rules out a teleological
+        explanation of things in terms of divine maker understood on the model of 
+        a δημιουργὸς or "artificer" as Plato presents it in the <em>Timaeus</em>, but 
+        Aristotle does not conclude that 
+        teleological explanation itself impossible. In the place of the divine maker, 
+        Aristotle thinks that "the first mover, which
+        is immovable" (τὸ πρῶτον κινοῦν ἀκίνητον) is the starting-point for
+        teleological explanation.
+      </p>
+
+      <h2>Teleological Causation in Aristotle's Universe</h2>
+
+      <p>
+        <label for="83-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="83-4" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br><br>
+
+          The Fixed Stars:
+
+          <br><br>
+
+          Most of the visible objects in the night sky appear to move together in the same
+          relative arrangement night after night. These objects are the fixed stars. They
+          appear to lie on a spherical surface surrounding the earth and to rotate about
+          the north-south axis once per sidereal day.
+
+          <br><br>
+
+          A sidereal day is (a day relative to the stars) is the time it takes for the
+          earth to rotate once on its axis so that the fixed stars appear to return again
+          their prior locations. A sidereal day is about four minutes shorter than a solar
+          day.
+
+          <br><br>
+          
+          Stars rising seen looking to the East<br>
+          <img class="myImg" src="stars_rising_in_east.jpg" alt="stars rising in the East">
+    
+          
+          <br><br>
+
+          The Wandering Stars:
+
+          <br><br>
+
+          Relative to the fixed stars, some of the visible objects (the planets)
+          appear to change their position. They are the "wandering stars"
+          (ἀστέρες πλανῆται). In terms of spheres, their apparent motion is more
+          difficult to explain. One way to model the  motion is terms of nested spheres.
+
+          <br><br>
+
+          <img src="eudoxus_hippopede.gif" alt="">
+          
+          <br><br>
+          
+          Retrograde motion of Mars<br>
+          
+          <img class="myImg" src="retrogrademars2010.jpg" alt="retrograde apparent motion of Mars in 2010">
+        </span>
+        In the universe, as Aristotle seems to understand it, there is
+        <a href="aristotle_astrophysics.html">an outermost sphere </a>
+        with earth at its center. This outermost sphere is the sphere of the fixed stars
+        in the heavens.
+      </p>
+
+      <p>
+        Aristotle explains the motion of the fixed stars teleologically. These stars
+        move with a continuous circular motion, and the first unmovable mover is
+        the teleological cause of this motion. It causes this change in locations in the
+        fixed stars without itself changing in any way.
+      <p>
+
+      <p>
+        Just what Aristotle thinks happens in this causation is not completely clear,
+        but his idea seems to be that eternally moving in a circle is a behavior that
+        belongs to the fixed stars because this is the way their existence is like the
+        existence the first unmovable mover enjoys.
+      </p>
+
+      <h3>Argument for the First Unmovable Mover</h3>
+
+      <p>
+        Aristotle's argument for the first unmovable mover seems to proceed as follows.
+        </p>
+        
+        <p>
+        Because
+        motion is an attribute of time and there is no first or last moment of time,
+        there must be eternal and continuous motion. This motion is the circular
+        motion in which the fixed stars move and that we can see when we look to the heavens. This circular motion in which the fixed
+        stars move must have a cause, and because the motion is eternal and cannot
+        change, the cause must be "eternal and immutable." This cause is what Aristotle calls the first
+        unmovable mover.
+      </p>
+
+      <p>
+        "There must be some substance which is eternal and immutable. Substances are
+        the primary reality, and if they are all perishable, everything is perishable.
+        But motion cannot be either generated or destroyed, for it always existed; nor
+        can time, because there can be no priority or posteriority if there is no
+        time. Hence as time is continuous, so too is motion; for time is either
+        identical with motion or an affection of it. But there is no continuous motion
+        except that which is spatial, of spatial motion only that which is circular"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1071b"><em>Metaphysics</em> XII.7.1071b</a>).
+      </p>
+
+      <p>
+        "There is something which is eternally moved with an unceasing motion, and this
+        unceasing motion is circular motion. This is evident not merely from argument,
+        but also in fact [since we see the circular motion of the fixed stars]. The
+        first heaven [the celestial sphere in which the fixed stars are located], then,
+        must be eternal [so that there always was and will be the circular motion of the
+        fixed stars as the first heaven rotates from east to west], and something must
+        move it [so that it moves with circular motion]. And since that which is moved
+        and moves is intermediate, there must be a mover which moves without being
+        moved, being eternal, substance, actuality"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1072a"><em>Metaphysics</em> XII.7.1072a</a>).
+        "[Further, this] first mover, which is immovable (πρῶτον κινοῦν ἀκίνητον),
+        is one in formula and in number"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1074a"><em>Metaphysics</em> XII.7.1074a</a>).
+      </p>
+
+      <h3>The Realm Below the Sphere of the Heavens</h3>
+
+      <p>
+        In the realm below the heavens, natural bodies (such as human beings) have
+        ways other than continuous circular motion to becoming like the first unmovable mover.
+      </p>
+
+      <p>
+        Induction is an example. It is caused teleologically. A divine maker does
+        not arrange things so that human beings have the sense of sight and thus that
+        their thinking becomes like "the completely unstraying revolutions of the
+        god." Instead, for Aristotle, acquiring reason in induction is a way human
+        existence naturally becomes like the existence of the first unmovable mover.
+        Acquiring reason and its knowledge is a step in the direction of the
+        "contemplation" (θεωρία) that characterizes the life and existence of the
+        first unmovable mover.
+      </p>
+
+      <p>
+        "Such, then, is the starting-point upon which the heaven and nature depend.
+        Its life is like the best which we temporarily enjoy. It must be in that state
+        always, which for us is impossible.... Actuality is thought to be the
+        intellect (νοῦς) the divine possesses, and contemplation (θεωρία) is that
+        which is most pleasant and best. ... If, then, the state the god (ὁ θεὸς)
+        always enjoys is as great as that which we enjoy sometimes, it is marvelous;
+        and if it is greater, this is still more marvelous. Nevertheless it is so.
+        Moreover, life belongs to god. For the actuality of intellect is life, and god
+        is that actuality; and the essential actuality of god is life most good and
+        eternal. We hold, then, that god is a living being, eternal, most good"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D12%3Asection%3D1072b"><em>Metaphysics</em> XII.7.1072b</a>).
+      </p>
+
+      <h2>The Forms of Natural Bodies</h2>
+
+      <p>
+        The form of a natural body is thus not just an organization of material. It is
+        an organization so that there is a natural body that, as much as the material
+        allows, has an existence that resembles the existence of the first unmovable
+        mover, an existence that is "most good."
+      </p>
+
+      <p>
+        One organization is the form of a human being. Human beings, because of
+        their forms, naturally develop reason as they become adults. This development
+        is good for them, and it is not a coincidence that they develop reason as
+        they mature and that the development of reason is good for them. It is
+         part of understanding what a form in matter is, according to Aristotle, that 
+         the first unmovable mover exists and is the teleological cause of regularities in nature.
+      </p>
+
+      <p>
+        <label for="83-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="83-5" class="margin-toggle" />
+        <span class="marginnote">
+         "First, then, we must speak of food and reproduction; for the nutritive soul
+          belongs to all other living creatures besides man, and is the first and most
+          widely shared faculty of the soul, in virtue of which they all have life.
+          Its functions are reproduction and the assimilation of food, as a living
+          thing that has reached its normal development and is unmutilated, and whose
+          mode of generation is not spontaneous, naturally produces another like
+          itself, an animal producing an animal, and a plant a plant, in order that,
+          as far as its nature allows, it may partake in the eternal and divine (τοῦ
+          ἀεὶ καὶ τοῦ θείου). Each strives for this and for the sake of this performs
+          all its natural functions. ... However, since they cannot share in the
+          eternal and divine by continuity of existence, because no perishable thing
+          can remain numerically one and the same, they share in these in the only way
+          they can, some to a greater and some to a lesser extent; what persists is
+          not the individual itself, but something in its image, not one in number but
+          one in form"
+          (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/aristotle-soul/1957/pb_LCL288.85.xml"><em>One the Soul</em> II.4.415a</a>).
+        </span>
+        This supposed to be true not only for the fixed stars and human beings, but 
+        for the nonhuman animals and the plants too.
+        They "partake in the divine" by having the potential to reproduce and thus to
+        make another like themselves. This behavior is good for them because it is
+        their way of being like the unchanging existence of the
+        first unmovable mover. Aristotle says that "since they cannot share in the
+        eternal and divine by continuity of existence, because no perishable thing can
+        remain numerically one and the same, they share in these in the only way they
+        can."
+      </p>
+
+      <p>
+        Aristotle in this argument is attempting to solve a real problem he inherits from the Presocratics and  Plato, but obviously his solution 
+        is no longer plausible. We do not see gods  when we look to the heavens, 
+        but this was not true for the ancients. As Socrates tries to reassure his jury in the <em>Apology</em>, he believes with 
+        the rest of mankind that "the sun or  the moon are gods"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D26d">26d</a>).  
+     
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+
+      <p class="small">Perseus Digital Library
+
+        <br><br>
+
+        Plato,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0180%3atext%3dTim."><em>Timaeus</em></a>.
+
+        <br>
+        
+        Aristotle,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0052"><em>Metaphysics</em></a>.
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <em>A Greek-English Lexicon</em>
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=ko/smos">κόσμος</a>, kosmos, noun, "order"
+      </p>
+      <br>
+
+      <hr style="width:10%">
+
+      <p class="small">
+        "Aristotle thinks that we can argue from the fact that there always has been
+        motion and always will be motion and that there is no beginning or end to
+        time, that there must be at least one continuous eternal and hence cyclical
+        motion. Hence there must be at least one eternal body which eternally moves
+        continuously in a cycle. To account for this motion we have to assume a mover
+        which eternally moves the body. But such a mover must itself be immaterial,
+        not subject to any change or motion. So we have at least two items, an eternal
+        body in eternal periodic motion, and an immaterial unmoved mover. These two
+        items are minimally necessary, Aristotle argues, for there always to be change
+        and for there always to be time"
+        (Michael Frede, "Introduction," 30-31. <em>Aristotle's</em> Metaphysics <em>Lambda</em>, 1-52).
+
+        <br><br>
+
+        "Arguably Aristotle takes his primary philosophy to be the counterpart of
+        Plato's dialectic. As is clear from <em>Met</em>. Z.16 1040b27-1041a13,
+        Aristotle thinks that in a way Plato was right in postulating immaterial separate
+        forms, except that he was wrong in the way he identified them, namely as
+        Platonic ideas, rather than as eternal substances, namely immaterial intellects
+        of the kind Aristotle discusses in <em>Met</em>. &Lambda;. The place of the idea
+        of the good will be taken by the first unmoved mover. Moreover, Aristotle in
+        arguing that, and trying to show how, primary philosophy is universal, somehow
+        deals with whatever there is quite generally, though it has a specific domain,
+        namely unchanging separate substances, is just mirroring the Platonic
+        assumption that dialect, though concerned specifically with the forms, provides
+        universal knowledge, given that the forms are the principals of everything"
+        (Michael Frede, "Aristotle's Account of the Origins of Philosophy," 42.
+        <em>Rhizai</em>. <em>A Journal for Ancient Philosophy and Science</em>, 2004, 9-44).
+      </p>
+
+      <br><br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter91.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter82.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>  are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>

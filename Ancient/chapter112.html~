@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="Bluefish 2.2.12" >
+  <title>The Hellenistic Philosophers | The Stoics</title>
+  <link href="../tufte.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Ancient Greek Philosophy: From the Presocratics to the Hellenistic Philosophers">
+  <meta name="author" content="Thomas A. Blackson">
+</head>
+
+<body>
+  <article>
+  
+  <div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01" src="?" alt="?">
+  <div id="caption"></div>
+</div>
+
+    <h1>Zeno and the Stoics</h1>
+    <p class="subtitle">Thinking Again about Socrates</p>
+
+    <section>
+
+      <p>
+        <label for="112-0" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-0" class="margin-toggle" />
+        <span class="marginnote">
+          <img class="myImg" src="stoic_poikile.jpg" alt="Steps of the Poikile Stoa"><br>
+          Steps of the Ποικίλη Στοά, located at the north-west corner of the
+          <a href="http://www.perseus.tufts.edu/hopper/image?img=1990.30.0012&amp;redirect=true">Agora</a>,
+          the central square in Athens. The foundation of the Hellenistic Gate (which
+          allowed access to the Agora from the north) is in the foreground.
+
+          <br>
+
+        </span>
+        <label for="112-1" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-1" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br> <br>
+
+          <b>Early Stoicism:</b>
+
+          <br> <br>
+
+          Zeno of Citium,
+          late 4th to middle 3rd century BCE. Founded the school in about 300 BCE.
+
+          <br> <br>
+
+          Cleanthes,
+          late 4th to late 3rd century BCE. He succeeded Zeno as head of the school.
+
+          <br><br>
+
+          Chrysippus,
+          early 3rd to late 3rd century BCE. He was the third and most influential head of the Stoic school.
+
+          <br><br>
+
+          <b>Middle Stoicism</b>:
+
+          <br><br>
+
+          Panaetius of Rhodes,
+          late 2nd to early 2nd century BCE. He succeeded Antipater of Tarsus in about 129
+          BCE to become the seventh head of the Stoic school in Athens.
+
+          <br><br>
+
+          Posidonius of Apameia,
+          early 2nd to middle 1st century BCE.  Only fragments of his
+           writings have survived.
+
+          <br><br>
+
+          <b>Late Stoicism</b>:
+
+          <br><br>
+
+          Seneca, late 1st century BCE to middle 1st century CE.<br><br> Epictetus,
+          middle 1st to late 2nd century CE.<br><br> Marcus Aurelius, 121-180 CE. Roman
+          Emperor from 161-180 CE.
+        </span>
+        The Stoics take their name from their  meeting place in the
+        <a href="http://www.perseus.tufts.edu/hopper/artifact?name=Athens,%20Stoa%20Poikile%20%28Painted%29&amp;object=Building">Ποικίλη Στοά</a> or "Painted Colonnade." A
+        <a href="http://www.perseus.tufts.edu/hopper/artifact?name=Athens,%20Middle%20Stoa&amp;object=Building">στοά</a>
+        is a roofed colonnade. The Ποικίλη Στοά was decorated with murals.
+        Aeschines (a fourth century BCE Attic orator) says that the Battle of Marathon 
+        (in which the Greeks were victorious over the Persians) was pictured there
+        (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0002%3Aspeech%3D3%3Asection%3D186"><em>Against Ctesiphon</em> III.186</a>).
+      </p>
+
+      <p>
+        The Stoics were prolific writers, especially
+        Chrysippus,
+        but their writings have been almost completely lost.
+        <label for="112-2" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-2" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br><br>
+
+          This process of looking back for inspiration to the classical philosophy of
+          Plato and Aristotle seems to begin with Panaetius, who was a great admirer of
+          Plato.
+        </span>
+        The reasons for this loss are many, but perhaps the primary one is that
+        Stoicism itself became less popular and by the middle of the third century CE
+        no longer attracted practitioners. Without the school, the books went out of
+        circulation and were lost.
+      </p>
+
+      <!--
+      <p>Further, for various reasons, it became possible to think that Stoic
+      philosophy was
+      a development of the philosophy of Plato and thus need not be understood on its own terms.
+      With Stoicism viewed in this way,
+      the Platonists (the dominant philosophers at the time) saw no  pressing need to preserve the surviving
+      Stoic texts since the Platonic texts themselves
+      were thought of as the clearest and best indication of
+      the true philosophy Plato had glimpsed.
+
+      </p>
+      -->
+
+      <h2>The Soul in the Adult is Reason</h2>
+
+      <p>
+        The early Stoics tried to correct what they saw as mistakes in the classical
+        tradition of Plato and Aristotle. Plato and Aristotle thought Socrates was
+        wrong about the soul. They thought the soul has a part with and a part without
+        reason, and the Stoics thought this was a mistake. They thought that a human
+        being begins life with a soul without reason but that this soul is transformed
+        when a human being becomes an adult. A human being does not acquire reason. In the adult, the soul is reason and hence all
+        motivation is in terms of reason.
+      </p>
+      
+      <p>
+        Cicero makes the point, although he makes it in a slightly confusing way.
+      </p>
+
+      <p>
+        <label for="112-3" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-3" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br><br>
+
+          Marcus Tullius Cicero, 106 - 43 BCE.
+
+          <br><br>
+
+          After Caesar was assassinated in 44 BCE, Cicero tried but was unsuccessful in opposing Antony.
+          Cicero himself was murdered not long after, but in the last years of his life,
+          he turned to writing philosophy. The dictatorship of Caesar had forced him out
+          of public life, and his personal life was also in disarray. (In 46 BCE, he
+          divorced his wife (with whom he had a marriage of convenience) and married a
+          younger woman. This marriage ended in less than a year, in part because of his
+          grief over the death in childbirth of his daughter from his first marriage.)
+          Cicero decided that since he was unable to serve the public through politics,
+          he would serve through education by setting out Greek philosophy in his native
+          Latin. His writing is a primary source for much of the thought of the
+          Hellenistic philosophers.
+        </span>
+        "Whereas the ancients claimed the passions (<em>perturbationes</em>) are
+        natural and have nothing to do with reason, and whereas they located desire in
+        one part of the soul, and reason in another, Zeno would not agree with that.
+        He thought that these commotions were equally voluntary and arose from a
+        judgment which was a matter of mere opinion..."
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.447.xml"><em>Academica</em> I.39</a>).
+      </p>
+
+      <h2>The Stoic Theory of Impressions</h2>
+
+      <p>
+        The Stoics think that animals and human beings have "impressions" (φαντασίαι).
+      </p>
+
+      <p>
+        "An impression (φαντασίαν) is an imprint on the soul"
+        (Diogenes Laertius,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.155.xml?result=56&amp;rskey=4bPul9">45</a>)
+        that represents the world as being a certain way. Just how the Stoics
+        understood these representations is not very clear, but we can begin to see what they had in mind
+        if we use the language of propositions and
+        concepts to state their understanding.
+      </p>
+
+      <p>
+        In adults, according to the Stoics, the contents of impressions are propositions. So, for
+        example, when someone says "I have the impression that the color of this
+        webpage is white," he has an impression whose content is the proposition
+        that the color of this webpage is white.
+      </p>
+
+      <p>
+        Impressions are not restricted to the sensory impressions. In adults, they
+        arise in thinking too.
+      </p>
+
+      <p>
+        In adults, because they have reason, all impressions are articulated in terms of
+        concepts. The adult sees and thinks of things as things, a shade of white as a
+        shade of white, a human being as a human being. Animals and children lack
+        reason. Their impressions are representations, but they are not articulated in
+        terms of concepts. Their representations are somehow in terms of images.
+      </p>
+
+      <p>
+        Given an impression, the adult can "assent" (συγκατάθεσις) or not assent to
+        it. Assenting to an impression results in belief or knowledge in the
+        propositional content of the impression.
+      </p>
+
+      <p>
+        Two kinds of impressions play a special role in how human beings represent the
+        world and act in terms of these representations. They are "cognitive" and
+        "impulsive" impressions.
+      </p>
+
+      <p>
+        <label for="112-4" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-4" class="margin-toggle" />
+        <span class="marginnote">
+
+          <br><br>
+
+          "[Diocles says that the] Stoics agree to put in the forefront the doctrine of
+          impression and sensation, inasmuch as the criterion by which the
+          truth of things is tested is generically an impression, and again the theory of
+          assent and that of cognition  and thought, which precedes all the
+          rest, cannot be stated apart from impression"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.159.xml?result=56&amp;rskey=4bPul9">49</a>).
+
+          <br><br>
+
+          Diocles of Magnesia wrote a work entitled <em>Survey of the Philosophers</em>
+           that Diogenes Laertius excerpts in his <em>Lives of the Philosophers</em>. Apart from these
+          excerpts, nothing is known about Diocles or his work.
+
+          <br><br>
+          
+          "Another division of impressions  is into rational and
+          irrational, the former being those of rational creatures, the latter
+          those of the irrational. Those which are rational are processes of thought,
+           while those which are irrational have no name"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.161.xml?result=56&amp;rskey=4bPul9">51</a>).
+
+          <br><br>
+
+          "An animal's first impulse, say the Stoics, is to self-preservation, because
+          nature from the outset endears it to itself.... [T]hat pleasure is the object
+          to which the first impulse of animals is directed, it is shown by the Stoics
+          to be false. For pleasure, if it is really felt, they declare to be a
+          by-product, which never comes until nature by itself has sought and found the
+          means suitable to the animal's existence; it is an aftermath comparable to the
+          condition of animals thriving and plants in full bloom. And nature, they say,
+          regulates the life of plants too, in their case without impulse and sensation,
+          just as also certain processes go on of a vegetative kind in us. But when in
+          animals impulse has been superadded, whereby they are enabled to go in quest
+          of their proper sustenance, for them, say the Stoics, the rule of nature is to
+          follow the direction of impulse. But when reason by way of a more perfect
+          leadership has been bestowed on the beings we call rational, for them life
+          according to reason  rightly becomes the life according to nature. For
+          reason intervenes as the craftsman of impulse"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.193.xml?result=56&amp;rskey=4bPul9">85</a>).
+        </span>
+      </p>
+
+      <h2>Some Impressions are Impulsive</h2>
+
+      <p>
+        The Stoics understand motivation in terms of  "impulsive
+        impressions" (φαντασίαι ὁρμητικαί). These impressions function differently in
+        adults and in animals and children. 
+      </p>
+
+      <h3>Impulsive Impressions in Children and Animals</h3>
+
+      <p>
+        To understand impulsive impressions in animals and children, it is helpful to cast
+        the explanation in terms of maintenance and achievement goals. A maintenance goal
+        encodes a relationship with the world an agent tries to maintain through its
+        behavior. When the relationship fails, the maintenance goal gives rise
+        to an achievement goal that  causes the agent
+        to engage in behavior to reinstate the relationship. When, for example, animals are hungry,
+         they  move to find food and eat it. In the terms of the explanation,
+        the conditional "if I am hungry, I find food and eat it" is instantiated in the
+        animal so that it functions as a maintenance goal. When the animal has the impression
+        it is hungry, the content of the consequent becomes an
+        achievement goal.
+      </p>
+
+      <p>
+        The Stoics do not talk in terms of maintenance and achievement goals, but 
+        this model provides a way to begin to understand their explanation of behavior of  
+        animals and children.  
+        </p>
+        
+        <p>
+        Animals and children 
+        have impressions of things. Some of these impressions 
+        impel behavior. 
+        This happens, the Stoics think, because nature is provident. 
+        Nature constructs animals and children so that they naturally maintain themselves.
+        Nature arranges things so when animals and children have certain impressions,
+        they have certain "impulses" (ὁρμαί). The impressions in this 
+        way cause animals and children to behave in ways conducive to their maintainence and survival.
+       
+      </p>
+
+      <h3>Impulsive Impressions in Adults</h3>
+
+      <p>
+        The Stoics think that when a child becomes an adult, although motivation still
+        occurs in terms of impulsive impressions, assent becomes necessary for
+        impressions to issue in impulses. Assent is a function of reason. Because
+        animals and children lack reason, they cannot assent. At the same time, they do
+        not need to assent. In them, nature in its providence arranges things so that
+        impulsive impressions automatically issue in impulses. Adults, however,
+        according to the Stoics, act in terms of reason. To act, they must assent to
+        their impulsive impressions.
+      </p>
+
+      <p>
+        In adults, 
+        what makes an impression impulsive is not that nature has arranged things
+        so that the impression constitutes an impulse. Animals and children 
+        naturally behave in accordance with the
+        way nature arranges things, but adults have reason. Their
+        beliefs (knowledge or opinion) about what is good and what is bad is what  makes their impulsive impressions impulsive.
+       </p>
+       
+       <p>
+       An example makes this a little easier to understand.
+       </p>
+       
+       <p>
+        Suppose that someone has the  impression that the plunge in the overnight temperature 
+        threatens to kill his tomato plants. If he believes that their death is bad, then
+        this impression impulsive for him. If he assents to this impulsive impression, then given how nature 
+        constructs his psychology, his assent provides him with the impulse to take steps to prevent the death
+        of his plants.
+      </p>
+
+      <h2>Some Impressions are Cognitive</h2>
+
+      <p>
+        <label for="112-5" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-5" class="margin-toggle" />
+        <span class="marginnote">
+          "The criterion of truth they say is the cognitive impression"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.163.xml?result=56&amp;rskey=4bPul9">54</a>).
+       
+          <br><br>
+          
+            "When a man is born, the Stoics say, he has the commanding-part of his soul
+          like a sheet of paper ready for writing upon. On this he inscribes each of his
+          conceptions. The first method of inscription is through the senses. For by
+          perceiving something, e.g., white, they have a memory of it when it has
+          departed. And when many memories of a similar kind have occurred, we then say
+          we have experience. For the plurality of similar impressions is experience.
+          Some conceptions arise naturally in the aforesaid ways and undesignatedly,
+          others through our own instruction and attention. The later are called
+          conceptions only, the former are called preconceptions
+           as well"
+          (Pseudo-Plutarch,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0404%3Abook%3D4%3Achapter%3D11"><em>Placita</em> 4.11</a>; LS 39 E).
+     
+        </span>
+        In addition to impulsive impressions, the Stoics think that some impressions are
+        "cognitive impressions" (φαντασίαι καταληπτικαί). Only adults can have 
+        cognitive impressions.
+      </p>
+      
+      <p>
+       How the Stoics understand cognitive impressions is not straightforward, but we can make
+       some progress by first considering how they understand the development of reason.
+      </p>
+
+      <h3>The Development of Reason</h3>
+
+      <p>
+        <label for="112-6" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-6" class="margin-toggle" />
+        <span class="marginnote">
+           </span>
+        As human beings mature, the Stoics think that they naturally develop
+        reason. Children have the same kind of impressions as
+        animals, but unlike in animals, impressions in children give rise over time to certain
+        "preconceptions" (προλήψεις) of colors, shapes, and other simple perceptual
+        features. More complex preconceptions arise naturally from these simple ones. 
+        
+        <!--
+         "cognitions" (καταλήψεις) 
+        -->
+      </p>
+
+      <p>
+        <label for="112-7" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-7" class="margin-toggle" />
+        <span class="marginnote">
+
+          
+
+          This general understanding of reason goes back to Aristotle's theory of
+          induction in the <em>Prior Analytics</em> and the <em>Metaphysics</em>.
+
+          <br><br>
+
+          "Reason, for which we are called rational, is said to be completed from our
+          preconceptions  during our first seven years"
+          (Pseudo-Plutarch, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0404%3Abook%3D4%3Achapter%3D11"><em>Placita</em> 4.11</a>).
+
+          <br><br>
+
+          "But what is more divine ... than reason? And reason, when it is full grown and
+          perfected, is rightly called wisdom"
+          (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_legibus/1928/pb_LCL213.321.xml?result=11&amp;rskey=u49zLP"><em>On the laws</em> I.7</a>;
+          cf. <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_legibus/1928/pb_LCL213.363.xml?result=11&amp;rskey=u49zLP">22</a>).
+        </span>
+        Reason consists initially in a set of preconceptions and the
+        basic truths about the world these preconceptions embody. These truths form the basis
+        for the recognition of consequence and incompatibility and thus for the
+        ability to make inferences. Given, say, a preconception of a human being,
+        the adult is in a position to make various inferences. Because it is part of
+        the preconception of a human being that there is a relation of consequence between
+        being human and being mortal, the adult can conclude that the human beings
+        he sees are mortal.
+      </p>
+
+      <p>
+        The Stoics think  reason is something we can 
+        perfect. We will think more later about this.
+      </p>
+
+      <h2>Cognition, Opinion, and Knowledge</h2>
+
+      <p>
+        <label for="112-8" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-8" class="margin-toggle" />
+        <span class="marginnote">
+        "And if the impression had been grasped in such a way that it
+        couldn’t be dislodged by reason, Zeno called it knowledge" 
+         
+        (Cicero, 
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml"><em>Academica</em> I.41</a>).
+   
+        <br><br>
+          "Knowledge  they [the Stoics] say is steadfast cognition
+           or a state which in reception of impressions cannot be shaken by
+          argument. Without the study of dialectic, they say, the wise man cannot guard
+          himself in argument so as never to fall"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.157.xml?result=56&amp;rskey=4bPul9">47</a>).
+
+          <br><br>
+
+          "[A cognitive impression] being plainly evident  and striking, lays
+          hold of us, almost by the very hair, as they say, and drags us off to assent,
+          needing nothing else to help it to be thus impressive or to suggest its
+          superiority over all others. For this reason, too, every man, when he is anxious
+          to apprehend any object exactly, appears of himself to pursue after an
+          impression of this kind—as, for instance, in the case of visible things, when he
+          receives a dim impression of the real object. For he intensifies his gaze and
+          draws close to the object of sight so as not to go wholly astray, and rubs his
+          eyes and in general uses every means until he can receive a clear and striking
+          impression of the thing under inspection, as though he considered that the
+          credibility of the cognition  depended upon that"
+          (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-against_logicians/1935/pb_LCL291.137.xml"><em>Against the Logicians</em> I.257</a>).
+
+          <br><br>
+
+          "[A]ccording to the Stoics the cognitive impression is judged to be cognitive
+          by the fact that it proceeds from an existing object and in such a way as to
+          bear the impress and stamp of that existing object; and the existing object is
+          approved as existent because of its exciting a cognitive impression"
+          (Sextus Empiricus, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/sextus_empiricus-ethicists/1936/pb_LCL311.473.xml"><em>Against the Ethicists</em> 183</a>).
+
+          <br><br>
+
+          "An impression is an imprint on the soul: the name having been appropriately
+          borrowed from the imprint made by the seal upon the wax. Of impressions, some
+          are cognitive and some are not cognitive . The former, which they say is the
+          criterion  of reality, is defined as that which proceeds from a
+          real object, agrees with that object itself, and has been imprinted
+          seal-fashion and stamped upon the mind: the latter, or non-cognitive, that
+          which does not proceed from any real object, or, if it does, fails to agree
+          with the reality itself, not being clear or distinct"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII.1</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.155.xml?result=56&amp;rskey=4bPul9">45</a>).
+
+          <br><br><br>
+
+          The indiscernibility of identicals
+
+          <br>
+
+          &bull; if <em>x</em> = <em>y</em>, then <em>x</em> and <em>y</em> are indiscernible.
+
+          <br><br>
+
+          The identity of indiscernibles
+
+          <br>
+
+          &bull; if <em>x</em> and <em>y</em> are indiscernible, then <em>x</em> = <em>y</em>
+
+          <br><br>
+
+          What does "indiscernible" mean?
+          
+          <br><br>
+          
+          That is a little hard to say clearly, but the indiscernibility of identicals 
+          is generally thought to be a truth about identity. The identity of
+          indiscernibles is more controversial.
+          
+           <br><br><br>
+
+          The Latin <em>perceptio</em> (which is the etymological root of the English word
+          'perception') means "a taking, receiving; a gathering in, collecting." Cicero
+          uses <em>perceptio</em> (and <em>cognitio</em> and <em>comprehensio</em>) 
+          to translate κατάληψις in the Stoics.
+          
+          <br><br>
+          
+          "They  also said that there was no need to define the essential nature of the <em>cognitio</em> 
+           or <em>perceptio</em>  or (if we wish to give a word 
+          for word translation) <em>comprehensio</em>, which they call κατάληψις"
+          (Cicero,
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.489.xml"><em>Academica</em> II.17</a>).
+          Cf. 
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml">I.40</a>, 
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.453.xml">I.44</a>, 
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.453.xml">I.45</a>. 
+       
+        </span>
+        The adult, because he has reason, can have  "knowledge"
+        (ἐπιστήμη). This is possible, according to the Stoics, because adults
+        can restrict their assent to cognitive impressions.
+         </p>
+        
+        <p>
+        Assent to a cognitive impression issues in what the Stoics call a κατάληψις. This word
+        means "seizing" or "grasp." We can translate it in this context as "cognition."
+        </p>
+        
+        <p>
+        All cognitions are true because the propositional contents of all cognitive 
+        impressions are true, but not all cognitions are knowledge. Knowledge, the Stoics think, is
+        formed in assent that no rational means can     
+        convince one to withdraw. They took this to be the lesson of Socrates. As they
+        understood him, although he thought knowledge was possible, he thought that
+        none of his interlocutors had knowledge because none could see their way
+        through his questioning. Only the wise have knowledge, according to the
+        Stoics. Everyone else has "opinion" (δόξα).
+      </p>
+      
+       <p>
+        Cicero describes how Zeno explains assent, cognition, and knowledge.
+       </p>
+
+      <p>
+        "Zeno [the founder of Stoicism] would spread out the fingers of one hand and display its open palm,
+        saying 'An impression is like this.' Next he clenched his fingers a little and
+        said, 'Assent is like this.' Then, pressing his fingers quite together, he
+        made a fist, and said that this was a grasp (and from this illustration he
+        gave that state the name of κατάληψιν, which it had not before). Then
+        he brought his left hand against his right fist and gripped it tightly and
+        forcefully, and said that knowledge was like this and possessed by none except
+        the wise man-but who is a wise man or ever has been even they themselves do
+        not usually say"
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.653.xml"><em>Academica</em> II.145</a>).
+      </p>
+      
+     
+        
+        <label for="112-10" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-10" class="margin-toggle" />
+        <span class="marginnote">
+
+          </span>
+        
+
+      <h3>Cognitive Impressions are Clear and Distinct</h3>
+
+      <p>
+        <label for="112-9" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-9" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        In the case of adults, when their minds are working normally and the conditions are
+        appropriate, nature arranges things so that the impressions they receive are cognitive.
+      </p>
+      
+       <p>
+        So, for example, in situations in which we determine by looking whether something is true,
+        sufficient light is necessary to make the determination. In this situation when our
+        minds are working normally and there is sufficient light,
+        the impression "bear[s] the impress and stamp" of reality in a certain
+        way. It has a certain "clarity" and "distinctness," and nature has arranged
+        things so that the propositional content of a impression with this character is
+        true.
+      </p>
+
+      <p>
+        How the Stoics understood this "clarity" and "distinctness" is difficult to
+        see in detail. The first point to notice, though, is that Stoics thought 
+        that every object has a set of features
+        that separates it from all other objects.
+        
+        A cognitive impression represents these
+        features. This is the "distinctness" of the impression. Further, the impression
+        represents these features with a "clarity" that causes a human being to
+        assent to the impression. So when a human assents to a cognitive
+        impression, he assents to a true impression that is distinguishable from
+        every false impression.
+      </p>
+
+
+     
+        <label for="112-11" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-11" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+    
+
+      
+        <label for="112-12" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-12" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+     
+    
+      <h2>The Stoic Theory of the Good Life</h2>
+
+      <p>
+        <label for="112-13" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-13" class="margin-toggle" />
+        <span class="marginnote">
+
+        </span>
+        About the good life, the Stoics take themselves to follow in Socrates's footsteps. 
+        The Stoics hold that the good life is a matter of having virtue, that having
+        virtue is having wisdom, and that this wisdom consists primarily in knowledge of
+        what is good and what is bad. 
+        </p>
+        
+         <p>
+        To understand what the Stoics think is good and bad, the first step 
+        is to understand what they mean when they say that nature is completely and perfectly rational. They do not think
+        nature has beliefs about what is good and acts to bring about the things it believes
+        are good in the way a human being might.      
+        So it is a little difficult to
+        understand how nature is rational, but they think
+        that down to the smallest detail nature unfolds in a completely and perfectly
+        rational way, that this rationality in nature is good, and that the good life
+        for a human being is the life in which the reason in the human being is perfect
+        and hence that the human being has virtue.
+      </p>
+        
+        <p>
+        The Stoics think that human beings acquire reason as
+        they mature. A  preconception of
+        the good is part of the reason human beings acquire, but the Stoics thinks
+        that we misapply this knowledge. When we change from children to adults and thereby
+        acquire reason, we form false beliefs about what is good and what is bad. 
+        We come to believe what human beings ordinarily but incorrectly believe about what is
+        good and what is bad: that health is good, sickness is bad, and so on.
+      </p>
+
+      <p>
+        <label for="112-14" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-14" class="margin-toggle" />
+        <span class="marginnote">
+        <!--
+          "[S]omething divine (δαιμόνιον) comes to me. ... I have had this from my
+          childhood; it is a sort of voice that comes to me, and when it comes it always
+          holds me back from what I am thinking of doing, but never urges me forward"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D31d"><em>Apology</em> 31d</a>).
+          "[In my life before this trial] my usual prophetic divine thing always spoke to
+          me very frequently and opposed me even in very small matters, if I was going to
+          do anything I should not; but now, as you yourselves see, this thing which might
+          be thought, and is generally considered, the greatest of evils has come upon me;
+          but the divine sign did not oppose me either when I left my home in the morning,
+          or when I came here to the court, or at any point of my speech, when I was going
+          to say anything; and yet on other occasions it stopped me at many points in the
+          midst of a speech; but now, in this affair, it has not opposed me in anything I
+          was doing or saying. What then do I suppose is the reason? I will tell you. This
+          which has happened to me is doubtless a good thing, and those of us who think
+          death is an evil must be mistaken"
+          (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.%3Asection%3D39e"><em>Apology</em> 39e</a>).
+
+          <br><br>
+          -->
+
+          "Zeno was the first (in his treatise <em>On the Nature of Man</em>) to
+          designate as the end 'life in agreement  with nature' (or
+          'living agreeably to nature'), which is the same as a life according to
+          virtue, virtue being the goal towards which nature guides us. ... And this is
+          why the end may be defined as life in accordance with nature, or, in other
+          words, in accordance with our own human nature as well as that of the
+          universe, a life in which we refrain from every action forbidden by the law
+          common to all things, that is to say, the right reason which pervades all
+          things, and is identical with this Zeus, lord and ruler of all that is. And
+          this very thing constitutes the virtue of the happy man and the smooth current
+          of life,  when all actions promote
+          the harmony of the destiny  dwelling in the individual man with the
+          will  of him who orders the universe"
+          (Diogenes Laertius,
+          <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D7%3Achapter%3D1"><em>Lives of the Philosophers</em> VII</a>.
+          <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.195.xml?result=56&amp;rskey=4bPul9">87</a>).
+        </span>
+        The Stoic "sage" does not have these beliefs. He does not
+        think that it is bad not to find food when he is hungry, not to regain his
+        health when he is ill, and so on.
+        
+        He knows
+        that the good does not apply to the world insofar as he eats when he is
+        hungry, regains his health when he is sick, and generally gets the ends
+        he pursues. He knows that the rationality in nature is good.
+      </p>
+
+     
+
+      <!--
+      <p>
+      He does not know what will
+      happen in his life in every situation.
+      </p>
+      -->
+
+      <p>
+        Since the sage does not attribute a
+        value to health, life, and other "goods" that they do not possess, he
+        is not distressed if these things are not part of his life. He is not
+        omniscient, but he knows that nature would not be rational if in general human
+        beings did not eat when they were hungry, recover when they were ill, and so
+        on. So he knows that it is reasonable for him to try to regain his health if he falls
+        ill, but he is not upset if he
+        does not recover. He realizes, as he sees that he will not
+        recover, that recovering from his illness in these circumstances in fact is
+        not part of the rationality in nature and hence that it is not an outcome he
+        has motivation to pursue.
+      </p>
+
+      <p>
+        In living this way, the sage experiences an immense
+        satisfaction and fulfillment that the rest of us do not. The rest of us 
+        are "fools."  Because we have 
+        enslaved ourselves to things we falsely belief are good or bad, we are distressed
+        when we fail to achieve or avoid them in our lives.
+      </p>
+      
+      <p>
+       It is obviously extremely challenging to be a Stoic, and of course the Stoics themselves fully realize this.
+       With the possible exception of Socrates, the Stoics think that everyone is a fool and hence that
+       no one lives the good life. As Cicero puts the point,
+       "it oftener happens that a mule brings forth a colt than that nature
+        produces a wise man"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-de_divinatione/1923/pb_LCL154.439.xml"><em>On Divination</em> II.28.61</a>).
+     
+      </p>
+
+      <br><br>
+
+      <hr style="width:10%">
+      <p class="small"><a href="http://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>:
+
+        <br>
+
+        Diogenes Laertius,
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.01.0258"><em>Lives of the Philosophers</em></a>
+
+        <br><br>
+
+        Henry George Liddell, Robert Scott, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*a%3Aentry+group%3D1%3Aentry%3D*a"><em>A Greek-English Lexicon</em></a>:
+
+        <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=a)pa/qeia">ἀπάθεια</a>, apatheia, noun,
+        (ἀ "not" +‎ <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=pa/qos">πάθος</a>, noun, páthos, "passion"), "without passion,"
+
+        <br><br>
+
+        "[The ruler in the just city] makes the least lament and bears it most mildly
+        when any such misfortune overtakes him"
+        (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D3%3Asection%3D387e"><em>Republic</em> III.387e</a>).
+        The Platonic ideal is
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dmetriopa%2Fqeia">μετριοπάθεια</a>,
+        not ἀπάθεια.
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Ddaimo%2Fnion">δαιμόνιον</a>, daimonion, noun, "divine"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)nargh%2Fs">ἐναργής </a>, enargēs, adjective, "visible, palpable"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3De)%2Fnnoia">ἔννοια</a>, ennoia, noun, "notion, conception"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Deu)pa%2Fqeia">εὐπάθεια</a>, eupatheia, noun, "comfort, ease"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=katalamba/nw">καταλαμβάνω</a>, katalambanō, verb, "seize with the mind, comprehend"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*k%3Aentry+group%3D57%3Aentry%3Dkatalhpto%2Fs">καταληπτός</a>, katalēptos, adjective, "capable of being seized"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dkata%2Flhyis">κατάληψις</a>, katalēpsis, noun, "seizing"
+        
+        <br><br>
+        κατάληψις = κατά + λῆψις. κατά is a preposition (which, in κατάληψις, functions as an intensifying prefix).
+        The noun 
+        <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aalphabetic+letter%3D*l%3Aentry+group%3D32%3Aentry%3Dlh%3Dyis">λῆψις</a> 
+        ("taking hold of, or seizing") comes from the verb 
+        <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dlamba%2Fnw">λαμβάνω</a> 
+        ("to take hold of, grasp, or seize").
+        
+        <br><br>
+        
+        The parts of <em>perceptio</em> and <em>comprehensio</em> correspond to the parts of κατάληψις. <em>per-</em> and <em>com-</em> function
+        as intensifying prefixes deriving from prepositions. <em>–ceptio</em> and <em>–prehensio</em> denote the activity expressed by the verbs 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcapio1"><em>capio</em></a> 
+        and 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=prehendo"><em>prehendo</em></a>/<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=prendo"><em>prendo</em></a>. 
+        In this way, Cicero introduces <em>perceptio</em> and <em>comprehensio</em> as calques of κατάληψις. 
+        
+        <label for="112-15" class="margin-toggle">&#8853;</label>
+        <input type="checkbox" id="112-15" class="margin-toggle" />
+        <span class="marginnote">
+          The English 'calque' comes the French <em>calque</em> ("tracing").
+        </span>
+        
+        <br><br>
+        
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=o(rmh/">ὁρμή</a>, hormē, noun, "impulse," (Latin, 
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=impetus">impetus</a>)<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dpro%2Flhyis">πρόληψις</a>, prolēpsis, noun, "preconception"<br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Dsugkata%2Fqesis">συγκατάθεσις</a>, synkatathesis, noun, "assent"
+
+        <br><br>
+
+        Charlton T. Lewis, Charles Short, <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DA%3Aentry+group%3D1%3Aentry%3DA1"><em>A Latin Dictionary</em></a>:
+
+        <br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcognitio">cognitio</a>, noun, "cognition,"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcomprehendo">comprehendo</a>, verb, "to take, catch hold of, seize, grasp, apprehend, comprehend,"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aalphabetic+letter%3DC%3Aentry+group%3D76%3Aentry%3Dcomprehensibilis">comprehensibilis</a> (also -<em>dibilis</em>), adjective, "that can be seized or laid hold of, comprehendible,"
+
+        <br><br>
+
+        Cicero uses <em>comprehendibilis</em> for καταληπτός. "'...[Zeno] termed
+        'graspable' (<em>comprendibile</em>)—will you endure these coinages?' 'Indeed
+        we will,' said Atticus, 'for how else could you express καταληπτόν'"
+        (<a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml"><em>Academica</em> I.41</a>).
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dcomprehensio">comprehensio</a>, noun, "a seizing or laying hold of with the hands"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=impetus">impetus</a>, noun, "impulse" <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=perceptio">perceptio</a>, noun, "a taking, receiving, a gathering in, collecting"      <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=percipio">percipio</a>, verb, "to take possession of, to seize, occupy"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=perturbatio">perturbatio</a>, noun, "confusion, disorder, disturbance"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=ratio">ratio</a>, noun, "a reckoning, account, calculation, computation"    <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dscientia">scientia</a>, noun, "knowledge"  <br>
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=visum">visum</a>, noun, "appearance, impression, presentation"
+
+        <br><br>
+
+        "[Zeno] made some new pronouncements about sensation itself, which he held to
+        be a combination of a sort of impact offered from outside (which he called
+        φαντασίαν and we may call a presentation (<em>visum</em>)..."
+        (Cicero, <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/marcus_tullius_cicero-academica/1933/pb_LCL268.449.xml"><em>Academica</em> I.40</a>).
+
+        <br><br>
+
+        <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dvoluntarius">voluntarius</a>, adjective, "willing"
+
+        <br><br>
+
+        Arizona State University Library. Loeb Classical Library:
+
+        <br>
+
+        Cicero,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL040/1914/volume.xml"><em>On Ends</em></a>,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/LCL268/1933/volume.xml"><em>On the Nature of the Gods. Academics</em></a>
+
+        <br>
+
+        Diogenes Laertius,
+        <a href="https://www-loebclassics-com.ezproxy1.lib.asu.edu/view/diogenes_laertius-lives_eminent_philosophers_book_vii_chapter_1_zeno/1925/pb_LCL185.111.xml?result=56&amp;rskey=4bPul9"><em>Lives of the Philosophers</em> VII.1 Zeno</a>
+
+        <br><br><br>
+
+        "The Stoics revert to Socrates' extreme intellectualism. They deny an irrational
+        part of the soul. The soul is a mind or reason. Its contents are impressions or
+        thoughts, to which the mind gives assent or prefers to give assent. In giving
+        assent to an impression, we espouse a belief. Desires are just beliefs of a
+        certain kind, the product of our assent to a so-called impulsive impression"
+        (Michael Frede, "The Philosopher," 10. 
+        <em>Greek thought</em>: <em>A Guide to Classical Knowledge</em>, 3-16).
+
+        <br><br>
+
+        "[T]he distinctive mark of cognitive impressions is a causal feature in that it
+        makes the mind react in a distinctive way and it is in this sense that the mind
+        can discriminate cognitive and noncognitive impressions. ... But this is not to
+        say that we cannot be aware of the fact that an impression is cognitive or
+        noncognitive, that we cannot learn to tell whether an impression is clear and
+        distinct or obscure and confused. In fact, the Stoic view seems to be that this
+        is a matter of practice and that in principle one can get so good at it that one
+        will never take a noncognitive impression to be cognitive"
+        (Michael Frede, "Stoics and Skeptics on Clear and Distinct Impressions," 168, 169.
+        <em>Essays in Ancient Philosophy</em>, 201-222).
+
+        <br><br>
+
+        "Galen in various places attributes to reason as a basic feature
+        the ability to recognise consequence (ἀκολουθία) and incompatibility (μάχη).
+        These notions play a prominent role in Stoic thought. And it is tempting to
+        think that the idea that it is a characteristic of reason to recognise
+        consequence an incompatibility is of Stoic origin. If we make this assumption,
+        the following account suggests itself. To have the notion, say, of a human
+        being is to see that a relation of consequence or implication obtains between
+        being a human being and being mortal; it also is to see that a relation of
+        incompatibility obtains between being a human being and being devoid of
+        reason. Thus the ability to recognise consequence and incompatibility is part
+        of what it is to have natural concepts or, for that matter, any kind of
+        concepts. But by having concepts, and thus being able to recognise consequence
+        and incompatibility, we also are in a position to reason to make inferences"
+        (Michael Frede "The Stoic Conception of Reason," 55. <em>Hellenistic Philosophy</em>. Volume II, 50-63).
+
+        <br><br>
+
+        "[T]he Stoic sage does not gain his equanimity by shedding human concerns, but
+        by coming to realise what these concerns are meant to be, and hence what they
+        ought to be, namely the means by which nature maintains its natural, rational
+        order. And we have to realize that in this order our concerns play a very, very
+        subordinate role, and are easily overridden by more important considerations,
+        though we may find it difficult to accept this. But it does not follow from the
+        fact that they play a very subordinate role, that they play no role whatsoever.
+        Nature is provident down to the smallest detail. Hence it must be a caricature
+        of the wise man to think that he has become insensitive to human concerns and
+        only thus manages to achieve his equanimity. Things do move him, but not in such
+        a way as to disturb his balanced judgment and make him attribute an importance
+        to them which they do not have"
+        (Michael Frede, "The Stoic Affections of the Soul," 110.
+        <em>The Norms of Nature</em>: <em>Studies in Hellenistic Ethics</em>,  93-110).
+
+        <br><br>
+
+        "[E]ven the Stoic sage is not omniscient. He disposes of a general body of
+        knowledge in virtue of which he has a general understanding of the world. But
+        this knowledge does not put him into a position to know what he is supposed to
+        do in a concrete situation. It does not even allow him to know all the facts
+        which are relevant to a decision in a particular situation. He, for instance,
+        does not know whether the ship he considers embarking will reach its
+        destination. The Stoic emphasis on intention, as opposed to the outcome or the
+        consequences of an action, in part is due to the assumption that the outcome, as
+        opposed to the intention, is a matter of fate and hence not only not, or at
+        least not completely, under our control, but also, as a rule, unknown to us.
+        Therefore, even the perfect rationality of the sage is a rationality which
+        relies on experience and conjecture, and involves following what is reasonable
+        or probable. It is crucially a perfect rationality under partial ignorance"
+        (Michael Frede,  "Introduction," 16-17.
+        <em>Rationality in Greek Thought</em>, 1-28).
+
+        <br><br>
+
+        "God constructs them in such a way that they can recognize for themselves what
+        they need to do to maintain themselves (as long as they themselves are needed)
+        and hence will maintain themselves of their own choice and understanding. He
+        constructs them in such a way that they develop reason, and with reason an
+        understanding of the good, and thus come to be motivated to do of their own
+        accord what needs to be done. So, instead of constructing them in such a way
+        that they are made to do what they need to do to maintain themselves, he
+        constructs them in such a way that they do this of their own initiative and
+        indeed can do it wisely, showing precisely the kind of wisdom, ingenuity,
+        resourcefulness, and creativity on a small scale, namely, the scale of their
+        life, which God displays on a large scale. In this way, if they are wise,
+        human beings genuinely contribute to the optimal order of the world, and they
+        find their fulfillment in this. This is what the good life for the Stoics
+        amounts to"
+        (Michael Frede, <em>A Free Will</em>.
+        <em>Origins of the Notion in Ancient Thought</em>,  73-74).
+
+        <br><br>
+
+        "Human life is a matter of banal things, getting up, eating, doing one's work,
+        getting married, having children, looking after one's family and one's
+        household, pursuing the concerns of one's community, being in practice
+        concerned with the well-being of other human beings. This is what life is
+        about. If there is something non-banal about it, it is the wisdom with which
+        these banal things are done, the understanding and the spirit from which they
+        are done"
+        (Michael Frede, "Euphrates of Tyre," 6.
+        <em>Bulletin of the Institute of Classical Studies</em>. Supplement, No. 68,
+        <em>Aristotle After</em>, 1997, 1-11).
+      </p>
+
+      <br>
+
+      <p class="hr">
+        <br>
+        <a href="chapter113.html"><img class="right" src="moveon.gif" alt="move on"></a>
+        <a href="chapter111.html"><img class="left" src="goback.gif" alt="go back"></a>
+      </p>
+
+      <div id="copyright">
+        <h5>
+          <a href="toc.html">Table of Contents</a><br>
+          <a href="syllabus.html">Home</a><br>
+          <br><br><br>
+          These lecture notes took their start  from
+          <a href="book.html"><em>Ancient Greek Philosophy: From the  Presocratics to the Hellenistic Philosophers</em></a>,  Blackwell 2011.<br>
+          <a href="mailto:blackson@asu.edu?subject=Ancient%20Greek%20Philosophy">Questions or comments</a>    are welcome!
+        </h5>
+      </div>
+      <br>
+
+      <p class="hr"></p>
+      <script src="../lastLine.js"></script>
+      <h4 id="last_line">&nbsp;</h4>
+      <script src="../zoomMultipleImages.js"></script>
+
+    </section>
+  </article>
+</body>
+</html>
